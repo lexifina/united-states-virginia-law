@@ -1,0 +1,3 @@
+# HB 190 Claims; Johnson, Yvonne Crittle.
+
+1. § 1. That there is hereby appropriated from the general fund the sum of $28,000 for the relief of Yvonne Crittle Johnson. This sum shall be paid by check issued by the State Treasurer on warrant of the Comptroller to Yvonne Crittle Johnson, upon her (i) execution of a release of all claims she may have against the Commonwealth or any agency, instrumentality, officer, employee or political subdivision thereof, in connection with the aforesaid occurrence and (ii) assignment to the Commonwealth of any and all rights she may have to collect any damages from Tammy Wilson based on the recanted testimony up to the amount of $28,000.
