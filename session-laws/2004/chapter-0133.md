@@ -1,0 +1,11 @@
+# HB 463 Asbestos or lead abatement activities; necessity for license.
+
+1. That § 54.1-503 of the Code of Virginia is amended and reenacted as follows:
+
+§ 54.1-503 . Licenses required.
+
+A. It shall be unlawful for any person who does not have an asbestos contractor's license to contract with another person, for compensation, to carry out an asbestos project or to perform any work on an asbestos project . It shall be unlawful for any person who does not have an asbestos project designer's license to develop an asbestos project design. It shall be unlawful for any person who does not have an asbestos inspector's license to conduct an asbestos inspection. It shall be unlawful for any person who does not have an asbestos management planner's license to develop an asbestos management plan. It shall be unlawful for any person who does not have a license as an asbestos project monitor to act as project monitor on an asbestos project.
+
+B. It shall be unlawful for any person who does not possess a valid asbestos analytical laboratory license issued by the Board to communicate the findings of an analysis, verbally or in writing, for fee, performed on material known or suspected to contain asbestos for the purpose of determining the presence or absence of asbestos.
+
+C. It shall be unlawful for any person who does not possess a license as a lead contractor to contract with another person to perform lead abatement activities or to perform any lead abatement activity or work on a lead abatement project . It shall be unlawful for any person who does not possess a lead supervisor's license to act as a lead supervisor on a lead abatement project. It shall be unlawful for any person who does not possess a lead worker's license to act as a lead worker on a lead abatement project. It shall be unlawful for any person who does not possess a lead project designer's license to develop a lead project design. It shall be unlawful for any person who does not possess a lead inspector's license to conduct a lead inspection. It shall be unlawful for any person who does not possess a lead risk assessor's license to conduct a lead risk assessment. It shall be unlawful for any person who does not possess a lead inspector's or lead risk assessor's license to conduct lead abatement clearance testing.
