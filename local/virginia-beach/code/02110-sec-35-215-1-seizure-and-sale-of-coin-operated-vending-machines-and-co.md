@@ -1,0 +1,7 @@
+# Sec. 35-215.1. Seizure and sale of coin-operated vending machines and counterfeit stamp or impression devices.
+
+(a) Any coin-operated vending machine, in which any cigarettes are found, stored or possessed bearing a counterfeit or bogus tobacco tax stamp or impression or any unstamped cigarettes, or any cigarettes upon which the tax has not been paid, may be declared contraband property and be subject to confiscation and sale as provided in section 35-215(b). When any such vending machine is found containing such cigarettes, it shall be presumed that such cigarettes were intended for distribution, sale or use therefrom. In lieu of immediate seizure and confiscation of any vending machine used in an illegal evasion of the tax, it may be sealed by appropriate enforcement authorities to prevent continued illegal sale or removal of any cigarettes, and may be left unmoved until other civil and criminal penalties are imposed or waived. Notice requirements shall be the same as if the machine had been seized. Such seal may be removed and the machine declared eligible for operation only by authorized enforcement authorities. Nothing in this section shall prevent seizure and confiscation of a vending machine at any time after it is sealed.
+
+(b) Any counterfeit stamps or counterfeit impression devices found may also be seized and confiscated and sold as provided in section 35-215(b). (Ord. No. 1218, 8-24-81)
+
+Cross reference—Coin-operated vending machine’s license tax § 18-73.
