@@ -1,0 +1,9 @@
+# HB 1196 Interstate Route 73.
+
+1. § 1. The Virginia Department of Transportation shall promptly and expeditiously proceed to early acquisition of rights-of-way needed in connection with the construction of Interstate Route 73 in Virginia from all willing sellers, where the impact on the property of those willing sellers can be determined. Where the property owner and the Department are unable to agree on terms for the acquisition of the property, the owner and the Department may elect to enter into nonbinding mediation. If a final agreement is not reached, nothing in this act shall be construed to authorize the Commonwealth Transportation Commissioner to acquire the property through the use of the power of eminent domain as provided in Article 7 (§ 33.1-89 et seq.) of Chapter 1 of Title 33.1 of the Code of Virginia. The Department shall obtain from the Federal Highway Administration such approvals and permits as may be necessary to carry out its duties and responsibilities under this act and work with the Congress of the United States, the Federal Highway Administration, and other affected federal governmental entities to obtain funding necessary to carry out the provisions of this act.
+
+Acquisition of property under this act shall be carried out using such federal funds as may be designated for that purpose. Prior to any purchase or acquisition of property under this act, the Department shall assess the impact of such acquisition on the federal Record of Decision for the construction of Interstate Route 73 in Virginia.
+
+In carrying out the pilot project provided for in this act, the Department shall proceed in accordance with all applicable federal laws.
+
+2. That the provisions of this act shall not become effective unless reenacted by the 2003 Session of the General Assembly.
