@@ -1,0 +1,89 @@
+# SB 718 Health insurance; provider panels.
+
+1. That § 38.2-3407.10 of the Code of Virginia is amended and reenacted as follows:
+
+§ 38.2-3407.10 . Health care provider panels.
+
+A. As used in this section:
+
+"Carrier" means:
+
+1. Any insurer proposing to issue individual or group accident and sickness insurance policies providing hospital, medical and surgical or major medical coverage on an expense incurred basis;
+
+2. Any corporation providing individual or group accident and sickness subscription contracts;
+
+3. Any health maintenance organization providing health care plans for health care services;
+
+4. Any corporation offering prepaid dental or optometric services plans; or
+
+5. Any other person or organization that provides health benefit plans subject to state regulation, and includes an entity that arranges a provider panel for compensation.
+
+"Enrollee" means any person entitled to health care services from a carrier.
+
+"Provider" means a hospital, physician or any type of provider licensed, certified or authorized by statute to provide a covered service under the health benefit plan.
+
+"Provider panel" means those providers with which a carrier contracts to provide health care services to the carrier's enrollees under the carrier's health benefit plan. However, such term does not include an arrangement between a carrier and providers in which any provider may participate solely on the basis of the provider's contracting with the carrier to provide services at a discounted fee-for-service rate.
+
+B. Any such carrier which offers a provider panel shall establish and use it in accordance with the following requirements:
+
+1. Notice of the development of a provider panel in the Commonwealth or local service area shall be filed with the Department of Health Professions.
+
+2. Carriers shall provide a provider application and the relevant terms and conditions to a provider upon request.
+
+C. A carrier that uses a provider panel shall establish procedures for:
+
+1. Notifying an enrollee of:
+
+a. The termination from the carrier's provider panel of the enrollee's primary care provider who was furnishing health care services to the enrollee; and
+
+b. The right of an enrollee upon request to continue to receive health care services for a period of up to ninety days from the date of the primary care provider's notice of termination from a carrier's provider panel, except when a provider is terminated for cause.
+
+2. Notifying a provider at least ninety days prior to the date of the termination of the provider, except when a provider is terminated for cause.
+
+3. Providing reasonable notice to primary care providers in the carrier's provider panel of the termination of a specialty referral services provider.
+
+4. Notifying the purchaser of the health benefit plan, whether such purchaser is an individual or an employer providing a health benefit plan, in whole or in part, to its employees and enrollees of the health benefit plan of:
+
+a. A description of all types of payment arrangements that the carrier uses to compensate providers for health care services rendered to enrollees, including, but not limited to, withholds, bonus payments, capitation and fee-for-service discounts; and
+
+b. The terms of the plan in clear and understandable language which reasonably informs the purchaser of the practical application of such terms in the operation of the plan.
+
+D. Whenever a provider voluntarily terminates his contract with a carrier to provide health care services to the carrier's enrollees under a health benefit plan, he shall furnish reasonable notice of such termination to his patients who are enrollees under such plan.
+
+E. A carrier may not deny an application for participation or terminate participation on its provider panel on the basis of gender, race, age, religion or national origin.
+
+F. 1. For a period of at least ninety days from the date of the notice of a provider's termination from the carrier's provider panel, except when a provider is terminated for cause, the provider shall be permitted by the carrier to render health care services to any of the carrier's enrollees who:
+
+a. Were in an active course of treatment from the provider prior to the notice of termination; and
+
+b. Request to continue receiving health care services from the provider.
+
+2. Notwithstanding the provisions of subdivision 1, any provider shall be permitted by the carrier to continue rendering health services to any enrollee who has entered the second trimester of pregnancy at the time of a provider's termination of participation, except when a provider is terminated for cause. Such treatment shall, at the enrollee's option, continue through the provision of postpartum care directly related to the delivery.
+
+3. Notwithstanding the provisions of subdivision 1, any provider shall be permitted by the carrier to continue rendering health services to any enrollee who is determined to be terminally ill (as defined under § 1861 (dd) (3) (A) of the Social Security Act) at the time of a provider's termination of participation, except when a provider is terminated for cause. Such treatment shall, at the enrollee's option, continue for the remainder of the enrollee's life for care directly related to the treatment of the terminal illness.
+
+4. A carrier shall reimburse a provider under this subsection in accordance with the carrier's agreement with such provider existing immediately before the provider's termination of participation.
+
+G. 1. A carrier shall provide to a purchaser prior to enrollment and make available to existing enrollees at least once a year a list of members in its provider panel, which list shall also indicate those providers who are not currently accepting new patients. Such list for existing enrollees may be made available by notifying such enrollees about how they may request a printed copy of the list from the carrier and notifying them of other means of access to the list, including Internet access.
+
+2. The information provided under subdivision 1 shall be updated at least once a year.
+
+H. No contract between a carrier and a provider may require that the provider indemnify the carrier for the carrier's negligence, willful misconduct, or breach of contract, if any.
+
+I. No contract between a carrier and a provider shall require a provider, as a condition of participation on the panel, to waive any right to seek legal redress against the carrier.
+
+J. No contract between a carrier and a provider shall prohibit, impede or interfere in the discussion of medical treatment options between a patient and a provider.
+
+K. A contract between a carrier and a provider shall permit and require the provider to discuss medical treatment options with the patient.
+
+L. Any carrier requiring preauthorization prior to rendering medical treatment shall have personnel available to provide such authorization at all times when such preauthorization is required.
+
+M. Carriers shall provide to their group policyholders written notice of any benefit reductions during the contract period at least sixty days before such benefit reductions become effective. Group policyholders shall, in turn, provide to their enrollees written notice of any benefit reductions during the contract period at least thirty days before such benefit reductions become effective.
+
+N. No contract between a provider and a carrier shall include provisions which require a health care provider or health care provider group to deny covered services that such provider or group knows to be medically necessary and appropriate that are provided with respect to a specific enrollee or group of enrollees with similar medical conditions.
+
+O. If a provider panel contract between a carrier, or other entity that provides hospital, physician or other health care services to a carrier, includes provisions that require a provider, as a condition of participating in one of the carrier’s or other entity’s provider panels, to participate in any other provider panel owned or operated by that carrier or other entity, the contract shall contain a provision permitting the provider to refuse participation in one or more such other provider panels at the time the contract is executed without affecting the provider’s status as a member of or for eligibility in other existing or new provider panels; however, this subsection shall not apply to the Medallion II and children’s health insurance plan administered by or pursuant to contract with the Department of Medical Assistance Services.
+
+O. P. The Commission shall have no jurisdiction to adjudicate controversies arising out of this section.
+
+P. Q. The requirements of this section shall apply to all insurance policies, contracts, and plans delivered, issued for delivery, reissued, or extended on or after July 1, 1996. However, the ninety-day period referred to in subdivisions C 1 b and C 2 of this section, the requirements set forth in subdivisions F 2 and F 3, and the requirements set forth in subsections L, M, and N shall apply to contracts between carriers and providers that are entered into or renewed on or after July 1, 1999 , and the requirements set forth in subsection O shall apply to contracts between carriers and providers that are entered into or renewed on or after July 1, 2000 .
