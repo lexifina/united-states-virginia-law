@@ -1,0 +1,5 @@
+# HB 1312 Property transfer; Shenandoah Business Incubator and Tech. Center.
+
+1. § 1. That notwithstanding the provisions of § 2.1-505 , the Department of Mental Health, Mental Retardation and Substance Abuse Services is hereby authorized to convey, with the approval of the Governor and the Attorney General, the Gore-Cline plot situated west of Interstate 81 and other property of the Department of Mental Health, Mental Retardation and Substance Abuse Services to the Shenandoah Business Incubator & Technology Center. The Shenandoah Business Incubator & Technology Center shall reconvey the Gore-Cline plot situated west of Interstate 81 and other property of the Department of Mental Health, Mental Retardation and Substance Abuse Services to the Department of Mental Health, Mental Retardation and Substance Abuse Services in the event that the Shenandoah Business Incubator & Technology Center relocates its business to another site.
+
+§ 2. The appropriate officials of the Commonwealth are hereby authorized to prepare, execute and deliver such deed and other documents as may be necessary to accomplish such conveyance.
