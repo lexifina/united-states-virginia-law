@@ -1,0 +1,13 @@
+# SB 1142 Elections; change of registered voter's address.
+
+1. That § 24.2-424 of the Code of Virginia is amended and reenacted as follows:
+
+§ 24.2-424 . Change of registered voter's address within the Commonwealth.
+
+A. Whenever a registered voter changes his place of residence within the Commonwealth, he shall promptly notify any general registrar of the address of his new residence. Such notice may be made in person, in writing, by return of the voter registration card noting the new address, or on a form approved by the State Board of Elections. The notice in writing may be provided by mail or by facsimile and shall be signed by the voter unless he is physically unable to sign, in which case his own mark acknowledged by a witness shall be sufficient signature. Any statements made by any voter applying for transfer are subject to felony penalties for making a false statement pursuant to § 24.2-1016 .
+
+B. If the voter has moved within the same county or city, on receipt of the notification, the general registrar for that county or city shall (i) enter the new address on the registration record; (ii) if satisfied that the registered voter has moved into another precinct within the same county or city, transfer the registration of the voter to that precinct; and (iii) issue the voter a new voter registration card. This transfer may be entered in the registration records at any time the registration records are not closed pursuant to § 24.2-416 .
+
+C. Any request for transfer or change of address within the Commonwealth delivered to any registrar shall be forwarded to the general registrar for the city or county in the Commonwealth where the voter now resides. When forwarding said notice, or upon request from the registrar for the county or city where the voter now resides, the registrar for the county or city where the voter formerly resided shall forward the original application for registration to the registrar for the voter's new locality.
+
+D. Upon receipt of the voter's original registration application, and notice as specified in subsection A of this section indicating the voter's current residence, the registrar for the county or city in which the voter currently resides shall: (i) enter the new address on the registration record; (ii) if satisfied that the registered voter has moved into a precinct within that county or city, transfer the registration of the voter to that precinct; (iii) issue the voter a new voter registration card; and (iv) notify the registrar of the locality where the voter formerly resided that the registration has been transferred. This transfer may be entered in the registration records at any time the registration records are not closed pursuant to § 24.2-416 .
