@@ -1,0 +1,3 @@
+# Sec. 6-115. Sound-producing device required for launching or landing sailboat along land abutting ocean.
+
+It shall be unlawful for any person to launch or land a sailboat along any land abutting the waters of the Atlantic Ocean without having on board a sound-producing device capable of producing a sound for six (6) seconds duration and audible for one-half mile. Such sound-producing device shall be sounded upon launching and landing. No siren shall be considered a sound-producing device for the purposes of this section, if it shall not instantaneously produce a sound. (Code 1965, § 6-14; Ord. No. 1034, 4-21-80)
