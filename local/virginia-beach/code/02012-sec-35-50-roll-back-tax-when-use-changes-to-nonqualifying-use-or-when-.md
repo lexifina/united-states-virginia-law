@@ -1,0 +1,8 @@
+# Sec. 35-50. Roll-back tax when use changes to nonqualifying use or when property is rezoned.
+
+There is hereby imposed a roll-back tax, in such amount as may be determined under Code of Virginia, section 58.1-3237, upon any property as to which either the use changes to a nonqualifying use under this division or for which a change in zoning to a more intensive use at the request of the owner or his agent occurs, plus simple interest on such roll-back taxes at the same interest rate applicable to delinquent real estate taxes pursuant to section 35-37 of this Code. The real estate assessor shall determine and assess the roll-back tax of the owner of any real estate liable for such tax, which shall be paid to the city treasurer within thirty (30) days after the assessment. Failure of the owner to pay such tax within thirty (30) days shall cause the owner to be liable for an additional penalty of ten (10) percent of the amount of the roll-back tax, which penalty shall be collected as part of the tax. In addition to such penalty, there is hereby imposed interest at the same interest rate applicable to delinquent real estate taxes pursuant to section
+$\S 35-50$
+
+35-37 of this Code on the amount of roll-back tax for each month or fraction thereof during which failure to pay continues. For property rezoned after July 1, 1988, but before July 1, 1992, no penalties or interest, except as provided in subsection B of Code of Virginia, section 58.1-3237, shall be assessed, provided the rollback tax is paid on or before October 1, 1992.
+
+(Code 1965, §§ 33-7.5, 33-7.6; Ord. No. 1117, 11-17-80; Ord. No. 1406, 10-3-83; Ord. No. 2164, 7-7-92)
