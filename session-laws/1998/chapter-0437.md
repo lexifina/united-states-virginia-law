@@ -1,0 +1,9 @@
+# HB 1038 Driver improvement clinic fees.
+
+1. That § 46.2-502 of the Code of Virginia is amended and reenacted as follows:
+
+§ 46.2-502 . Clinic fees.
+
+A. For those persons notified by the Department prior to July 1, 1995, to attend a driver improvement clinic, the Commissioner shall charge a fee of fifty dollars. The Department and all businesses, organizations, governmental entities or individuals certified by the Department to provide driver improvement clinic instruction shall may charge a fee of not to exceed seventy-five dollars, which shall include the processing fee set forth in subsection B of this section, to persons notified by the Department on or after July 1, 1995, to attend a driver improvement clinic. No person shall be permitted to attend a driver improvement clinic unless the person first pays the required attendance fee to the business, organization, governmental entity or individual providing the driver improvement clinic instruction.
+
+B. On or after July 1, 1995, All businesses, organizations, governmental entities or individuals certified by the Department to provide driver improvement clinic instruction shall collect for the Department a processing fee of ten dollars from each person attending a driver improvement clinic taught by such businesses, organizations, governmental entities or individuals. Such processing fee payments shall accompany the clinic rosters submitted to the Department by such businesses, organizations, governmental entities or individuals. No such processing fee, however, shall be required or collected from members of volunteer rescue squads and volunteer fire departments who attend such clinics in order to successfully complete training for emergency vehicle operation. All fees collected by the Department under this subsection shall be paid by the Commissioner into the state treasury and shall be set aside as a special fund to be used to meet the expenses of the Department.
