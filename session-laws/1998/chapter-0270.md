@@ -1,0 +1,9 @@
+# HB 1411 Keeping of ballots by clerk.
+
+1. That § 24.2-669 of the Code of Virginia is amended and reenacted as follows:
+
+§ 24.2-669 . Clerk to keep ballots; inspection; destruction.
+
+The clerk to whom the counted and uncounted ballots are delivered shall, without breaking the seal, deposit them in a secure place in his office, where they shall be kept for the time required by this section. He shall not allow the ballots to be inspected except (i) by an authorized representative of the State Board or by the electoral board at the direction of the State Board to ensure the accuracy of the returns or the purity of the election, (ii) by the officers of election, and then only at the direction of the electoral board in accordance with § 24.2-672 when the provisions of § 24.2-662 have not been followed, or (iii) on the order of a court before which there is pending a proceeding for a contest or recount under Chapter 8 (§ 24.2-800 et seq.) of this title or before whom there is then pending a proceeding in which the ballots are necessary for use in evidence.
+
+After the counted ballots for a federal election have remained in the clerk's office for two years, if no election contest or other proceeding is pending in which such ballots may be needed as evidence, the clerk shall destroy such ballots. After the counted ballots for any other election have remained in the clerk's office for one year, if no election contest or other proceeding is pending in which such ballots may be needed as evidence, the clerk shall destroy such ballots. After the unused ballots have remained in the clerk's office and the time has expired for initiating a recount, contest, or other proceeding in which such ballots may be needed as evidence and no such contest or proceeding is pending, the clerk may then destroy the unused ballots.
