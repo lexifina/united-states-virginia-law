@@ -1,0 +1,3 @@
+# HB 1528 Claims; Campbell B. Slemp.
+
+1. § 1. That Virginia Polytechnic Institute and State University is hereby directed to provide relief to Mr. Campbell B. Slemp by retroactively classifying his position as assistant director of the Powell River Project thereby making him eligible for the Workforce Transition Act (WTA) as he requested on December 12, 1995. Upon reclassification and execution by Campbell B. Slemp of a release of all claims he may have against the Commonwealth or any of its political subdivisions or their officers, employees or agents, VPI shall provide two WTA credits and transfer appropriate sums to the Virginia Retirement System to cover the costs of the credits.
