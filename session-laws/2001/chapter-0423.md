@@ -1,0 +1,23 @@
+# HB 2824 Identity fraud; assistance of Attorney General.
+
+1. That § 18.2-186.3 of the Code of Virginia is amended and reenacted as follows:
+
+§ 18.2-186.3 . Identity fraud; penalty.
+
+A. It shall be unlawful for any person, without the authorization or permission of the person who is the subject of the identifying information, with the intent to defraud, for his own use or the use of a third person, to:
+
+1. Obtain, record or access identifying information which is not available to the general public that would assist in accessing financial resources, obtaining identification documents, or obtaining benefits of such other person; or
+
+2. Obtain goods or services through the use of identifying information of such other person; or
+
+3. Obtain identification documents in such other person's name.
+
+B. It shall be unlawful for any person to use identification documents or identifying information of another to avoid summons, arrest, prosecution, or to impede a criminal investigation.
+
+C. As used in this section, "identifying information" shall include but not be limited to: (i) name; (ii) date of birth; (iii) social security number; (iv) driver's license number; (v) bank account numbers; (vi) credit or debit card numbers; (vii) personal identification numbers (PIN); (viii) electronic identification codes; (ix) automated or electronic signatures; (x) biometric data; (xi) fingerprints; (xii) passwords; or (xiii) any other numbers or information that can be used to access a person's financial resources, obtain identification, act as identification, or obtain goods or services.
+
+D. Violations of this section shall be punishable as a Class 1 misdemeanor. Any violation resulting in financial loss of greater than $200 shall be punishable as a Class 6 felony. Any second or subsequent conviction shall be punishable as a Class 6 felony. Any violation resulting in the arrest and detention of the person whose identification documents or identifying information were used to avoid summons, arrest, prosecution, or to impede a criminal investigation shall be punishable as a Class 6 felony. In any proceeding brought pursuant to this section, the crime shall be considered to have been committed in any locality where the person whose identifying information was appropriated resides, or in which any part of the offense took place, regardless of whether the defendant was ever actually in such locality.
+
+E. Upon conviction, in addition to any other punishment, a person found guilty of this offense shall be ordered by the court to make restitution as the court deems appropriate to any person whose identifying information was appropriated. Such restitution may include the person's actual expenses associated with correcting inaccuracies or errors in his credit report or other identifying information.
+
+F. Upon the request of a person whose identifying information was appropriated, the Attorney General may provide assistance to the victim in obtaining information necessary to correct inaccuracies or errors in his credit report or other identifying information; however, no legal representation shall be afforded such person.
