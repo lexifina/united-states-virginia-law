@@ -1,0 +1,3 @@
+# Sec. 2-87.1. Elimination, suspension or reduction of merit increases and/or promotions by city council.
+
+Nothing in this Code shall be deemed to prohibit city council (i) from adopting ordinances eliminating or suspending the award of merit increases and/or promotions, or reducing the level of salary increase associated with merit increases and/or promotions, or (ii) from authorizing the city manager to eliminate or suspend the award of merit increases and/or promotions, or to reduce the level of salary increase associated with merit increases and/or promotions, at any time and for such period of time as may be specifically set forth by the terms of such ordinances. (Ord. No. 1247, 1-11-82; Ord. No. 2216, 5-11-93)
