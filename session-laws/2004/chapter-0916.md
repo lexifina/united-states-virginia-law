@@ -1,0 +1,11 @@
+# HB 930 Septic systems; validity of septic tank permits.
+
+1. That § 32.1-164.1:1 of the Code of Virginia is amended and reenacted as follows:
+
+§ 32.1-164.1:1 . Validity of certain septic tank permits.
+
+A. Any septic tank permit issued shall be valid for a period of eighteen 18 months from the date of issuance unless there has been a substantial, intervening change in the soil or site conditions where the septic system is to be located. However, if a building permit has been obtained or building construction has commenced, the permit may be extended for an additional eighteen 18 months. Applicants shall be informed of the septic tank permit validity period and advised to apply only when ready to begin construction.
+
+B. Further, whenever any onsite sewage system is failing and the Board's regulations for repairing such failing system impose (i) a requirement for treatment beyond the level of treatment provided by the existing onsite sewage system when operating properly or (ii) a new requirement for pressure dosing, the owner may request a waiver from such requirements. The Commissioner shall grant any request for such waiver, unless he finds that the failing system was installed illegally without a permit. Any such waivers shall be recorded in the land records of the clerk of the circuit court in the jurisdiction in which the property on which the relevant onsite sewage system is located. Except between a husband and a wife, waivers granted hereunder shall not be transferable and shall be null and void upon transfer or sale of the property on which the onsite sewage system is located. Additional treatment or pressure dosing requirements shall be imposed in such instances when the property is transferred or sold.
+
+The owner of the relevant property shall disclose, in writing, to any and all potential purchasers or mortgage holders that any operating permit for the onsite sewage system that has been granted a waiver authorized by this subsection shall be null and void at the time of transfer or sale of the property and that the Board's regulatory requirements for additional treatment or pressure dosing shall be required before an operating permit may be reinstated.
