@@ -1,0 +1,5 @@
+# Sec. 33-111.1. Posting of signs.
+
+In addition to the notice of public hearings as required by general law, upon the application of any person to vacate any street or alley, the applicant shall erect, on or immediately adjacent to such property, a suitable sign, clearly visible and legible from the public streets. Such signs shall be erected not less than fifteen (15) days before, and given notice of, the public hearing before the planning commission, and shall display information as to the nature of the application and date and time of the scheduled planning commission hearings. Signs may be purchased in the planning department office, or must be duplicated in size, format, lettering, coloring, and wording. Such signs may not be removed by the applicant until after the hearing before city council at which tentative approval of the street closure is issued, and shall be removed by the applicant within five (5) days after said city council hearing. Notwithstanding the above, when such signs have been inadequately posted, city council may deny or defer the application.
+
+(Ord. No. 1637, 9-29-86; Ord. No. 1676, 4-13-87)
