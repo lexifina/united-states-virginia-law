@@ -1,0 +1,3 @@
+# SB 1019 Guidelines to Electronic Trans. Act's implications on st. agencies.
+
+1. § 1. That the Attorney General of Virginia, in consultation with the Secretary of Technology, shall develop and provide guidelines to the Uniform Electronic Transactions Act (§ 59.1-479 et seq.) and its implications on the state agencies' electronic transactions implementations. Upon receiving such guidelines, each agency shall examine provisions of the Code of Virginia specific to that agency and identify if any changes are necessary to facilitate the agency's implementation of electronic transactions and report such findings to the Secretary of Technology.
