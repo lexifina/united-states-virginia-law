@@ -1,0 +1,10 @@
+# Sec. 35-188. Reports, remittances and deposits by temporary or transient places of amusement or entertainment.
+
+(a) Whenever any place of amusement or entertainment of a temporary or transitory nature makes an admission charge which is subject to the tax levied by this article, or does not make such an admission charge but does sell refreshments, services or merchandise which is subject to the tax levied by this article, the treasurer may require the report and remittance of the requisite tax to be made on the day following its collection, or on the day following the conclusion of a series of performances or exhibitions, or at such other reasonable time or times as he shall determine. Failure to comply with any such requirement of the treasurer as to the report and remittance of the tax so required shall be unlawful.
+
+(b) Before any temporary or transient place of amusement or entertainment mentioned in subsection (a) above shall begin operation and before any license shall be issued therefor, if a license is required, the person operating the same may be required by the treasurer to deposit a sum of money, to be estimated by the commissioner of the revenue sufficient to cover the tax
+VIRGINIA BEACH CODE
+
+required to be collected by such person under the provisions of this article, as security for the collection and payment to the city of such tax. At the conclusion of such temporary or transient operation in the city, such person shall file with the treasurer the report required by this article and pay such tax collected to the city. Upon the filing of such report and the making of such payment, the city treasurer shall refund such deposit. Should any such person fail to file such report and pay such amount of tax collected within five (5) days from the termination of the operation of such amusement or entertainment, the commissioner of revenue may thereupon assess such person with such tax at the amount of such deposit and the city treasurer shall retain such deposit in full payment of the tax collected by and due the city by such person.
+
+(Code 1965, § 33-68; Ord. No. 2622, 3-13-01; Ord. No. 2791, 12-9-03)
