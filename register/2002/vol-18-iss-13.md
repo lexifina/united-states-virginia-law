@@ -1,0 +1,4510 @@
+# Virginia Register of Regulations — Vol. 18, Iss. 13 (2002-03-11)
+
+TABLE OF CONTENTS
+Volume 18, Issue 13 Monday, March 11, 2002
+1733
+CUMULATIVE TABLE OF VIRGINIA
+ADMINISTRATIVE CODE SECTIONS
+ADOPTED, AMENDED, OR REPEALED
+Cumulative Table.......................................................... .1735
+NOTICES OF INTENDED REGULATORY
+ACTION
+TITLE 2. AGRICULTURE
+Department of Agriculture and Consumer Services .........1747
+TITLE 12. HEALTH
+Department of Medical Assistance Services................... .1748
+PROPOSED REGULATIONS
+TITLE 20. PUBLIC UTILITIES AND
+TELECOMMUNICATIONS
+STATE CORPORATION COMMISSION
+Rules Governing Retail Access to Competitive Energy
+Services (amending 20 VAC 5-312-100; adding 20 VAC 5-
+312-120)....................................................................... .1750
+FINAL REGULATIONS
+TITLE 18.  PROFESSIONAL AND OCCUPATIONAL
+LICENSING
+BOARD OF PSYCHOLOGY
+Regulations Governing the Certification of Sex Offender
+Treatment Providers (amending 18 VAC 125-30-10 through
+18 VAC 125-30-50, 18 VAC 125-30-80, and 18 VAC 125-30-
+90; repealing 18 VAC 125-30-60). ................................. .1753
+GOVERNOR
+EXECUTIVE ORDER
+Establishing the Governor's Advisory Commission on Higher
+Education Board Appointments (8-02) ........................... .1756
+GENERAL NOTICES/ERRATA
+STATE CORPORATION COMMISSION
+ORDER FOR NOTICE AND COMMENT
+Birchwood Power Partners, L.P., to operate its qualifying
+cogeneration facility under PURPA as a non-qualifying
+generating facility without obtaining a certificate of public
+convenience and necessity, or in the alternative, application
+for certificate of public convenience and necessity
+(PUE010719)............................................................... . 1757
+ORDER GRANTING MOTION FOR EXTENSION
+In the matter of establishing rules and regulations pursuant to
+the Virginia Electric Utility Restructuring Act for consolidated
+billing services (PUE010297)........................................ . 1759
+DEPARTMENT OF ENVIRONMENTAL QUALITY
+Total Maximum Daily Loads (TMDLs) for Benthic Impairment
+.................................................................................... . 1760
+Total Maximum Daily Loads (TMDLs) for Cooks Creek and
+Blacks Run .................................................................. . 1761
+Total Maximum Daily Load (TMDL) for Fecal Coliform Bacteria
+on an Approximately 2.62 Mile Segment of Dodd Creek . 1761
+Total Maximum Daily Load (TMDL) for Fecal Coliform Bacteria
+on an 8.0 Mile Segment of Four Mile Run ..................... . 1762
+Total Maximum Daily Load (TMDL) for Fecal Coliform Bacteria
+on an Approximately 5.68 Mile Segment of Mill Creek .... 1762
+Total Maximum Daily Load (TMDL) for Fecal Coliform on a
+6.37 Mile Segment of Moore's Creek ............................ . 1762
+Total Maximum Daily Load (TMDL) for Fecal Coliform Bacteria
+on an Approximately 7.4 Mile Segment of Thumb Run ... 1763
+STATE WATER CONTROL BOARD
+Proposed Special Order - Sugar Creek Trucking Company
+.................................................................................... . 1763
+VIRGINIA CODE COMMISSION
+Notice to State Agencies .............................................. . 1763
+Forms for Filing Material for Publication in The Virginia
+Register of Regulations ................................................ . 1763
+ERRATA
+CHESAPEAKE BAY LOCAL ASSISTANCE BOARD
+Chesapeake Bay Preservation Area Designation and
+Management Regulations (9 VAC 10-20)...................... . 1763
+STATE BOARD OF HEALTH
+Regulations Governing Durable Do Not Resuscitate Orders.
+(12 VAC 5-66.)............................................................. . 1764
+CALENDAR OF EVENTS
+EXECUTIVE
+Open Meetings and Public Hearings............................. . 1765
+
+Table of Contents
+Virginia Register of Regulations
+1734
+INDEPENDENT
+Open Meetings and Public Hearings ............................. . 1780
+LEGISLATIVE
+Notice to Subscribers ................................................... . 1781
+CHRONOLOGICAL LIST
+Open Meetings............................................................. . 1781
+Public Hearings............................................................ . 1783
+
+CUMULATIVE TABLE OF VIRGINIA ADMINISTRATIVE CODE
+SECTIONS ADOPTED, AMENDED, OR REPEALED
+Volume 18, Issue 13 Monday, March 11, 2002
+1735
+The table printed below lists regulation sections, by Virginia Administrative Code (VAC) title, that have been amended, added
+or repealed in the Virginia Register since the regulations were originally published or last supplemented in VAC (the Fall 2001
+VAC Supplement includes final regulations published through Virginia Register Volume 17, Issue 21, dated July 2, 2001).
+Emergency regulations, if any, are listed, followed by the designation “emer,” and errata pertaining to final regulations are
+listed. Proposed regulations are not listed here. The table lists the sections in numerical order and shows action taken, the
+volume, issue and page number where the section appeared, and the effective date of the section.
+CUMULATIVE TABLE OF VIRGINIA ADMINISTRATIVE CODE SECTIONS ADOPTED, AMENDED, OR REPEALED
+SECTION NUMBER ACTION CITE EFFECTIVE DATE
+Title 1. Administration
+1 VAC 17-20-10 Amended 17:24 VA.R. 3556 9/12/01
+1 VAC 17-20-40 Amended 17:24 VA.R. 3557 9/12/01
+1 VAC 17-20-70 Amended 17:24 VA.R. 3557 9/12/01
+1 VAC 17-20-110 Amended 17:24 VA.R. 3557 9/12/01
+1 VAC 17-20-180 Amended 17:24 VA.R. 3557 9/12/01
+1 VAC 17-20-210 Amended 17:24 VA.R. 3557 9/12/01
+1 VAC 17-20-250 Amended 17:24 VA.R. 3558 9/12/01
+1 VAC 17-20-270 Amended 17:24 VA.R. 3558 9/12/01
+1 VAC 17-20-280 Amended 17:24 VA.R. 3558 9/12/01
+1 VAC 17-20-310 Amended 17:24 VA.R. 3558 9/12/01
+Title 4. Conservation and Natural Resources
+4 VAC 20-70-120 Amended 18:5 VA.R. 726 12/1/01
+4 VAC 20-380-20 Amended 17:23 VA.R. 3455 7/1/01
+4 VAC 20-380-50 Amended 17:23 VA.R. 3455 7/1/01
+4 VAC 20-398-10 through 4 VAC 20-398-90 Added 18:6 VA.R. 875-877 11/1/01
+4 VAC 20-510-20 Amended 18:5 VA.R. 726 1/1/02
+4 VAC 20-610-30 Amended 17:23 VA.R. 3456 7/1/01
+4 VAC 20-610-40 Amended 18:8 VA.R. 1103 1/1/02
+4 VAC 20-610-60 Amended 18:8 VA.R. 1103 1/1/02
+4 VAC 20-620-10 emer Amended 18:5 VA.R. 740 11/1/01-12/1/01
+4 VAC 20-620-10 emer Amended 18:9 VA.R. 1231 1/1/02-1/30/02
+4 VAC 20-620-20 emer Amended 18:5 VA.R. 740 11/1/01-12/1/01
+4 VAC 20-620-20 emer Amended 18:9 VA.R. 1231 1/1/02-1/30/02
+4 VAC 20-620-30 Amended 18:8 VA.R. 1104 12/1/01
+4 VAC 20-620-40 emer Amended 18:5 VA.R. 740 11/1/01-12/1/01
+4 VAC 20-620-40 Amended 18:8 VA.R. 1105 12/1/01
+4 VAC 20-620-40 emer Amended 18:9 VA.R. 1231 1/1/02-1/30/02
+4 VAC 20-620-40 Amended 18:12 VA.R. 1646 1/31/02
+4 VAC 20-670-20 Amended 18:1 VA.R. 31 9/15/01
+4 VAC 20-670-30 Amended 18:1 VA.R. 31 9/15/01
+4 VAC 20-670-40 Amended 18:1 VA.R. 31 9/15/01
+4 VAC 20-720-20 Amended 18:3 VA.R. 354 10/1/01
+4 VAC 20-720-40 through 4 VAC 20-720-80 Amended 18:3 VA.R. 354-357 10/1/01
+4 VAC 20-720-40 Amended 18:9 VA.R. 1190 1/1/02
+4 VAC 20-720-46 emer Added 18:9 VA.R. 1232 1/1/02-1/30/02
+4 VAC 20-720-47 emer Added 18:12 VA.R. 1697 2/1/02-2/28/02
+4 VAC 20-720-50 Amended 18:9 VA.R. 1190 1/1/02
+4 VAC 20-890-25 Amended 17:23 VA.R. 3457 7/1/01
+4 VAC 20-910-45 Amended 18:3 VA.R. 357 10/1/01
+4 VAC 20-950-45 Amended 18:3 VA.R. 357 10/1/01
+4 VAC 20-950-45 emer Amended 18:9 VA.R. 1232 1/1/02-1/30/02
+4 VAC 20-950-45 Amended 18:12 VA.R. 1647 1/31/02
+4 VAC 20-970-30 Amended 18:5 VA.R. 727 1/1/02
+4 VAC 25-30 (Forms) Amended 18:8 VA.R. 1130 --
+
+Cumulative Table of VAC Sections Adopted, Amended, or Repealed
+Virginia Register of Regulations
+1736
+SECTION NUMBER ACTION CITE EFFECTIVE DATE
+4 VAC 25-130 (Forms) Amended 17:23 VA.R. 3473 --
+4 VAC 25-130 (Forms) Amended 18:8 VA.R. 1130 --
+Title 5. Corporations
+5 VAC 5-30-10 through 5 VAC 5-30-70 Added 17:22 VA.R. 3312-3315 7/1/01
+Title 6. Criminal Justice and Corrections
+6 VAC 20-60-10 through 6 VAC 20-60-90 Amended 18:11 VA.R. 1397-1400 1/1/03
+6 VAC 20-60-25 Added 18:11 VA.R. 1398 1/1/03
+6 VAC 20-60-100 Added 18:11 VA.R. 1400 1/1/03
+Title 8. Education
+8 VAC 20-21-10 Amended 18:9 VA.R. 1191 2/14/02
+8 VAC 20-21-10 Amended 18:12 VA.R. 1648 3/28/02
+8 VAC 20-21-40 Amended 18:12 VA.R. 1649 3/28/02
+8 VAC 20-21-50 Amended 18:9 VA.R. 1192 2/14/02
+8 VAC 20-21-50 Amended 18:12 VA.R. 1650 3/28/02
+8 VAC 20-21-80 Amended 18:9 VA.R. 1193 2/14/02
+8 VAC 20-21-90 Amended 18:12 VA.R. 1651 3/28/02
+8 VAC 20-21-100 Amended 18:12 VA.R. 1651 3/28/02
+8 VAC 20-21-120 Amended 18:12 VA.R. 1652 3/28/02
+8 VAC 20-21-170 Amended 18:12 VA.R. 1653 3/28/02
+8 VAC 20-21-590 Amended 18:12 VA.R. 1653 3/28/02
+8 VAC 20-21-660 Amended 18:12 VA.R. 1655 3/28/02
+8 VAC 20-21-680 Amended 18:12 VA.R. 1656 3/28/02
+8 VAC 20-80-30 Amended 18:12 VA.R. 1657 3/27/02
+8 VAC 20-80-40 Amended 18:12 VA.R. 1660 3/27/02
+8 VAC 20-80-54 Amended 18:12 VA.R. 1661 3/27/02
+8 VAC 20-80-56 Amended 18:12 VA.R. 1664 3/27/02
+8 VAC 20-80-60 Amended 18:12 VA.R. 1666 3/27/02
+8 VAC 20-80-66 Amended 18:12 VA.R. 1668 3/27/02
+8 VAC 20-80-70 Amended 18:12 VA.R. 1671 3/27/02
+8 VAC 20-80-76 Amended 18:12 VA.R. 1676 3/27/02
+8 VAC 20-120-10 through 8 VAC 20-120-50 Amended 18:8 VA.R. 1106-1108 1/31/02
+8 VAC 20-120-60 Repealed 18:8 VA.R. 1108 1/31/02
+8 VAC 20-120-70 through 8 VAC 20-120-160 Amended 18:8 VA.R. 1109-1111 1/31/02
+8 VAC 20-120-170 Added 18:8 VA.R. 1111 1/31/02
+8 VAC 20-160-10 Amended 18:5 VA.R. 728 12/19/01
+8 VAC 20-160-30 Amended 18:5 VA.R. 728 12/19/01
+8 VAC 20-160-40 Amended 18:5 VA.R. 729 12/19/01
+8 VAC 20-630-10 through 8 VAC 20-630-70 Added 18:12 VA.R. 1683-1684 3/28/02
+Title 9. Environment
+9 VAC 5-10-20 Amended 18:7 VA.R. 998 2/1/02
+9 VAC 5-20-21 Amended 18:7 VA.R. 1004 2/1/02
+9 VAC 5-40-240 Amended 18:4 VA.R. 586 1/1/02
+9 VAC 5-40-250 Amended 18:4 VA.R. 586 1/1/02
+9 VAC 5-40-310 Amended 18:4 VA.R. 587 1/1/02
+9 VAC 5-40-311 Amended 18:4 VA.R. 587 1/1/02
+9 VAC 5-40-460 Amended 18:7 VA.R. 1006 2/1/02
+9 VAC 5-40-890 Amended 18:4 VA.R. 588 1/1/02
+9 VAC 5-40-2930 Amended 18:7 VA.R. 1006 2/1/02
+9 VAC 5-40-5210 Amended 18:7 VA.R. 1006 2/1/02
+9 VAC 5-40-5230 Amended 18:7 VA.R. 1006 2/1/02
+9 VAC 5-40-8130 Amended 18:7 VA.R. 1006 2/1/02
+9 VAC 5-40-8150 Amended 18:7 VA.R. 1006 2/1/02
+9 VAC 5-50-400 Amended 18:7 VA.R. 1006 2/1/02
+9 VAC 5-50-410 Amended 18:7 VA.R. 1007 2/1/02
+9 VAC 5-50-420 Amended 18:7 VA.R. 1011 2/1/02
+9 VAC 5-60-60 Amended 18:7 VA.R. 1012 2/1/02
+
+Cumulative Table of VAC Sections Adopted, Amended, or Repealed
+Volume 18, Issue 13 Monday, March 11, 2002
+1737
+SECTION NUMBER ACTION CITE EFFECTIVE DATE
+9 VAC 5-60-80 Amended 18:7 VA.R. 1012 2/1/02
+9 VAC 5-60-90 Amended 18:7 VA.R. 1012 2/1/02
+9 VAC 5-60-100 Amended 18:7 VA.R. 1012 2/1/02
+9 VAC 5-60-110 Amended 18:7 VA.R. 1016 2/1/02
+9 VAC 5-80-10 Amended 18:7 VA.R. 1006 2/1/02
+9 VAC 5-80-370 Amended 18:7 VA.R. 1006 2/1/02
+9 VAC 5-80-390 Amended 18:7 VA.R. 1006 2/1/02
+9 VAC 5-80-1710 Amended 18:7 VA.R. 1006 2/1/02
+9 VAC 5-80-2010 Amended 18:7 VA.R. 1006 2/1/02
+9 VAC 10-20-30 through 9 VAC 10-20-100 Amended 18:9 VA.R. 1196-1200 3/1/02
+9 VAC 10-20-105 Added 18:9 VA.R. 1200 3/1/02
+9 VAC 10-20-110 through 9 VAC 10-20-130 Amended 18:9 VA.R. 1200-1207 3/1/02
+9 VAC 10-20-140 Repealed 18:9 VA.R. 1207 3/1/02
+9 VAC 10-20-150 Amended 18:9 VA.R. 1207 3/1/02
+9 VAC 10-20-160 Repealed 18:9 VA.R. 1208 3/1/02
+9 VAC 10-20-170 Amended 18:9 VA.R. 1208 3/1/02
+9 VAC 10-20-171 Added 18:9 VA.R. 1208 3/1/02
+9 VAC 10-20-180 Repealed 18:9 VA.R. 1208 3/1/02
+9 VAC 10-20-181 Added 18:9 VA.R. 1209 3/1/02
+9 VAC 10-20-190 Repealed 18:9 VA.R. 1208 3/1/02
+9 VAC 10-20-191 Added 18:9 VA.R. 1209 3/1/02
+9 VAC 10-20-200 through 9 VAC 10-20-210 Repealed 18:9 VA.R. 1208 3/1/02
+9 VAC 10-20-211 Added 18:9 VA.R. 1211 3/1/02
+9 VAC 10-20-215 Added 18:9 VA.R. 1211 3/1/02
+9 VAC 10-20-220 Repealed 18:9 VA.R. 1208 3/1/02
+9 VAC 10-20-221 Added 18:9 VA.R. 1211 3/1/02
+9 VAC 10-20-225 Added 18:9 VA.R. 1211 3/1/02
+9 VAC 10-20-230 Repealed 18:9 VA.R. 1211 3/1/02
+9 VAC 10-20-231 Added 18:9 VA.R. 1211 3/1/02
+9 VAC 10-20-250 Amended 18:9 VA.R. 1212 3/1/02
+9 VAC 10-20-260 Amended 18:9 VA.R. 1212 3/1/02
+9 VAC 10-20-270 Repealed 18:9 VA.R. 1212 3/1/02
+9 VAC 10-20-280 Repealed 18:9 VA.R. 1212 3/1/02
+9 VAC 20-60 Erratum 18:12 VA.R. 1714 --
+9 VAC 20-60-14 Amended 18:11 VA.R. 1403 3/13/02
+9 VAC 20-60-17 Amended 18:11 VA.R. 1404 3/13/02
+9 VAC 20-60-18 Amended 18:3 VA.R. 359 11/21/01
+9 VAC 20-60-18 Amended 18:11 VA.R. 1405 3/13/02
+9 VAC 20-60-20 Amended 18:11 VA.R. 1405 3/13/02
+9 VAC 20-60-30 Amended 18:11 VA.R. 1405 3/13/02
+9 VAC 20-60-50 Amended 18:11 VA.R. 1405 3/13/02
+9 VAC 20-60-60 Repealed 18:11 VA.R. 1405 3/13/02
+9 VAC 20-60-70 Amended 18:11 VA.R. 1405 3/13/02
+9 VAC 20-60-80 Amended 18:11 VA.R. 1406 3/13/02
+9 VAC 20-60-124 Amended 18:11 VA.R. 1406 3/13/02
+9 VAC 20-60-260 Amended 18:11 VA.R. 1406 3/13/02
+9 VAC 20-60-261 Amended 18:11 VA.R. 1407 3/13/02
+9 VAC 20-60-261 Amended 18:11 VA.R. 1422 3/13/02
+9 VAC 20-60-262 Amended 18:11 VA.R. 1407 3/13/02
+9 VAC 20-60-264 Amended 18:11 VA.R. 1407 3/13/02
+9 VAC 20-60-265 Amended 18:11 VA.R. 1409 3/13/02
+9 VAC 20-60-266 Amended 18:11 VA.R. 1409 3/13/02
+9 VAC 20-60-270 Amended 18:11 VA.R. 1409 3/13/02
+9 VAC 20-60-273 Amended 18:11 VA.R. 1412 3/13/02
+9 VAC 20-60-315 Amended 18:11 VA.R. 1413 3/13/02
+9 VAC 20-60-355 Added 18:11 VA.R. 1413 3/13/02
+
+Cumulative Table of VAC Sections Adopted, Amended, or Repealed
+Virginia Register of Regulations
+1738
+SECTION NUMBER ACTION CITE EFFECTIVE DATE
+9 VAC 20-60-430 Amended 18:11 VA.R. 1413 3/13/02
+9 VAC 20-60-440 Amended 18:11 VA.R. 1413 3/13/02
+9 VAC 20-60-450 Amended 18:11 VA.R. 1413 3/13/02
+9 VAC 20-60-480 Amended 18:11 VA.R. 1413 3/13/02
+9 VAC 20-60-490 Amended 18:11 VA.R. 1414 3/13/02
+Appendix 7.1 Repealed 18:11 VA.R. 1416 3/13/02
+Part XI (9 VAC 20-60-960 through 9 VAC 20-60-1250,
+including Appendix 11.2)
+Repealed 18:11 VA.R. 1416 3/13/02
+9 VAC 20-60-1260 Amended 18:11 VA.R. 1416 3/13/02
+9 VAC 20-60-1270 Amended 18:11 VA.R. 1416 3/13/02
+9 VAC 20-60-1280 Amended 18:11 VA.R. 1418 3/13/02
+Appendix 12.1 Repealed 18:11 VA.R. 1418 3/13/02
+9 VAC 20-60-1285 Added 18:11 VA.R. 1418 3/13/02
+9 VAC 20-60-1370 Amended 18:11 VA.R. 1419 3/13/02
+9 VAC 20-60-1380 Amended 18:11 VA.R. 1419 3/13/02
+9 VAC 20-60-1390 Amended 18:11 VA.R. 1419 3/13/02
+9 VAC 20-60-1410 Amended 18:11 VA.R. 1420 3/13/02
+9 VAC 20-60-1420 Amended 18:11 VA.R. 1420 3/13/02
+9 VAC 20-60-1430 Amended 18:11 VA.R. 1421 3/13/02
+9 VAC 20-60-1435 Added 18:11 VA.R. 1421 3/13/02
+9 VAC 20-60-1505 Amended 18:11 VA.R. 1421 3/13/02
+9 VAC 20-70 Appendices I through VI Repealed 18:3 VA.R. 377-388 11/21/01
+9 VAC 20-70-10 Amended 18:3 VA.R. 359 11/21/01
+9 VAC 20-70-41 Repealed 18:3 VA.R. 361 11/21/01
+9 VAC 20-70-50 through 9 VAC 20-70-75 Amended 18:3 VA.R. 362-363 11/21/01
+9 VAC 20-70-81 Amended 18:3 VA.R. 363 11/21/01
+9 VAC 20-70-90 Amended 18:3 VA.R. 363 11/21/01
+9 VAC 20-70-111 Amended 18:3 VA.R. 364 11/21/01
+9 VAC 20-70-112 Amended 18:3 VA.R. 364 11/21/01
+9 VAC 20-70-113 Amended 18:3 VA.R. 365 11/21/01
+9 VAC 20-70-150 through 9 VAC 20-70-230 Amended 18:3 VA.R. 366-376 11/21/01
+9 VAC 20-70-240 Repealed 18:3 VA.R. 376 11/21/01
+9 VAC 20-70-250 Amended 18:3 VA.R. 376 11/21/01
+9 VAC 20-70-260 Amended 18:3 VA.R. 377 11/21/01
+9 VAC 20-70-280 Repealed 18:3 VA.R. 377 11/21/01
+9 VAC 20-70-290 Added 18:3 VA.R. 377 11/21/01
+9 VAC 20-130 (Forms) Added 17:26 VA.R. 3758-3759 --
+9 VAC 20-130 (Forms) Amended 18:6 VA.R. 909 --
+9 VAC 20-190-10 through 9 VAC 20-190-80 Added 18:3 VA.R. 389-390 11/21/01
+9 VAC 25-31-10 Amended 18:9 VA.R. 1213 2/15/02
+9 VAC 25-31-30 Amended 18:9 VA.R. 1213 2/15/02
+9 VAC 25-31-40 Amended 18:9 VA.R. 1213 2/15/02
+9 VAC 25-31-100 Amended 18:9 VA.R. 1213 2/15/02
+9 VAC 25-31-120 Amended 18:9 VA.R. 1213 2/15/02
+9 VAC 25-31-121 Amended 18:9 VA.R. 1213 2/15/02
+9 VAC 25-31-150 Amended 18:9 VA.R. 1213 2/15/02
+9 VAC 25-31-190 Amended 18:9 VA.R. 1213 2/15/02
+9 VAC 25-31-220 Amended 18:9 VA.R. 1213 2/15/02
+9 VAC 25-31-230 Amended 18:9 VA.R. 1213 2/15/02
+9 VAC 25-31-340 Amended 18:9 VA.R. 1213 2/15/02
+9 VAC 25-31-470 Amended 18:9 VA.R. 1213 2/15/02
+9 VAC 25-31-500 Amended 18:9 VA.R. 1213 2/15/02
+9 VAC 25-31-750 Amended 18:9 VA.R. 1213 2/15/02
+9 VAC 25-31-770 through 9 VAC 25-31-810 Amended 18:9 VA.R. 1213 2/15/02
+9 VAC 25-31-840 Amended 18:9 VA.R. 1213 2/15/02
+9 VAC 25-31-900 Amended 18:9 VA.R. 1213 2/15/02
+
+Cumulative Table of VAC Sections Adopted, Amended, or Repealed
+Volume 18, Issue 13 Monday, March 11, 2002
+1739
+SECTION NUMBER ACTION CITE EFFECTIVE DATE
+9 VAC 25-31 (Forms) Amended 18:6 VA.R. 909 --
+9 VAC 25-210-80 Erratum 17:24 VA.R. 3604 --
+9 VAC 25-430-20 Amended 17:25 VA.R. 3657 9/26/01
+9 VAC 25-430-30 Amended 17:25 VA.R. 3657 9/26/01
+9 VAC 25-430-60 Amended 17:25 VA.R. 3657 9/26/01
+9 VAC 25-650-10 through 9 VAC 25-650-200 Added 18:4 VA.R. 590-604 12/5/01
+9 VAC 25-650-50 Erratum 18:7 VA.R. 1064 --
+9 VAC 25-660-10 through 9 VAC 25-660-100 Added 17:22 VA.R. 3316-3327 10/1/01
+9 VAC 25-670-10 through 9 VAC 25-670-100 Added 17:22 VA.R. 3328-3344 10/1/01
+9 VAC 25-680-30 Erratum 17:24 VA.R. 3604 --
+9 VAC 25-680-50 Erratum 17:24 VA.R. 3604 --
+9 VAC 25-680-100 Erratum 17:24 VA.R. 3604 --
+9 VAC 25-690-30 Erratum 17:24 VA.R. 3604 --
+9 VAC 25-690-40 Erratum 17:24 VA.R. 3604 --
+Title 10. Finance and Financial Institutions
+10 VAC 5-10-10 Amended 17:22 VA.R. 3345 7/1/01
+10 VAC 5-20-30 Amended 17:22 VA.R. 3346 6/27/01
+10 VAC 5-20-40 Added 18:9 VA.R. 1214 12/20/01
+10 VAC 5-40-30 Added 18:8 VA.R. 1111 12/15/01
+Title 12. Health
+12 VAC 5-65 Repealed 18:12 VA.R. 1685 3/27/02
+12 VAC 5-66-10 through 12 VAC 5-66-80 Added 18:12 VA.R. 1685-1688 3/27/02
+12 VAC 5-90-80 Amended 18:9 VA.R. 1214 12/18/01
+12 VAC 5-218-10 through 12 VAC 5-218-90 emer Added 18:4 VA.R. 634-637 11/1/01-10/31/02
+12 VAC 5-371-40 Amended 18:10 VA.R. 1305 2/28/02
+12 VAC 5-408-10 through 12 VAC 5-408-360 Amended 18:8 VA.R. 1112-1120 1/30/02
+12 VAC 5-410-70 Amended 18:10 VA.R. 1305 2/28/02
+12 VAC 5-420 Repealed 18:10 VA.R. 1305 3/1/02
+12 VAC 5-421-10 through 12 VAC 5-421-4070 Added 18:10 VA.R. 1305 3/1/02
+12 VAC 5-430 Repealed 18:10 VA.R. 1306 3/1/02
+12 VAC 5-431-10 through 12 VAC 5-431-480 Added 18:10 VA.R. 1306-1309 3/1/02
+12 VAC 5-475-10 through 12 VAC 5-475-90 Added 18:12 VA.R. 1691 3/27/02
+12 VAC 5-581-10 through 12 VAC 5-581-1070 Added 18:10 VA.R. 1309 2/27/02
+12 VAC 30-10-631 Added 18:7 VA.R. 1016 1/16/02
+12 VAC 30-10-640 Amended 18:7 VA.R. 1016 1/16/02
+12 VAC 30-30-10 Amended 18:7 VA.R. 1016 1/16/02
+12 VAC 30-40-220 Amended 18:7 VA.R. 1020 1/16/02
+12 VAC 30-50-20 Amended 18:7 VA.R. 1022 1/16/02
+12 VAC 30-50-30 Amended 18:7 VA.R. 1023 1/16/02
+12 VAC 30-50-60 Amended 18:7 VA.R. 1023 1/16/02
+12 VAC 30-50-70 Amended 18:7 VA.R. 1023 1/16/02
+12 VAC 30-50-100 Amended 18:6 VA.R. 882 1/2/02
+12 VAC 30-50-100 Amended 18:7 VA.R. 1023 1/16/02
+12 VAC 30-50-105 Amended 18:6 VA.R. 882 1/2/02
+12 VAC 30-50-105 Amended 18:7 VA.R. 1025 1/16/02
+12 VAC 30-50-140 Amended 18:6 VA.R. 882 1/2/02
+12 VAC 30-50-140 Amended 18:7 VA.R. 1027 1/16/02
+12 VAC 30-50-160 Amended 18:10 VA.R. 1311 2/27/02
+12 VAC 30-50-165 Added 18:10 VA.R. 1313 2/27/02
+12 VAC 30-50-210 Amended 18:4 VA.R. 605 12/5/01
+12 VAC 30-50-229.1 Amended 18:7 VA.R. 1028 1/16/02
+12 VAC 30-50-260 Amended 18:7 VA.R. 1031 1/16/02
+12 VAC 30-60-21 Added 18:6 VA.R. 883 1/2/02
+12 VAC 30-60-70 Amended 18:10 VA.R. 1315 2/27/02
+12 VAC 30-60-75 Added 18:10 VA.R. 1317 2/27/02
+12 VAC 30-60-170 Amended 18:7 VA.R. 1031 1/16/02
+
+Cumulative Table of VAC Sections Adopted, Amended, or Repealed
+Virginia Register of Regulations
+1740
+SECTION NUMBER ACTION CITE EFFECTIVE DATE
+12 VAC 30-70-120 Repealed 18:6 VA.R. 883 1/2/02
+12 VAC 30-70-201 Amended 18:7 VA.R. 1032 1/16/02
+12 VAC 30-70-420 Amended 18:6 VA.R. 883 1/2/02
+12 VAC 30-70-420 Amended 18:7 VA.R. 1032 1/16/02
+12 VAC 30-70-435 Amended 18:7 VA.R. 1032 1/16/02
+12 VAC 30-120-10 emer Amended 18:12 VA.R. 1698 2/1/02-1/31/03
+12 VAC 30-120-40 emer Amended 18:12 VA.R. 1699 2/1/02-1/31/03
+12 VAC 30-120-50 emer Amended 18:12 VA.R. 1701 2/1/02-1/31/03
+12 VAC 30-120-55 emer Added 18:12 VA.R. 1702 2/1/02-1/31/03
+12 VAC 30-120-60 emer Amended 18:12 VA.R. 1704 2/1/02-1/31/03
+12 VAC 30-120-210 emer Amended 18:5 VA.R. 743 10/17/01-10/16/02
+12 VAC 30-120-211 through 12 VAC 30-120-215 emer Added 18:5 VA.R. 745-751 10/17/01-10/16/02
+12 VAC 30-120-220 emer Amended 18:5 VA.R. 752 10/17/01-10/16/02
+12 VAC 30-120-230 emer Amended 18:5 VA.R. 755 10/17/01-10/16/02
+12 VAC 30-120-240 emer Amended 18:5 VA.R. 758 10/17/01-10/16/02
+12 VAC 30-120-241 through 12 VAC 30-120-249 emer Added 18:5 VA.R. 760-771 10/17/01-10/16/02
+12 VAC 30-120-250 emer Amended 18:5 VA.R. 771 10/17/01-10/16/02
+12 VAC 30-120-251 through 12 VAC 30-120-255 emer Added 18:5 VA.R. 772-777 10/17/01-10/16/02
+12 VAC 30-120-258 emer Added 18:5 VA.R. 777 10/17/01-10/16/02
+12 VAC 30-120-259 emer Added 18:5 VA.R. 778 10/17/01-10/16/02
+12 VAC 30-120-360 emer Amended 18:8 VA.R. 1123 12/1/01-11/30/02
+12 VAC 30-120-370 emer Amended 18:8 VA.R. 1124 12/1/01-11/30/02
+12 VAC 30-120-380 emer Amended 18:8 VA.R. 1126 12/1/01-11/30/02
+12 VAC 30-120-385 emer Repealed 18:8 VA.R. 1127 12/1/01-11/30/02
+12 VAC 30-120-390 through 420 emer Amended 18:8 VA.R. 1127-1129 12/1/01-11/30/02
+12 VAC 30-130-20 Amended 18:10 VA.R. 1318 2/27/02
+12 VAC 30-141-10 et seq. emer Added 17:25 VA.R. 3660-3670 8/1/01-7/31/02
+12 VAC 30-141-100 emer Amended 17:26 VA.R. 3757 8/22/01-7/31/02
+12 VAC 35-20 Repealed 18:12 VA.R. 1691 3/27/02
+12 VAC 35-110 Repealed 18:3 VA.R. 391 11/21/01
+12 VAC 35-115-10 through 12 VAC 35-115-250 Added 18:3 VA.R. 392-414 11/21/01
+12 VAC 35-115-50 Erratum 17:22 VA.R. 3371 --
+12 VAC 35-115-70 Erratum 17:22 VA.R. 3371 --
+12 VAC 35-115-250 Erratum 18:6 VA.R. 911 --
+12 VAC 35-120 Repealed 18:3 VA.R. 414 11/21/01
+12 VAC 35-130 Repealed 18:3 VA.R. 415 11/21/01
+12 VAC 35-140 Repealed 18:12 VA.R. 1691 3/27/02
+12 VAC 35-150 Repealed 18:12 VA.R. 1691 3/27/02
+12 VAC 35-160 Repealed 18:12 VA.R. 1691 3/27/02
+Title 13. Housing
+13 VAC 5-175-10 Amended 18:7 VA.R. 1033 1/1/02
+13 VAC 5-175-20 Amended 18:7 VA.R. 1033 1/1/02
+13 VAC 5-175-30 Amended 18:7 VA.R. 1033 1/1/02
+13 VAC 5-175-40 Amended 18:7 VA.R. 1034 1/1/02
+13 VAC 10-40-30 Amended 17:22 VA.R. 3347 6/20/01
+13 VAC 10-40-110 Amended 17:22 VA.R. 3347 6/20/01
+13 VAC 10-40-130 Amended 17:22 VA.R. 3347 6/20/01
+13 VAC 10-40-190 Amended 17:22 VA.R. 3347 6/20/01
+13 VAC 10-40-230 Amended 17:22 VA.R. 3347 6/20/01
+13 VAC 10-180-10 Amended 18:10 VA.R. 1318 1/9/02
+13 VAC 10-180-50 Amended 18:10 VA.R. 1319 1/9/02
+13 VAC 10-180-60 Amended 18:10 VA.R. 1319 1/9/02
+13 VAC 10-180-100 Amended 18:10 VA.R. 1328 1/9/02
+Title 14. Insurance
+14 VAC 5-170-20 Amended 17:24 VA.R. 3559 9/1/01
+14 VAC 5-170-30 Amended 17:24 VA.R. 3559 9/1/01
+
+Cumulative Table of VAC Sections Adopted, Amended, or Repealed
+Volume 18, Issue 13 Monday, March 11, 2002
+1741
+SECTION NUMBER ACTION CITE EFFECTIVE DATE
+14 VAC 5-170-70 Amended 17:24 VA.R. 3559 9/1/01
+14 VAC 5-170-90 Amended 17:24 VA.R. 3559 9/1/01
+14 VAC 5-170-105 Amended 17:24 VA.R. 3562 9/1/01
+14 VAC 5-170-120 Amended 17:24 VA.R. 3563 9/1/01
+14 VAC 5-170-130 Amended 17:24 VA.R. 3565 9/1/01
+14 VAC 5-170-150 Amended 17:24 VA.R. 3566 9/1/01
+14 VAC 5-170-180 Amended 17:24 VA.R. 3566 9/1/01
+Appendix D Added 17:24 VA.R. 3566 9/1/01
+14 VAC 5-200-20 through 14 VAC 5-200-40 Amended 18:6 VA.R. 885 2/1/02
+14 VAC 5-200-70 Amended 18:6 VA.R. 885 2/1/02
+14 VAC 5-200-75 Added 18:6 VA.R. 885 2/1/02
+14 VAC 5-200-80 Amended 18:6 VA.R. 886 2/1/02
+14 VAC 5-200-160 Amended 18:6 VA.R. 886 2/1/02
+14 VAC 5-200-175 Amended 18:6 VA.R. 886 2/1/02
+14 VAC 5-210-70 Amended 18:7 VA.R. 1035 12/1/01
+14 VAC 5-300-90 Amended 17:22 VA.R. 3347 8/1/01
+14 VAC 5-330-10 Repealed 18:3 VA.R. 415 12/31/01
+14 VAC 5-390-20 Amended 18:12 VA.R. 1692 2/1/02
+14 VAC 5-390-30 Amended 18:12 VA.R. 1692 2/1/02
+14 VAC 5-390-40 Amended 18:12 VA.R. 1692 2/1/02
+Title 15. Judicial
+15 VAC 10-10 Amended 18:8 VA.R. 1120 12/3/01
+Title 16. Labor and Employment
+16 VAC 25-60-50 Repealed 18:5 VA.R. 729 12/31/01
+16 VAC 25-60-60 Repealed 18:5 VA.R. 730 12/31/01
+16 VAC 25-60-70 Repealed 18:5 VA.R. 731 12/31/01
+16 VAC 25-85-1904.0 through 16 VAC 25-85-1904.09 Amended 18:5 VA.R. 731 1/1/02
+16 VAC 25-85-1904.10 (a)&(b) Amended 18:5 VA.R. 731 1/1/03
+16 VAC 25-85-1904.10 (c) Amended 18:5 VA.R. 731 1/1/02
+16 VAC 25-85-1904.11 Amended 18:5 VA.R. 731 1/1/02
+16 VAC 25-85-1904.12 Amended 18:5 VA.R. 731 1/1/03
+16 VAC 25-85-1904.13 through 16 VAC 25-85-1904.28 Amended 18:5 VA.R. 731 1/1/02
+16 VAC 25-85-1904.29 except (b)(7)(vi) second sentence Amended 18:5 VA.R. 731 1/1/02
+16 VAC 25-85-1904.29 (b)(7)(vi) second sentence Amended 18:5 VA.R. 731 1/1/03
+16 VAC 25-85-1904.30 through 1904.46 Amended 18:5 VA.R. 731 1/1/02
+16 VAC 25-90-1910.1030 Amended 17:23 VA.R. 3459 9/15/01
+16 VAC 25-90-1910.1043 Amended 17:23 VA.R. 3458 9/15/01
+16 VAC 25-175-1926.750 through 16 VAC 25-175-
+1926.759
+Amended 18:5 VA.R. 732 1/18/02
+16 VAC 25-175-1926.760 (d) & (e) Amended 18:5 VA.R. 732 1/18/02
+16 VAC 25-175-1926.761 Amended 18:5 VA.R. 732 1/18/02
+16 VAC 25-175-1926.500 Amended 18:5 VA.R. 732 1/18/02
+Title 18. Professional and Occupational Licensing
+18 VAC 5-21-10 Amended 18:7 VA.R. 1036 1/16/02
+18 VAC 5-21-20 Amended 18:7 VA.R. 1035 1/1/02
+18 VAC 5-21-30 through 18 VAC 5-21-70 Amended 18:7 VA.R. 1038-1042 1/16/02
+18 VAC 5-21-90 Amended 18:7 VA.R. 1042 1/16/02
+18 VAC 5-21-120 Amended 18:7 VA.R. 1042 1/16/02
+18 VAC 5-21-170 Amended 18:7 VA.R. 1043 1/16/02
+18 VAC 10-20-10 Amended 18:7 VA.R. 1045 3/1/02
+18 VAC 10-20-15 Added 18:7 VA.R. 1046 3/1/02
+18 VAC 10-20-20 Amended 18:7 VA.R. 1046 3/1/02
+18 VAC 10-20-30 Amended 18:7 VA.R. 1046 3/1/02
+18 VAC 10-20-40 Amended 18:7 VA.R. 1046 3/1/02
+18 VAC 10-20-55 Added 18:7 VA.R. 1046 3/1/02
+18 VAC 10-20-75 Added 18:7 VA.R. 1046 3/1/02
+
+Cumulative Table of VAC Sections Adopted, Amended, or Repealed
+Virginia Register of Regulations
+1742
+SECTION NUMBER ACTION CITE EFFECTIVE DATE
+18 VAC 10-20-100 Repealed 18:7 VA.R. 1046 3/1/02
+18 VAC 10-20-110 through 18 VAC 10-20-170 Amended 18:7 VA.R. 1046-1049 3/1/02
+18 VAC 10-20-180 Repealed 18:7 VA.R. 1049 3/1/02
+18 VAC 10-20-190 through 18 VAC 18 VAC 10-20-220 Amended 18:7 VA.R. 1049 3/1/02
+18 VAC 10-20-240 Amended 18:7 VA.R. 1049 3/1/02
+18 VAC 10-20-250 Repealed 18:7 VA.R. 1049 3/1/02
+18 VAC 10-20-260 Amended 18:7 VA.R. 1049 3/1/02
+18 VAC 10-20-270 Amended 18:7 VA.R. 1050 3/1/02
+18 VAC 10-20-280 Amended 18:7 VA.R. 1050 3/1/02
+18 VAC 10-20-280 Erratum 18:10 VA.R. 1342 --
+18 VAC 10-20-290 Repealed 18:7 VA.R. 1050 3/1/02
+18 VAC 10-20-295 Added 18:7 VA.R. 1050 3/1/02
+18 VAC 10-20-300 Amended 18:7 VA.R. 1050 3/1/02
+18 VAC 10-20-310 Amended 18:7 VA.R. 1050 3/1/02
+18 VAC 10-20-320 Amended 18:7 VA.R. 1050 3/1/02
+18 VAC 10-20-340 through 18 VAC 10-20-380 Amended 18:7 VA.R. 1050-1052 3/1/02
+18 VAC 10-20-370 Erratum 18:10 VA.R. 1342 --
+18 VAC 10-20-400 Amended 18:7 VA.R. 1052 3/1/02
+18 VAC 10-20-410 Repealed 18:7 VA.R. 1052 3/1/02
+18 VAC 10-20-420 through 18 VAC 10-20-450 Amended 18:7 VA.R. 1052-1053 3/1/02
+18 VAC 10-20-480 Repealed 18:7 VA.R. 1053 3/1/02
+18 VAC 10-20-490 Amended 18:7 VA.R. 1053 3/1/02
+18 VAC 10-20-505 Amended 18:7 VA.R. 1053 3/1/02
+18 VAC 10-20-530 through 18 VAC 10-20-570 Amended 18:7 VA.R. 1053-1054 3/1/02
+18 VAC 10-20-590 through 18 VAC 10-20-620 Amended 18:7 VA.R. 1054-1055 3/1/02
+18 VAC 10-20-640 Amended 18:7 VA.R. 1055 3/1/02
+18 VAC 10-20-650 Amended 18:7 VA.R. 1055 3/1/02
+18 VAC 10-20-660 Amended 18:7 VA.R. 1055 3/1/02
+18 VAC 10-20-680 Amended 18:7 VA.R. 1055 3/1/02
+18 VAC 10-20-720 Amended 18:7 VA.R. 1056 3/1/02
+18 VAC 10-20-740 Amended 18:7 VA.R. 1056 3/1/02
+18 VAC 10-20-750 Amended 18:7 VA.R. 1056 3/1/02
+18 VAC 10-20-760 Amended 18:7 VA.R. 1056 3/1/02
+18 VAC 10-20-780 Amended 18:7 VA.R. 1056 3/1/02
+18 VAC 15-20 Erratum 18:7 VA.R. 1064 --
+18 VAC 15-20-10 Amended 18:6 VA.R. 887 1/2/02
+18 VAC 15-20-20 Amended 18:6 VA.R. 888 1/2/02
+18 VAC 15-20-21 Added 18:6 VA.R. 890 1/2/02
+18 VAC 15-20-30 through 18 VAC 15-20-90 Amended 18:6 VA.R. 890-893 1/2/02
+18 VAC 15-20-100 Repealed 18:6 VA.R. 893 1/2/02
+18 VAC 15-20-101 Added 18:6 VA.R. 893 1/2/02
+18 VAC 15-20-110 Amended 18:6 VA.R. 893 1/2/02
+18 VAC 15-20-120 through 18 VAC 15-20-140 Repealed 18:6 VA.R. 893 1/2/02
+18 VAC 15-20-150 Amended 18:6 VA.R. 893 1/2/02
+18 VAC 15-20-160 through 18 VAC 15-20-240 Repealed 18:6 VA.R. 893 1/2/02
+18 VAC 15-20-250 Amended 18:6 VA.R. 893 1/2/02
+18 VAC 15-20-251 Added 18:6 VA.R. 893 1/2/02
+18 VAC 15-20-260 Repealed 18:6 VA.R. 893 1/2/02
+18 VAC 15-20-270 Amended 18:6 VA.R. 893 1/2/02
+18 VAC 15-20-271 Added 18:6 VA.R. 894 1/2/02
+18 VAC 15-20-280 Repealed 18:6 VA.R. 894 1/2/02
+18 VAC 15-20-290 Amended 18:6 VA.R. 894 1/2/02
+18 VAC 15-20-291 Added 18:6 VA.R. 894 1/2/02
+18 VAC 15-20-300 through 18 VAC 15-20-320 Repealed 18:6 VA.R. 894 1/2/02
+18 VAC 15-20-330 Amended 18:6 VA.R. 894 1/2/02
+18 VAC 15-20-331 Added 18:6 VA.R. 894 1/2/02
+
+Cumulative Table of VAC Sections Adopted, Amended, or Repealed
+Volume 18, Issue 13 Monday, March 11, 2002
+1743
+SECTION NUMBER ACTION CITE EFFECTIVE DATE
+18 VAC 15-20-332 Added 18:6 VA.R. 894 1/2/02
+18 VAC 15-20-340 through 18 VAC 15-20-360 Repealed 18:6 VA.R. 894 1/2/02
+18 VAC 15-20-361 Added 18:6 VA.R. 894 1/2/02
+18 VAC 15-20-370 through 18 VAC 15-20-390 Repealed 18:6 VA.R. 895 1/2/02
+18 VAC 15-20-400 through 18 VAC 15-20-450 Amended 18:6 VA.R. 895 1/2/02
+18 VAC 15-20-451 through 18 VAC 15-20-455 Added 18:6 VA.R. 895-896 1/2/02
+18 VAC 15-20-455.1 Added 18:6 VA.R. 896 1/2/02
+18 VAC 15-20-456 through 18 VAC 15-20-459 Added 18:6 VA.R. 896 1/2/02
+18 VAC 15-20-459.1 through 18 VAC 15-20-459.15 Added 18:6 VA.R. 896-897 1/2/02
+18 VAC 15-20-460 through 18 VAC 15-20-500 Amended 18:6 VA.R. 897-899 1/2/02
+18 VAC 15-20-510 Repealed 18:6 VA.R. 899 1/2/02
+18 VAC 15-20-511 Added 18:6 VA.R. 899 1/2/02
+18 VAC 15-20-520 through 18 VAC 15-20-610 Amended 18:6 VA.R. 899-900 1/2/02
+18 VAC 15-20-620 through 18 VAC 15-20-690 Repealed 18:6 VA.R. 900 1/2/02
+18 VAC 15-20-700 through 18 VAC 15-20-880 Amended 18:6 VA.R. 900-907 1/2/02
+18 VAC 15-20-890 through 18 VAC 15-20-960 Repealed 18:6 VA.R. 908 1/2/02
+18 VAC 25-21-10 through 18 VAC 25-21-70 Amended 18:7 VA.R. 1058 2/1/02
+18 VAC 25-21-90 Amended 18:7 VA.R. 1058 2/1/02
+18 VAC 25-21-110 Amended 18:7 VA.R. 1058 2/1/02
+18 VAC 25-21-180 Amended 18:7 VA.R. 1058 2/1/02
+18 VAC 25-21-200 Amended 18:7 VA.R. 1058 2/1/02
+18 VAC 25-21-210 Added 18:7 VA.R. 1058 2/1/02
+18 VAC 25-21-220 Added 18:7 VA.R. 1059 2/1/02
+18 VAC 50-30-10 Amended 17:26 VA.R. 3756 11/1/01
+18 VAC 50-30-20 Amended 17:26 VA.R. 3756 11/1/01
+18 VAC 50-30-40 Amended 17:26 VA.R. 3756 11/1/01
+18 VAC 50-30-50 Amended 17:26 VA.R. 3756 11/1/01
+18 VAC 50-30-50 Erratum 18:4 VA.R. 658 --
+18 VAC 50-30-90 Amended 17:26 VA.R. 3756 11/1/01
+18 VAC 50-30-90 Erratum 18:4 VA.R. 658 --
+18 VAC 50-30-200 Amended 17:26 VA.R. 3756 11/1/01
+18 VAC 60-10-10 through 18 VAC 60-10-40 Amended 17:24 VA.R. 3566 9/12/01
+18 VAC 60-10-60 Amended 17:24 VA.R. 3566 9/12/01
+18 VAC 60-10-70 Amended 17:24 VA.R. 3566 9/12/01
+18 VAC 60-10-80 Amended 17:24 VA.R. 3566 9/12/01
+18 VAC 60-10-100 Amended 17:24 VA.R. 3566 9/12/01
+18 VAC 60-20-10 emer Amended 18:5 VA.R. 780 12/1/01-10/30/02
+18 VAC 60-20-250 through 18 VAC 60-20-330 emer Added 18:5 VA.R. 780-782 12/1/01-10/30/02
+18 VAC 75-10-10 Amended 17:26 VA.R. 3756 10/10/01
+18 VAC 75-10-20 Amended 17:26 VA.R. 3756 10/10/01
+18 VAC 75-10-30 Amended 17:26 VA.R. 3756 10/10/01
+18 VAC 75-10-40 Amended 17:26 VA.R. 3756 10/10/01
+18 VAC 75-10-60 Amended 17:26 VA.R. 3756 10/10/01
+18 VAC 75-10-70 Amended 17:26 VA.R. 3756 10/10/01
+18 VAC 75-10-80 Amended 17:26 VA.R. 3756 10/10/01
+18 VAC 75-10-100 Amended 17:26 VA.R. 3756 10/10/01
+18 VAC 85-20-131 Amended 18:4 VA.R. 607 12/5/01
+18 VAC 85-110-100 Amended 18:4 VA.R. 607 12/5/01
+18 VAC 90-20-36 Added 18:7 VA.R. 1059 1/16/02
+18 VAC 95-10-10 through 18 VAC 95-10-40 Amended 17:24 VA.R. 3566 9/12/01
+18 VAC 95-10-60 Amended 17:24 VA.R. 3566 9/12/01
+18 VAC 95-10-70 Amended 17:24 VA.R. 3566 9/12/01
+18 VAC 95-10-80 Amended 17:24 VA.R. 3566 9/12/01
+18 VAC 95-10-100 Amended 17:24 VA.R. 3566 9/12/01
+18 VAC 105-10-10 through 18 VAC 105-10-40 Amended 17:24 VA.R. 3566 9/12/01
+18 VAC 105-10-60 Amended 17:24 VA.R. 3566 9/12/01
+
+Cumulative Table of VAC Sections Adopted, Amended, or Repealed
+Virginia Register of Regulations
+1744
+SECTION NUMBER ACTION CITE EFFECTIVE DATE
+18 VAC 105-10-70 Amended 17:24 VA.R. 3566 9/12/01
+18 VAC 105-10-80 Amended 17:24 VA.R. 3566 9/12/01
+18 VAC 105-10-100 Amended 17:24 VA.R. 3566 9/12/01
+18 VAC 110-20-20 Amended 18:12 VA.R. 1693 3/27/02
+18 VAC 110-20-270 Amended 18:12 VA.R. 1693 3/27/02
+18 VAC 110-20-280 Amended 18:12 VA.R. 1693 3/27/02
+18 VAC 110-20-285 Amended 18:12 VA.R. 1694 3/27/02
+18 VAC 110-20-430 Amended 18:12 VA.R. 1694 3/27/02
+18 VAC 112-10-10 through 18 VAC 112-10-120 Added 18:5 VA.R. 733 12/19/01
+18 VAC 112-20-10 Amended 17:25 VA.R. 3657 9/12/01
+18 VAC 112-20-10 emer Amended 18:3 VA.R. 429 11/1/01-10/31/02
+18 VAC 112-20-90 Amended 17:25 VA.R. 3658 9/12/01
+18 VAC 112-20-130 emer Amended 18:3 VA.R. 430 11/1/01-10/31/02
+18 VAC 112-20-131 emer Added 18:3 VA.R. 430 11/1/01-10/31/02
+18 VAC 112-20-135 emer Amended 18:3 VA.R. 431 11/1/01-10/31/02
+18 VAC 112-20-135 Amended 18:8 VA.R. 1121 1/30/02
+18 VAC 112-20-136 emer Added 18:3 VA.R. 431 11/1/01-10/31/02
+18 VAC 112-20-140 emer Amended 18:3 VA.R. 431 11/1/01-10/31/02
+18 VAC 112-20-150 Amended 18:8 VA.R. 1121 1/30/02
+18 VAC 112-20-151 Added 18:8 VA.R. 1121 1/30/02
+18 VAC 115-10-10 Amended 18:1 VA.R. 32 10/24/01
+18 VAC 115-10-20 Amended 18:1 VA.R. 32 10/24/01
+18 VAC 115-10-30 Amended 18:1 VA.R. 32 10/24/01
+18 VAC 115-10-40 Amended 18:1 VA.R. 32 10/24/01
+18 VAC 115-10-60 Amended 18:1 VA.R. 32 10/24/01
+18 VAC 115-10-70 Amended 18:1 VA.R. 32 10/24/01
+18 VAC 115-10-80 Amended 18:1 VA.R. 32 10/24/01
+18 VAC 115-10-100 Amended 18:1 VA.R. 32 10/24/01
+18 VAC 125-10-10 Amended 18:12 VA.R. 1694 3/27/02
+18 VAC 125-10-20 Amended 18:12 VA.R. 1694 3/27/02
+18 VAC 125-10-30 Amended 18:12 VA.R. 1695 3/27/02
+18 VAC 125-10-40 Amended 18:12 VA.R. 1695 3/27/02
+18 VAC 125-10-60 Amended 18:12 VA.R. 1695 3/27/02
+18 VAC 125-10-70 Amended 18:12 VA.R. 1695 3/27/02
+18 VAC 125-10-80 Amended 18:12 VA.R. 1695 3/27/02
+18 VAC 125-10-100 Amended 18:12 VA.R. 1695 3/27/02
+18 VAC 145-20-10 Amended 18:7 VA.R. 1059 1/16/02
+18 VAC 145-20-20 through 18 VAC 145-20-50 Repealed 18:7 VA.R. 1059 1/16/02
+18 VAC 145-20-70 Amended 18:7 VA.R. 1059 1/16/02
+18 VAC 145-20-80 Repealed 18:7 VA.R. 1059 1/16/02
+18 VAC 145-20-90 Amended 18:7 VA.R. 1059 1/16/02
+18 VAC 145-20-91 Added 18:7 VA.R. 1060 1/16/02
+18 VAC 145-20-100 Amended 18:7 VA.R. 1060 1/16/02
+18 VAC 145-20-110 Repealed 18:7 VA.R. 1060 1/16/02
+18 VAC 145-20-111 Added 18:7 VA.R. 1060 1/16/02
+18 VAC 145-20-120 Amended 18:7 VA.R. 1060 1/16/02
+18 VAC 145-20-130 Amended 18:7 VA.R. 1060 1/16/02
+18 VAC 145-20-140 Amended 18:7 VA.R. 1060 1/16/02
+18 VAC 145-20-150 Repealed 18:7 VA.R. 1060 1/16/02
+18 VAC 145-20-151 Added 18:7 VA.R. 1060 1/16/02
+18 VAC 145-20-160 Amended 18:7 VA.R. 1060 1/16/02
+18 VAC 145-20-170 Amended 18:7 VA.R. 1060 1/16/02
+18 VAC 150-10-10 through 18 VAC 150-10-40 Amended 17:24 VA.R. 3567 9/12/01
+18 VAC 150-10-60 Amended 17:24 VA.R. 3567 9/12/01
+18 VAC 150-10-70 Amended 17:24 VA.R. 3567 9/12/01
+18 VAC 150-10-80 Amended 17:24 VA.R. 3567 9/12/01
+
+Cumulative Table of VAC Sections Adopted, Amended, or Repealed
+Volume 18, Issue 13 Monday, March 11, 2002
+1745
+SECTION NUMBER ACTION CITE EFFECTIVE DATE
+18 VAC 150-10-100 Amended 17:24 VA.R. 3567 9/12/01
+Title 20. Public Utilities and Telecommunications
+20 VAC 5-302-10 Amended 18:9 VA.R. 1222 12/14/01
+20 VAC 5-302-20 Amended 18:9 VA.R. 1222 12/14/01
+20 VAC 5-302-30 Repealed 18:9 VA.R. 1225 12/14/01
+20 VAC 5-302-40 Added 18:9 VA.R. 1226 12/14/01
+20 VAC 5-312-10 through 20 VAC 5-312-110 Added 17:22 VA.R. 3351-3364 8/1/01
+20 VAC 5-312-10 Amended 18:4 VA.R. 613 10/10/01
+20 VAC 5-312-10 Erratum 18:7 VA.R. 1064 --
+20 VAC 5-312-70 Amended 18:4 VA.R. 614 10/10/01
+20 VAC 5-312-70 Erratum 18:7 VA.R. 1064 --
+20 VAC 5-312-80 Amended 18:4 VA.R. 615 10/10/01
+20 VAC 5-312-80 Erratum 18:7 VA.R. 1064 --
+20 VAC 5-325-10 through 20 VAC 5-325-110 Added 17:23 VA.R. 3464-3466 7/1/01
+20 VAC 5-400-10 through 20 VAC 5-400-60 Repealed 18:4 VA.R. 619-628 10/17/01
+20 VAC 5-400-90 Repealed 18:9 VA.R. 1228 12/14/01
+20 VAC 5-400-100 through 20 VAC 5-400-170 Repealed 18:4 VA.R. 629 10/17/01
+20 VAC 5-400-190 Repealed 18:4 VA.R. 630 10/17/01
+20 VAC 5-400-200 Repealed 18:4 VA.R. 632 10/17/01
+20 VAC 5-401-10 through 20 VAC 5-401-50 Added 18:4 VA.R. 619-620 10/17/01
+20 VAC 5-403-10 through 20 VAC 5-403-70 Added 18:4 VA.R. 621-627 10/17/01
+20 VAC 5-405-10 through 20 VAC 5-405-130 Added 18:5 VA.R. 735-736 10/23/01
+20 VAC 5-407-10 through 20 VAC 5-407-70 Added 18:9 VA.R. 1228-1230 12/14/01
+20 VAC 5-409-10 through 20 VAC 5-409-70 Added 18:4 VA.R. 627-628 10/17/01
+20 VAC 5-411-10 through 20 VAC 5-411-90 Added 18:4 VA.R. 628-629 10/17/01
+20 VAC 5-413-10 through 20 VAC 5-413-40 Added 18:4 VA.R. 629 10/17/01
+20 VAC 5-415-10 Added 18:4 VA.R. 629 10/17/01
+20 VAC 5-415-20 Added 18:4 VA.R. 629 10/17/01
+20 VAC 5-419-10 through 20 VAC 5-419-40 Added 18:4 VA.R. 630-632 10/17/01
+20 VAC 5-421-10 Added 18:4 VA.R. 632 10/17/01
+20 VAC 5-421-20 Added 18:4 VA.R. 632 10/17/01
+Title 22. Social Services
+22 VAC 20-30-10 through 22 VAC 20-30-60 Amended 17:23 VA.R. 3466-3468 *
+22 VAC 20-30-70 Repealed 17:23 VA.R. 3468 *
+22 VAC 20-30-80 through 22 VAC 20-30-140 Amended 17:23 VA.R. 3468-3469 *
+22 VAC 20-30-150 Added 17:23 VA.R. 3469 *
+22 VAC 40-41-10 Amended 18:12 VA.R. 1696 4/1/02
+22 VAC 40-41-20 Amended 18:12 VA.R. 1696 4/1/02
+22 VAC 40-41-40 Amended 18:12 VA.R. 1696 4/1/02
+22 VAC 40-41-50 Amended 18:12 VA.R. 1696 4/1/02
+22 VAC 40-41-55 Added 18:12 VA.R. 1696 4/1/02
+22 VAC 40-71-10 emer Amended 17:24 VA.R. 3568 10/9/01-10/8/02
+22 VAC 40-71-20 emer Amended 17:24 VA.R. 3571 10/9/01-10/8/02
+22 VAC 40-71-30 emer Amended 17:24 VA.R. 3572 10/9/01-10/8/02
+22 VAC 40-71-50 emer Amended 17:24 VA.R. 3572 10/9/01-10/8/02
+22 VAC 40-71-60 emer Amended 17:24 VA.R. 3572 10/9/01-10/8/02
+22 VAC 40-71-80 emer Amended 17:24 VA.R. 3573 10/9/01-10/8/02
+22 VAC 40-71-90 emer Amended 17:24 VA.R. 3573 10/9/01-10/8/02
+22 VAC 40-71-110 emer Amended 17:24 VA.R. 3573 10/9/01-10/8/02
+22 VAC 40-71-130 emer Amended 17:24 VA.R. 3574 10/9/01-10/8/02
+22 VAC 40-71-150 through 22 VAC 40-71-180 emer Amended 17:24 VA.R. 3574-3579 10/9/01-10/8/02
+22 VAC 40-71-210 emer Amended 17:24 VA.R. 3579 10/9/01-10/8/02
+22 VAC 40-71-270 emer Amended 17:24 VA.R. 3579 10/9/01-10/8/02
+                                                       
+* Effective date suspended in 18:1 VA.R. 32.
+
+Cumulative Table of VAC Sections Adopted, Amended, or Repealed
+Virginia Register of Regulations
+1746
+SECTION NUMBER ACTION CITE EFFECTIVE DATE
+22 VAC 40-71-275 emer Added 17:24 VA.R. 3580 10/9/01-10/8/02
+22 VAC 40-71-280 emer Amended 17:24 VA.R. 3580 10/9/01-10/8/02
+22 VAC 40-71-290 emer Amended 17:24 VA.R. 3580 10/9/01-10/8/02
+22 VAC 40-71-310 emer Amended 17:24 VA.R. 3580 10/9/01-10/8/02
+22 VAC 40-71-330 emer Amended 17:24 VA.R. 3580 10/9/01-10/8/02
+22 VAC 40-71-360 emer Amended 17:24 VA.R. 3580 10/9/01-10/8/02
+22 VAC 40-71-410 emer Amended 17:24 VA.R. 3580 10/9/01-10/8/02
+22 VAC 40-71-440 emer Amended 17:24 VA.R. 3580 10/9/01-10/8/02
+22 VAC 40-71-450 emer Amended 17:24 VA.R. 3580 10/9/01-10/8/02
+22 VAC 40-71-460 emer Amended 17:24 VA.R. 3581 10/9/01-10/8/02
+22 VAC 40-71-480 emer Amended 17:24 VA.R. 3581 10/9/01-10/8/02
+22 VAC 40-71-490 emer Amended 17:24 VA.R. 3581 10/9/01-10/8/02
+22 VAC 40-71-530 through 22 VAC 40-71-600 emer Amended 17:24 VA.R. 3582-3584 10/9/01-10/8/02
+22 VAC 40-71-630 through 22 VAC 40-71-700 emer Amended 17:24 VA.R. 3584-3589 10/9/01-10/8/02
+22 VAC 40-560 Repealed 18:5 VA.R. 736 12/19/01
+22 VAC 40-690 (Forms) Amended 18:7 VA.R. 1061 --
+22 VAC 40-705-10 emer Amended 18:5 VA.R. 784 1/1/02-12/31/02
+22 VAC 40-705-40 through 22 VAC 40-705-90 emer Amended 18:5 VA.R. 786-790 1/1/02-12/31/02
+22 VAC 40-705-110 through 22 VAC 40-705-160 emer Amended 18:5 VA.R. 790-794 1/1/02-12/31/02
+22 VAC 40-705-180 emer Amended 18:5 VA.R. 794 1/1/02-12/31/02
+22 VAC 40-705-190 emer Amended 18:5 VA.R. 794 1/1/02-12/31/02
+22 VAC 40-730-10 Erratum 17:25 VA.R. 3679 --
+22 VAC 40-790 Repealed 18:5 VA.R. 736 12/19/01
+22 VAC 45-60 Repealed 18:11 VA.R. 1422 3/13/02
+22 VAC 45-70-10 through 22 VAC 45-70-40 Amended 18:11 VA.R. 1423-1424 3/13/02
+22 VAC 45-70-50 Repealed 18:11 VA.R. 1424 3/13/02
+22 VAC 45-70-60 through 22 VAC 45-70-80 Amended 18:11 VA.R. 1424-1425 3/13/02
+22 VAC 45-90 Repealed 18:11 VA.R. 1425 3/13/02
+22 VAC 45-110-10 through 22 VAC 45-110-50 Amended 18:11 VA.R. 1425-1426 3/13/02
+22 VAC 45-110-60 Repealed 18:11 VA.R. 1426 3/13/02
+Title 23. Taxation
+23 VAC 10-110-225 through 23 VAC 10-110-229 Added 18:11 VA.R. 1426-1430 3/13/02
+Title 24. Transportation and Motor Vehicles
+24 VAC 20-70-30 emer Amended 18:3 VA.R. 433 9/21/01-9/20/02
+24 VAC 30-40 Repealed 18:3 VA.R. 416 11/21/01
+24 VAC 30-41-10 through 24 VAC 30-41-760 Added 18:3 VA.R. 416-427 11/21/01
+24 VAC 30-71-160 Amended 18:5 VA.R. 737 12/19/01
+24 VAC 30-260-10 et seq. Repealed 17:25 VA.R. 3658 7/26/01
+24 VAC 30-370-10 et seq. Repealed 17:24 VA.R. 3567 9/12/01
+24 VAC 30-520-10 Amended 17:25 VA.R. 3658 7/26/01
+24 VAC 30-520-20 Amended 17:25 VA.R. 3658 7/26/01
+24 VAC 30-540-10 Added 17:23 VA.R. 3472 6/29/01
+24 VAC 30-540-20 Added 17:23 VA.R. 3472 6/29/01
+24 VAC 30-540-30 Added 17:23 VA.R. 3472 6/29/01
+24 VAC 30-540-40 Added 17:23 VA.R. 3472 6/29/01
+
+NOTICES OF INTENDED REGULATORY ACTION
+Symbol Key
+† Indicates entries since last publication of the Virginia Register
+Volume 18, Issue 13 Monday, March 11, 2002
+1747
+NOTICES OF INTENDED REGULATORY ACTION
+TITLE 2. AGRICULTURE
+DEPARTMENT OF AGRICULTURE AND CONSUMER
+SERVICES
+Notice of Intended Regulatory Action
+Notice is hereby given in accordance with § 2.2-4007 of the
+Code of Virginia that the Commissioner of Agriculture and
+Consumer Services intends to consider amending regulations
+entitled: 2 VAC 5-20. Standards for Classification of Real
+Estate as Devoted to Agricultural Use and to Horticultural
+Use Under the Virginia Land Use Assessment Law. The
+purpose of the proposed action is to review the regulation for
+effectiveness and continued need, including amending the
+regulation to satisfy the statutory amendment made by
+Chapter 705 of the 2001 Acts of Assembly. Under that
+provision, localities are authorized to waive, with respect to
+real estate devoted to the production of crops that require
+more than two years from initial planting until commercially
+feasible harvesting, any requirement contained in the
+regulation that requires the real estate to have been used for a
+particular purpose for a minimum length of time before
+qualifying as real estate devoted to agricultural use or
+horticultural use. The Commissioner of Agriculture and
+Consumer Services is to promulgate regulations to carry out
+the provisions of the act. The agency invites comment on
+whether there should be an adviser.
+The agency intends to hold a public hearing on the proposed
+action after publication in the Virginia Register.
+Statutory Authority: § 58.1-3230 of the Code of Virginia.
+Public comments may be submitted until 5 p.m., March 18,
+2002.
+Contact: Lawrence Redford, Regulatory Coordinator,
+Department of Agriculture and Consumer Services, 1100
+Bank St., Room 211, Richmond, VA 23219, telephone (804)
+371-8067, FAX (804) 371-7679 or e-mail
+lredford@vdacs.state.va.us.
+VA.R. Doc. No. R02-79; Filed November 15, 2001, 3:55 p.m.
+Notice of Intended Regulatory Action
+Notice is hereby given in accordance with § 2.2-4007 of the
+Code of Virginia that the State Board of Agriculture and
+Consumer Services intends to consider repealing regulations
+entitled: 2 VAC 5-340. Rules and Regulations for the
+Enforcement of the Virginia Weights and Measures Law.
+The purpose of the proposed action is to repeal the weights
+and measures regulation. Amendments to the Virginia
+Weights and Measures Law by the 1993 Session of the
+General Assembly have rendered the regulation ineffective.
+The 1993 amendments included the adoption by reference of
+sections of the National Institute of Standards and Technology
+(NIST), Handbook 130. The adopted sections of Handbook
+130 replaced and eliminated the need for regulations
+addressing labeling and method of sale. All remaining
+provisions are obsolete or are adequately addressed by other
+state laws or regulations. The agency invites comment on
+whether there should be an advisor.
+The agency intends to hold a public hearing on the proposed
+action after publication in the Virginia Register.
+Statutory Authority: § 3.1-926 of the Code of Virginia.
+Public comments may be submitted until 5 p.m., March 18,
+2002.
+Contact: Alan Rogers, Program Manager, Department of
+Agriculture and Consumer Services, 1100 Bank St., Room
+402, Richmond, VA 23219, telephone (804) 786-2476, FAX
+(804) 786-1571, or e-mail jrogers@vdacs.state.va.us.
+VA.R. Doc. No. R02-80; Filed November 15, 2001, 3:55 p.m.
+Notice of Intended Regulatory Action
+Notice is hereby given in accordance with § 2.2-4007 of the
+Code of Virginia that the State Board of Agriculture and
+Consumer Services intends to consider amending regulations
+entitled: 2 VAC 5-380. Rules and Regulations for the
+Enforcement of the Virginia Dealers in Agricultural
+Products Law. The purpose of the proposed action is to
+review the regulation for effectiveness and continued need,
+including extending the complaint deadline. The agency
+invites comment on whether there should be an advisor.
+The agency intends to hold a public hearing on the proposed
+action after publication in the Virginia Register.
+Statutory Authority: § 3.1-722.13 of the Code of Virginia.
+Public comments may be submitted until 5 p.m., March 18,
+2002.
+Contact: Alan Rogers, Program Manager, Department of
+Agriculture and Consumer Services, 1100 Bank St., Room
+402, Richmond, VA 23219, telephone (804) 786-2476, FAX
+(804) 786-1571, or e-mail jrogers@vdacs.state.va.us.
+VA.R. Doc. No. R02-81; Filed November 15, 2001, 3:55 p.m.
+Notice of Intended Regulatory Action
+Notice is hereby given in accordance with § 2.2-4007 of the
+Code of Virginia that the State Board of Agriculture and
+Consumer Services intends to consider amending regulations
+entitled: 2 VAC 5-390. Rules and Regulations for the
+Enforcement of the Virginia Seed Law. The purpose of the
+proposed action is to review the regulation for effectiveness
+and continued need, including clarifying 2 VAC 5-390-10,
+Methods of Inspecting, Sampling, Testing, and Application
+Tolerances; repealing 2 VAC 5-390-60, Weed Seeds and 2
+VAC 5-390-100, Origin; creating a new section to require the
+labeling of transgenic seed; and adding a section to allow the
+
+Notices of Intended Regulatory Action
+Virginia Register of Regulations
+1748
+sale and distribution of certain second-generation hybrid (F2)
+seed. The agency invites comment on whether there should
+be an advisor.
+The agency intends to hold a public hearing on the proposed
+action after publication in the Virginia Register.
+Statutory Authority: § 3.1-271 of the Code of Virginia.
+Public comments may be submitted until 5 p.m., March 18,
+2002.
+Contact: Alan Rogers, Program Manager, Department of
+Agriculture and Consumer Services, 1100 Bank St., Room
+402, Richmond, VA 23219, telephone (804) 786-2476, FAX
+(804) 786-1571, or e-mail jrogers@vdacs.state.va.us.
+VA.R. Doc. No. R02-82; Filed November 15, 2001, 3:55 p.m.
+Notice of Intended Regulatory Action
+Notice is hereby given in accordance with § 2.2-4007 of the
+Code of Virginia that the State Board of Agriculture and
+Consumer Services intends to consider amending regulations
+entitled: 2 VAC 5-420. Regulations for the Enforcement of
+the Virginia Gasoline and Motor Fuel Law. The purpose of
+the proposed action is to review the regulation for
+effectiveness and continued need. Among matters to be
+considered are amendments to address changes in the
+marketplace and technology now in use in the petroleum
+industry; modify the specifications for gasoline and diesel fuel
+to update all product specifications and testing methods of the
+American Society of Testing and Materials; establish minimum
+standards for all gasoline and diesel fuel sold in the
+Commonwealth; delete certain outdated provisions; amend
+the registration requirements of gasoline and diesel fuel to
+comply with the 1992 amendments to the Motor Fuels and
+Lubricating Oils Law; and update the notation for documents
+incorporated by reference to reflect all documents
+incorporated by the aforementioned actions. Since the
+amendments would be extensive, it is recommended that the
+amendment be accomplished by the repeal of the existing
+regulation and by the adoption of a new regulation
+concurrently. The agency invites comment on whether there
+should be an advisor.
+The agency intends to hold a public hearing on the proposed
+action after publication in the Virginia Register.
+Statutory Authority: § 59.1-156 of the Code of Virginia.
+Public comments may be submitted until 5 p.m., March 18,
+2002.
+Contact: Alan Rogers, Program Manager, Department of
+Agriculture and Consumer Services, 1100 Bank St., Room
+402, Richmond, VA 23219, telephone (804) 786-2476, FAX
+(804) 786-1571, or e-mail jrogers@vdacs.state.va.us.
+VA.R. Doc. No. R02-84; Filed November 15, 2001, 3:55 p.m.
+Notice of Intended Regulatory Action
+Notice is hereby given in accordance with § 2.2-4007 of the
+Code of Virginia that the State Board of Agriculture and
+Consumer Services intends to consider repealing regulations
+entitled: 2 VAC 5-470. Rules and Regulations Pertaining to
+the Registration and Certification of Grape Nursery Stock.
+Virginia grape nursery stock growers have shown no interest
+in participation in this voluntary program for more than 10
+years. This lack of interest is attributed to the realization that
+virus-free certified grape nursery stock does not bring any
+economic benefit when offering the stock for sale. Grape
+nursery stock that is not certified as virus-free must still meet
+pest cleanliness requirements or "apparent disease-free"
+status for interstate movement as required by the Plants and
+Plant Products Inspection Law (§  3.1-188.32 et seq. of the
+Code of Virginia). The agency invites comment on whether
+there should be an advisor.
+The agency intends to hold a public hearing on the proposed
+action after publication in the Virginia Register.
+Statutory Authority: § 3.1-188.35 of the Code of Virginia.
+Public comments may be submitted until 5 p.m., March 18,
+2002.
+Contact: Frank M. Fulgham, Program Manager, Department
+of Agriculture and Consumer Services, 1100 Bank St., Room
+703, Richmond, VA 23219, telephone (804) 786-3515, FAX
+(804) 371-7793, or e-mail ffulgham@vdacs.state.va.us.
+VA.R. Doc. No. R02-83; Filed November 15, 2001, 3:55 p.m.
+w  ––––––––––––––––––  w
+TITLE 12. HEALTH
+DEPARTMENT OF MEDICAL ASSISTANCE
+SERVICES
+† Withdrawal of Notice of Intended Regulatory
+Action
+Notice is hereby given that the Department of Medical
+Assistance Services has WITHDRAWN the Notice of Intended
+Regulatory Action for 12 VAC 30-90, Methods and
+Standards for Establishing Payment Rates-Long Term
+Care: Nursing Home Payment System , which was initially
+published in 16:3 VA.R. 289 October 25, 1999.
+Contact: Victoria P. Simmons, Regulatory Coordinator,
+Department of Medical Assistance Services, 600 E. Broad St.,
+Suite 1300, Richmond, VA 23219, telephone (804) 786-7959
+or FAX (804) 786-1680.
+VA.R. Doc. No. R00-20; Filed February 11, 2002, 4:02 p.m.
+Notice of Intended Regulatory Action
+Notice is hereby given in accordance with § 2.2-4007 of the
+Code of Virginia that the Department of Medical Assistance
+Services intends to consider amending regulations entitled:
+12 VAC 30-120. Waivered Services: Home and
+Community-Based Care Waiver Services for Elderly and
+Disabled Individuals. The purpose of the proposed action is
+to provide coverage of personal emergency response systems
+(PERS) for individuals who are eligible for this waiver's
+services under the authority of DMAS' Elderly and Disabled
+Program. This PERS service will help to protect the safety and
+
+Notices of Intended Regulatory Action
+Volume 18, Issue 13 Monday, March 11, 2002
+1749
+welfare of individuals who live in the community but live alone
+or are alone for significant parts of the day. These PERS
+devices will enable such individuals to signal for help in
+emergencies.
+The agency does not intend to hold a public hearing on the
+proposed regulation after publication in the Virginia Register.
+Statutory Authority: § 32.1-325 of the Code of Virginia.
+Public comments may be submitted until March 27, 2002, to
+Vivian Horn, Analyst, Division of Long Term Care, Department
+of Medical Assistance Services, 600 East Broad Street, Suite
+1300, Richmond, VA 23219.
+Contact: Victoria P. Simmons, Regulatory Coordinator,
+Department of Medical Assistance Services, 600 E. Broad St.,
+Suite 1300, Richmond, VA 23219, telephone (804) 786-7959
+or FAX (804) 786-1680.
+VA.R. Doc. No. R02-126; Filed January 31, 2002, 7:54 a.m.
+w  ––––––––––––––––––  w
+
+PROPOSED REGULATIONS
+For information concerning Proposed Regulations, see Information Page.
+Symbol Key
+Roman type indicates existing text of regulations.  Italic type indicates proposed new text.
+Language which has been stricken indicates proposed text for deletion.
+Volume 18, Issue 13 Monday, March 11, 2002
+1750
+PROPOSED REGULATIONS
+TITLE 20. PUBLIC UTILITIES AND
+TELECOMMUNICATIONS
+STATE CORPORATION COMMISSION
+Title of Regulation:  20 VAC 5-312. Rules Governing Retail
+Access to Competitive Energy Services (amending
+20 VAC 5-312-100; adding 20 VAC 5-312-120).
+Statutory Authority: §§ 12.1-13, 56-235.8, and 56-581.1 of the
+Code of Virginia.
+Summary:
+The proposed amendment deletes subsection H of 20  VAC
+5-312-100, an existing provision addressing interval
+metering, from the load profiling provisions. Similar but
+revised language from deleted subsection H of 20  VAC 5-
+312-100 is included in the proposed section for electricity
+metering, 20  VAC 5-312-120. The purpose of the newly
+proposed electricity metering section is to ensure the
+availability of metering services that will enhance the
+development of a competitive electricity market in Virginia.
+The proposed rules require the local distribution company to
+provide interval metering services, including access to
+interval data, to customers or the customer’s authorized
+competitive service provider. The rules address interval
+metering for customers that already receive interval
+metering as the basic metering service; how the local
+distribution company shall respond to requests for interval
+metering; the options the local distribution company must
+provide to retail customers and their authorized competitive
+service providers to access unedited interval data; reading
+and storage of interval data, as well as provision of
+historical data relative to interval meters; and requests for
+special metering functionality.
+Public Comments: On or before March 25, 2002, interested
+parties may file with the Clerk of the Commission, c/o
+Document Control Center, P.O. Box 2118, Richmond, Virginia
+23218, an original and 15 copies of comments and/or a
+request for hearing on the February 14, 2002, staff report and
+Proposed Rules Governing Electricity Metering. All filings shall
+reference Case No. PUE010298, and a copy shall be served
+on all interested parties on the service list of this case.
+Any request for hearing on the Proposed Rules Governing
+Electricity Metering shall state in detail why a hearing is
+necessary. Such a request should identify the factual issues
+likely in dispute upon which the party seeks hearing, together
+with the evidence expected to be introduced at any hearing. If
+no request for hearing is received, the commission may enter
+an order promulgating rules upon the basis of the written
+pleadings filed.
+Agency Contact:  W. Timothy Lough, Division of Energy
+Regulation, State Corporation Commission, 1300 East Main
+Street, Fourth Floor, Richmond, Virginia 23219, telephone
+(804) 371-9590 or e-mail tlough@scc.state.va.us.
+AT RICHMOND, FEBRUARY 19, 2002
+COMMONWEALTH OF VIRGINIA
+At the relation of the
+STATE CORPORATION COMMISSION
+CASE NO. PUE010298
+Ex parte: In the matter of
+establishing rules and regulations
+pursuant to the Virginia Electric
+Utility Restructuring Act for
+Competitive Metering Services
+ORDER INVITING COMMENTS
+On February 14, 2002, the Staff of the State Corporation
+Commission ("Staff"), filed with the State Corporation
+Commission ("Commission") a report presenting proposed
+rules for competitive electricity metering services pursuant to
+§ 56-581.1 of the Code of Virginia, and the Commission's
+Order in this docket of December  21, 2001. The Commission
+finds that interested parties to this proceeding shall have the
+opportunity to file comments and request a hearing on the
+Staff's report and the proposed rules.
+Accordingly, IT IS ORDERED THAT:
+(1) On or before March 25, 2002, interested parties may file
+with the Clerk of the Commission, c/o Document Control
+Center, P.O. Box 2118, Richmond, Virginia 23218, an original
+and fifteen (15) copies of comments and/or a request for
+hearing on the February 14, 2002, Staff report and Proposed
+Rules Governing Electricity Metering. All filings shall reference
+Case No.  PUE010298, and a copy shall be served on all
+interested parties appearing on the service list to this Order.
+(2) Any request for hearing on the Proposed Rules Governing
+Electricity Metering shall state in detail why a hearing is
+necessary. Such a request should identify the factual issues
+likely in dispute upon which the party seeks hearing, together
+with the evidence expected to be introduced at any hearing. If
+no request for hearing is received, the Commission may enter
+an order promulgating rules upon the basis of the written
+pleadings filed.
+AN ATTESTED COPY hereof shall be sent by the Clerk of the
+Commission to: Christy McCormick, Esquire, Division of
+Consumer Counsel, Office of Attorney General, 900 East Main
+Street, 2nd  Floor, Richmond, Virginia 23219; Ron Sewell,
+P.E., Vice President, Utiliread, 1150 Northmeadow Parkway,
+Suite 100, Roswell, Georgia 30076; Philip  J. Bray, Esquire,
+and Robert C. Carder, Jr., Allegheny Power, 10435
+Downsville Pike, Hagerstown, Maryland 21740; Eric
+Matheson, AES NewEnergy, #2 Penn Center, 1500  JFK
+Boulevard, Floor  2, Suite  222, Philadelphia, Pennsylvania
+
+Proposed Regulations
+Volume 18, Issue 13 Monday, March 11, 2002
+1751
+19102; Carter Glass IV, Esquire, Troutman Sanders Mays  &
+Valentine, L.L.P., P.O. Box  1122, Richmond, Virginia 23218-
+1122; Louis R. Monacell, Esquire, Edward L. Petrini, Esquire,
+and Cliona M. Robb, Esquire, Christian  & Barton, L.L.P.,
+909 East Main Street, Suite  1200, Richmond, Virginia 23219-
+3095; Anthony Gambardella, Esquire, Woods, Rogers  &
+Hazlegrove, P.L.C., 823  East Main Street, Suite  1200,
+Richmond, Virginia 23219; Guy T. Tripp, III, Esquire, Hunton &
+Williams, Riverfront Plaza, East Tower, 951  East Byrd Street,
+Richmond, Virginia 23219-4074; Dennis McDowell, Conectiv,
+P.O. Box  9239, Newark, Delaware 19714-9239; Jack
+Greenhalgh, Energy Consultants, Inc., 421  South Lynnhaven
+Road, Suite 101, Virginia Beach, Virginia 23452; Emmet Kelly,
+Manager Regulatory Affairs, Itron, Inc., 2019 Hillcroft Drive,
+Forest Hill, Maryland 21050; George C. Roberts, Director,
+Schlumberger, 5430 Metric Place, Norcross, Georgia 30092;
+Carolyn L. Conrad, Regulatory Analyst, Allegheny Energy
+Supply Co., LLC., 4350 Northern Pike, Monroeville,
+Pennsylvania 15146; Deborah J. Henry, Esquire, Allegheny
+Energy Service Corporation, 800  Cabin Hill Drive,
+Greensburg, Pennsylvania 15601; Donald  R. Hayes, Senior
+Attorney, Washington Gas Light Company, 1100  H Street,
+N.W., Washington, D.C. 20080; John  A. Pirko, Esquire,
+LeClair Ryan, P.C., 4201  Dominion Boulevard, Suite  200,
+Glen Allen, Virginia 23060; Robert  A. Omberg, Esquire,
+Virginia, Maryland  & Delaware Association of Electric
+Cooperatives, Innsbrook Corporate Center, 4201  Dominion
+Boulevard, First Floor, P.O. Box  2340, Glen Allen, Virginia
+23058; Stephen H. Watts, II, Esquire, McGuireWoods L.L.P.,
+One James Center, 901 East Cary Street, Richmond, Virginia
+23219-4030; Karen  L. Bell, Esquire, Do minion Resources
+Services, Inc., P.O. Box 26532, Richmond, Virginia 23261; C.
+W. Sutherland, Jr., Town Manager, Town of Wytheville, P.O.
+Box 533, Wytheville, Virginia 23482; R. Lance Terpenny,
+Chairman, VML/VACO AEP Steering Committee, 100  East
+Main Street, Christiansburg, Virginia 24073; Howard  W.
+Dobbins, Esquire, and Thomas  B. Nicholson, Esquire,
+Williams, Mullen, Clark & Dobbins, P.O. Box 1320, Richmond,
+Virginia 23210; Andre Chon, E-S Biz Chopin Building,
+258 Chapman Road, Suite 204, Newark, Delaware 1 9702;
+Marguerite Bourgeois, Olameter, Inc., 2000 McGill College
+Avenue, Suite 50, Montreal, Quebec H3A3H3; Martha
+Duggan, New Power Company, 3102 North Sixth Street,
+Arlington, Virginia 22201; Ann Templeman, Virginia Natural
+Gas, Inc., 5100  East Virginia B each Boulevard, Norfolk,
+Virginia 23502; Paul Gromer, Peregrine Energy, 77 North
+Washington Street, Boston, Massachusetts 02114; Michael
+O'Conner, NCS Pearson, 2412 Dakota Lakes Drive, Oak Hill,
+Virginia 20171; Craig G. Goodman, President, National
+Energy Marketers Association, 3333 K Street, N.W., Suite
+425, Washington, D.C. 20007; and the Commission's Office of
+General Counsel and Divisions of Energy Regulation and
+Economics and Finance.
+20 VAC 5-312-100. Load profiling.
+A. The local distribution company shall conduct its load
+profiling activities in a nondiscriminatory and reasonably
+transparent manner.
+B. The local distribution company shall ensure that profile
+classes are easily identifiable, that load profiles used are
+representative of the customer class being profiled, and that
+customer loads are represented in a nondiscriminatory
+manner. Load profiles and load profiling methodologies shall
+be reviewable and verifiable by the State Corporation
+Commission.
+C. The local distribution company shall provide a competitive
+service provider, through the appropriate regulatory process,
+access to sample data, excluding any customer -specific
+identifier, that is necessary to verify the validity and reliability
+of load profiles and methodologies.
+D. The local distribution company shall use a load profiling
+method that balances ease of implementation with the need
+for the load profile to reasonably represent and predict the
+customer's actual use. The method used shall balance the
+need for accuracy, cost -effectiveness for the market,
+predictability, technical innovation, lead time to implement,
+demonstrated need for market data, and sample bias. The
+validity of the approach needs to be reconfirmed periodically
+or as markets evolve, and corresponding load profiles shall be
+updated accordingly and made available to competitive
+service providers.
+E. The local distribution company shall make available to a
+competitive service provider the validated and edited
+customer class or segment load profile via a website in a
+read-only, downloadable format or by other appropriate
+cost-effective electronic media. The information shall be date
+stamped with the date posted and the date created, and the
+website or other electronic media shall clearly indicate when
+updated information has become available.
+F. A customer's assigned load profile shall remain the same
+regardless of the provider of electricity supply service.
+Customer loads that are not metered, such as streetlights,
+may be represented by load profiles deemed to closely reflect
+their known patterns of usage.
+G. The load sample may include both customers served by
+the local distribution company, or the default service provider
+as determined by the State Corporation Commission pursuant
+to § 56-585 of the Code of Virginia, and cust omers served by
+a competitive service provider, such that a customer is not
+automatically removed from the load sample when the
+customer begins to receive service from a competitive service
+provider.
+H. Upon a customer's request, the local distribution company
+shall provide interval metering service to the customer at the
+net incremental cost above the basic metering service
+provided by the local distribution company. If the local
+distribution company provides interval metering as the basic
+metering service in accordance with its applicable tariff,
+interval metering of a customer's load shall continue to be
+required if such customer purchases electricity supply service
+from a competitive service provider.
+I. H. The local distribution company shall post its distribution
+and transmission loss factors via the appropriate electronic
+methodology.
+20 VAC 5-312-120. Electricity metering.
+A. If the local distribution company provides interval metering
+as the basic metering service in accordance with its applicable
+tariff, interval metering of a customer's load shall continue to
+
+Proposed Regulations
+Virginia Register of Regulations
+1752
+be required if the customer purchases electricity supply
+service from a competitive service provider. Unless other
+arrangements are agreed upon between the local distribution
+company and the customer, the local distribution company
+may remove the interval meter if the customer’s load
+deteriorates below previously established interval metering
+thresholds.
+B. Upon a customer's request, the local distribution company
+shall provide interval metering service to the customer at the
+net incremental cost above the basic metering service
+provided by the local distribution company. The local
+distribution company shall reply to the customer in writing
+within five business days of the request for interval metering
+service, acknowledging the request and identifying the
+prerequisites and proposed process for completing the work.
+The local distribution company shall complete the work within
+45 calendar days, or as promptly as working conditions
+permit.
+C. The local distribution company shall offer each of the
+following options to customers or their authorized competitive
+service provider to access unedited interval data consistent
+with the local distribution company’s communication protocol:
+(i) read-only electronic access to the interval billing meter, (ii)
+receipt of a stream of data pulses proportional to energy
+usage, and (iii) both of the foregoing.
+D. The local distribution company shall read interval meters at
+a frequency in accordance with its applicable terms and
+conditions and shall store interval meter data at intervals
+compatible with wholesale load settlement requirements.
+Interval meter data may be estimated on occasion as
+necessary. The local distribution company shall make
+available to customers or their authorized competitive service
+provider 12 months of historical edited interval data through
+electronic communication medium or mail, as mutually
+agreed.
+E. The local distribution company shall consider reasonable
+requests from customers or their authorized competitive
+service provider to evaluate special metering functionality and
+shall reply to the requests in writing within five business days,
+acknowledging the request and identifying the cost and
+process for completing the work. The local distribution
+company shall complete the work within 45 calendar days, or
+as promptly as working conditions permit.
+VA.R. Doc. No. R02-130; Filed February 20, 2002, 11:12 a.m.
+w –––––––––––––––––– w
+
+FINAL REGULATIONS
+For information concerning Final Regulations, see Information Page.
+Symbol Key
+Roman type indicates existing text of regulations.  Italic type indicates new text.  Language which has been stricken indicates
+text to be deleted.  [Bracketed language] indicates a change from the proposed text of the regulation.
+Volume 18, Issue 13 Monday, March 11, 2002
+1753
+FINAL REGULATIONS
+TITLE 18.  PROFESSIONAL AND
+OCCUPATIONAL LICENSING
+BOARD OF PSYCHOLOGY
+Title of Regulation: 18 VAC 125-30. Regulations Governing
+the Certification of Sex Offender Treatment Providers
+(amending 18 VAC 125-30-10 through 18  VAC 125-30-50,
+18 VAC 125-30-80, and 18  VAC 125-30-90; repealing
+18 VAC 125-30-60).
+Statutory Authority: §§ 54.1-2400 and 54.1-3605 of the Code
+of Virginia.
+Effective Date: April 10, 2002.
+Summary:
+The amendments make the miscellaneous fees consistent
+with other professions regulated by the board, provide
+clarification about supervised experience required prior to
+certification, and revise reinstatement requirements. The
+number of clock hours of required training remains at 50,
+but more of those hours must be in subjects specific to sex
+offender assessment and treatment interventions.
+Summary of Public Comments and Agency's Response:   No
+public comments were received by the promulgating agency.
+Agency Contact: Evelyn B. Brown, Executive Director, Board
+of Psychology, 6606 W. Broad Street, 4th Floor, Richmond,
+VA 23230-1717, telephone (804) 662-9913 and FAX (804)
+662-9943.
+18 VAC 125-30-10. Definitions.
+The following words and terms when used in this chapter shall
+have the following meanings, unless the context clearly
+indicates otherwise:
+"Ancillary services"  means training in anger management,
+stress management, assertiveness, social skills, substance
+abuse avoidance and sex education as part of an identified
+sex offender treatment provider program.
+"Applicant" means an individual who has submitted a
+completed application with documentation and the appropriate
+fees to be examined for certification as a sex offender
+treatment provider.
+"Assessment" means using specific techniques of evaluation
+and measurement to collect facts related to sexually abusive
+thoughts and behaviors contributing to sexual offense.
+"Board" means the Virginia Board of Psychology.
+"Certified sex offender treatment provider"  means a person
+who is certified to provide treatment to sex offenders and who
+provides such services in accordance with the provisions of
+§§ 54.1-2924.1, 54.1-3005, 54.1-3505, 54.1-3609, 54.1-3610,
+54.1-3611, and 54.1 -3705 of the Code of Virginia and the
+regulations promulgated pursuant to these provisions.
+"Competency area"  means an area in which a person
+possesses knowledge and skills and the ability to apply them
+in the clinical setting.
+"Sex offender"  means (i) any person who has been
+adjudicated or convicted of a sex offense or has a founded
+child sexual abuse status by the Department of Social
+Services; (ii) any person for whom any court has found
+sufficient evidence without specific finding of guilt of
+committing a felony or misdemeanor which may be
+reasonably inferred to be sexually motivated; or (iii) any
+person who admits to or acknowledges behavior which would
+result in adjudication, conviction, or a founded child sexual
+abuse status.
+"Sex offense"  means behavior in violation of any of the
+following statutes in the Code of Virginia: §  18.2-48 in part
+(abduction of any person with intent to defile such person),
+§ 18.2-60.3 in part (includes on ly those instances in which
+sexual motivation can be reasonably inferred), §  18.2-61,
+§ 18.2-63, §  18.2-64.1, §  18.2-67.1, §  18.2-67.2,
+§ 18.2-67.2:1, §  18.2-67.3, §  18.2-67.4, §  18.2-67.5,
+§ 18.2-130 in part (includes only those instances in which
+sexual motivation can be reasonable inferred), subsection A of
+§ 18.2-361 in part "If any person carnally knows in any
+manner any brute animal" and subsection B §  18.2-361 in its
+entirety, §  18.2-366, §  18.2-370, §  18.2-370.1, §  18.2-374.1
+(not to include plethysmographic testing materials in the
+possession of qualified mental health professionals or
+technicians), § 18.2-387.
+"Supervision" means the ongoing process performed by a
+supervisor who monitors the performance of the person
+supervised and provides regular documented individual
+consultation, guidance and instruction with respect to the skills
+and competencies of the person providing sex offender
+treatment services.
+"Supervisor" means an individual who assumes full
+responsibility for the education and training activities of a
+person as it relates to sex offender treatment and provides the
+supervision required by such a person. The supervisor must
+shall be a certified sex offender treatment provider and
+licensed by the Board of Medicine ;, Nursing ; Licensed
+Professional Counselors, Marriage and Family Therapists,
+and Substance Abuse Professionals;, Counseling, Psychology
+or Social Work.
+"Treatment" means therapeutic intervention to change
+sexually abusive thoughts and behaviors which specifically
+addresses the occurrence and dynamics of sexual behavior
+and utilizes specific strategies to promote change.
+
+Final Regulations
+Virginia Register of Regulations
+1754
+18 VAC 125-30-20. Fees required by the board.
+A. The board has established the following fees applicable to
+the certification of sex offender treatment providers:
+Registration of supervision $50
+Add or change supervisor $25
+Application processing and initial certification fee $90
+Certification renewal $75
+Duplicate certificate $10 $5
+Late renewal $25
+Reinstatement fee of an expired certificate $50 $125
+Replacement of or additional wall certificate $15
+Returned check $15 $25
+Reinstatement following revocation or suspension $500
+B. Fees shall be paid by check or money order made payable
+to the Treasurer of Virginia and forwarded to the Board of
+Psychology. All fees are nonrefundable.
+18 VAC 125-30-30. Prerequisites to certification.
+A. A candidate for certification as a sex offender treatment
+provider shall meet all the requirements of this chapter.
+B. A. Every applicant for certification by the board shall:
+1. Meet the educational requirements prescribed in 18 VAC
+125-30-40;
+2. Meet the experience requirements prescribed in 18  VAC
+125-30-50 and 18 VAC 125-30-60;
+3. Submit to the executive director of the board:
+a. A completed application form;
+b. Documented evidence of having fulfilled the education,
+experience and supervision set forth in 18  VAC
+125-30-40, and  18  VAC 125 -30-50, and 18  VAC
+125-30-60; and
+c. Reference letters from three [  licensed ] health care
+professionals familiar with and attesting to the applicant's
+skills and experience.
+C. B. The board may certify by endorsement an individual who
+can document current certification as a sex offender treatment
+provider in good standing obtained by standards substantially
+equivalent to those outlined in this chapter as verified by an
+out-of-state certifying agency on a board-approved form.
+18 VAC 125-30-40. Educational requirements.
+An applicant for certification as a sex offender treatment
+provider shall:
+1. Document completion of one of the following degrees:
+a. A master's or doctoral degree in social work,
+psychology, counseling, or nursing from a regionally
+accredited university;
+b. The degree of Doctor of Medicine or Doctor of
+Osteopathic Medicine from an institution that is approved
+by an accrediting agency recognized by the Virginia
+Board of Medicine; or
+c. A comparable degree acceptable to the board.
+Graduates of institutions which that are not accredited by an
+acceptable accrediting agency shall establish the
+equivalency of their education to the educational
+requirements of the Virginia Board of Social Work ;,
+Psychology; Licensed Professional Counselors, Marriage
+and Family Therapists, and Substance Abuse
+Professionals;, Counseling, Nursing or Medicine.
+2. Provide documentation of 50 clock hours of training
+acceptable to the board in the following areas, with at least
+10 15 clock hours in each area identified in subdivisions 2 a
+and b of this section, 10 clock hours in each area identified in
+subdivision 2 c of this section, and five clock hours in each
+area identified in subdivisions 2 d and e of this section:
+a. Etiology/developmental issues of sex offense behavior;
+b. a. Sex offender assessment;
+c. b. Sex offender treatment interventions;
+c. Etiology/developmental issues of sex offense behavior;
+d. Criminal justice and legal issues related to sexual
+offending; and
+e. Program evaluation, treatment efficacy and issues
+related to recidivism of sex offenders.
+18 VAC 125-30-50. Experience requirements; supervision.
+A. An applicant for certification as a sex offender treatment
+provider shall provide documentation of having 2,000 hours of
+post-degree clinical experience in the delivery of clinical
+assessment/treatment services. At least 200 hours of this
+experience must be face -to-face treatment and assessment
+with sex offender clients.
+18 VAC 125-30-60. Supervision requirement.
+A. Hours. After August 6, 1998,  The experience set forth in
+18 VAC 125-30-50 shall also include a minimum of 100 hours
+of face-to-face supervision within the 2,000 hours experience
+with a minimum of six hours per month. A maximum minimum
+of 50 hours of this shall be in individual face-to-face supervision.
+Face-to-face supervision may be obtained in a group setting
+including up to  shall include no more than  six trainees in a
+group.
+B. Supervised experience obtained in Virginia without prior
+written board approval shall not be accepted toward
+certification. Candidates shall not begin the experience until
+after completion of the required degree as set forth in 18 VAC
+125-30-40. An individual who proposes to obtain supervised
+post-degree experience in Virginia shall, prior to the onset of
+such supervision, submit a supervisory contract along with the
+application package and pay the registration of supervision
+fee set forth in 18 VAC 125-30-20.
+B. C. The supervisor.
+
+Final Regulations
+Volume 18, Issue 13 Monday, March 11, 2002
+1755
+1. The supervisor shall assume responsibility for the
+professional activities of the applicant.
+2. The supervisor shall not provide supervision for activities
+for which the prospective applicant has not had appropriate
+education.
+3. The supervisor shall provide supervision only for those
+sex offender treatment services which he is qualified to
+render.
+4. At the time of formal application for certification, the
+board approved supervisor shall document for the board the
+applicant's total hours of supervision, length of work
+experience, competence in sex offender treatment and any
+needs for additional supervision or training.
+C. D. Registration of supervision.
+1. Individuals who wish In order to register supervision with
+the board, individuals shall submit in one package:
+a. A completed supervisory contract;
+b. The registration fee prescribed in 18  VAC 125 -30-20;
+and
+c. Official graduate transcript.
+2. The board may waive the registration requirement for
+individuals who have obtained at least five years
+documented work experience in sex offender treatment in
+another jurisdiction.
+E. Supervised experience obtained prior to [ (effective date of
+these regulations) April 10, 2002,  ] may be acceptable if they
+met the board’s requirements that were in effect at the time
+the supervision was rendered.
+18 VAC 125-30-80. Annual renewal of certificate.
+A. Every certificate issued by the board shall expire on June
+30 of each year.
+B. Along with the renewal application, the certified sex
+offender treatment provider shall submit the renewal fee
+prescribed in 18 VAC 125-30-20.
+C. Certificate holders shall notify the board in writing of a change
+of address within 60 days. Failure to receive a renewal notice
+and application form(s) shall not excuse the certified sex
+offender treatment provider from the renewal requirement.
+18 VAC 125-30-90. Reinstatement.
+A. A person whose certificate has expired may renew it within
+two years  one year  after its expiration date by paying the
+renewal fee and the reinstatement late renewal fee prescribed
+in 18 VAC 125-30-20.
+B. A person whose certificate has expired beyond two years
+one year and who wishes to resume practice shall:
+1. Submit a reinstatement application along with the
+renewal and reinstatement fees and fee.
+2. Provide evidence satisfactory to the board of current
+ability to practice.
+3. Submit verification of any professional certification or
+licensure obtained in any other jurisdiction subsequent to
+the initial application for certification.
+NOTICE: The forms used in administering 18  VAC 125-30,
+Regulations Governing the Certification of Sex Offender
+Treatment Providers, are not being published due to the large
+number; however, the name of each form is listed below. The
+forms are available for public inspection at the Board of
+Psychology, 6606 W. Broad Street, 4th Floor, Richmond,
+Virginia, or at the office of the Registrar of Regulations,
+General Assembly Building, 2nd Floor, Richmond, Virginia.
+FORMS
+Application for Certification as a Sex Offender Treatment
+Provider, Form 1 (rev. 9/01).
+Licensure or Certification Verification of Applicant, Form 2
+(rev. 9/01).
+Sex Offender Treatment Provider, Verification of Supervision,
+Form 3 (rev. 9/01).
+Licensure Verification of Out-of-State Supervisor, Form 4 (rev.
+[ 5/98 9/01 ] ).
+Registration of Supervision , Post -Graduate Degree
+Supervised Experience, Form A (rev. 9/01).
+Sex Offender Treatment Provider Verification of Supervision.
+Application for Reinstatement of Certification as a Sex
+Offender Treatment Provider (rev. 9/01).
+Renewal Notice and Application (rev. 9/01).
+VA.R. Doc. No. R01-73; Filed February 20, 2002, 9:31 a.m.
+w  ––––––––––––––––––  w
+
+GOVERNOR
+Volume 18, Issue 13 Monday, March 11, 2002
+1756
+GOVERNOR
+EXECUTIVE ORDER NUMBER EIGHT (2002)
+ESTABLISHING THE GOVERNOR'S ADVISORY
+COMMISSION ON HIGHER EDUCATION BOARD
+APPOINTMENTS
+The Commonwealth of Virginia is justifiably proud of its
+outstanding system of higher education. The hard work and
+dedication of the citizen boards that govern our higher
+education institutions have been an important part of their
+success. It is critical to the future success of higher education
+that we have governing bodies that are inclusive and reflect
+the diversity of our students, our professors, and our
+Commonwealth. To achieve our goal of having one of the best
+systems of higher education in the world, it is vitally important
+that members of higher education governing boards are
+selected based on merit, experience, sound judgment, and
+proven leadership.
+By virtue of the authority vested in me under Article V of the
+Constitution of Virginia, and by Section 2.2-134 of the Code of
+Virginia, I hereby establish the Governor's Advisory
+Commission on Higher Education Board Appointments (the
+“Commission”).
+The Commission is classified as a gubernatorial advisory
+commission in accordance with Sections 2.2-134, 2.2-135,
+and 2.2-2100 of the Code of Virginia. The purpose of this
+Commission shall be to review and evaluate potential
+appointees to the governing bodies of Virginia's institutions of
+higher education, the Virginia Community College Board, and
+the State Council of Higher Education for Virginia.
+The Commission shall have seven members appointed by the
+Governor and serving at his pleasure. In addition, the
+Secretary of Education and the Secretary of the
+Commonwealth shall serve as non-voting ex-officio members
+of the Commission. Members of the Commission shall serve
+without compensation.
+The Commission shall develop and implement a process for
+evaluating potential appointees to higher education governing
+boards based on substantive qualifications such as merit and
+experience. The Commission also shall make other
+recommendations to the Governor as may be appropriate.
+The Commission shall make its recommendations to the
+Governor at least 30 days prior to the expiration of the term for
+which the Commission is making the recommendations. The
+Office of the Secretary of the Commonwealth shall provide to
+the members of the Commission copies of resumes and
+correspondence it receives related to the relevant board
+appointments.
+Such staff support as is necessary for the conduct of the
+Commission's work during the term of its existence shall be
+furnished by the Office of the Secretary of the Commonwealth,
+with support from the Office of the Secretary of Education, the
+State Council of Higher Education for Virginia, and such other
+executive agencies as the Governor may designate. An
+estimated 1,200 hours of staff time will be required to support
+the commission.
+Such funding as is necessary for the term of the Commission's
+existence shall be provided from sources, including both
+private and appropriated funds, contributed or appropriated for
+purposed related to the work of the Commission, as
+authorized by Section 2.2-135(B) of the Code of Virginia.
+Direct expenditures for the Commission's work are estimated
+to be $8,000.
+This Executive Order shall be effective upon its signing, and
+shall remain in full force and effect until February 6, 2003,
+unless amended or rescinded by further executive order.
+Given under my hand and under the Seal of the
+Commonwealth of Virginia, this 7th day of February, 2002.
+/s/ Mark R. Warner
+Governor
+VA.R. Doc. No. R02-129; Filed February 15, 2002, 11:54 a.m.
+
+GENERAL NOTICES/ERRATA
+Volume 18, Issue 13 Monday, March 11, 2002
+1757
+GENERAL NOTICES/ERRATA
+STATE CORPORATION COMMISSION
+REGISTRAR'S NOTICE:  The distribution lists that are
+referenced as Appendices A, B and C in the following order
+are not being published. However, these lists are available for
+public inspection at the State Corporation Commission,
+Document Control Center, Tyler Building, 1st Floor, 1300 East
+Main Street, Richmond, Virginia 23219, from 8:15 a.m. to 5
+p.m., Monday through Friday; or may be viewed at the Virginia
+Code Commission, General Assembly Building, 2nd Floor, 910
+Capitol Street, Richmond, Virginia 23219, during regular office
+hours.
+AT RICHMOND, FEBRUARY 19, 2002
+PETITION OF
+BIRCHWOOD POWER PARTNERS, L.P.
+CASE NO. PUE010719
+To operate its qualifying
+cogeneration facility under PURPA
+as a non-qualifying generating facility
+without obtaining a certificate of
+public convenience and necessity, or
+in the alternative, application for
+certificate of public convenience
+and necessity
+ORDER FOR NOTICE AND COMMENT
+On December 20, 2001, Birchwood Power Partners, L.P.
+("Birchwood" or "Company"), filed with the State Corporation
+Commission ("Commission") a petition seeking the
+Commission to declare that its generating facility ("Facility")
+located in King George County may cease operation as a
+qualifying cogeneration facility ("QF") under the Public Utilities
+Regulatory Policies Act ("PURPA") and commence operation
+as a non-qualifying electric generating facility without
+obtaining a certificate of public convenience and necessity
+("CPCN") from the Commission. In the alternative, Birchwood
+proposed that if the Commission finds that a certificate is
+required, the Company's Petition be treated as an application
+for a CPCN.
+By way of background, and as set forth more fully in the
+Company's Petition, Birchwood is a limited partnership owned
+by Mirant Birchwood, Inc. (" Mirant Birchwood"), and
+Cogentrix/Birchwood Two, L.P. ("CB-Two"). Mirant Birchwood
+is ultimately owned by Mirant Corporation and CB-Two is
+ultimately owned by Cogentrix Energy, Inc. Birchwood's
+Facility (the subject of this Petition) has been operated as a
+QF pursuant to PURPA since 1996. Thermal output from the
+Facility is sold to Greenhost, Inc., which uses such output to
+operate a greenhouse complex. The steam-turbine generator
+has a net electric power production capacity of approximately
+242.2 MW. All of the electric capacity and energy from the
+Facility is sold to Virginia Electric and Power Company d/b/a
+Dominion Virginia Power ("Virginia Power") under a Power
+Purchase and Operating Agreement ("PPOA") and a
+Supplemental Capacity Power Purchase and Operating
+Agreement ("Supplemental PPOA") between Birchwood and
+Virginia Power.
+According to the Petition, the Facility is fully dispatchable,
+based upon Virginia Power's demand requirements. The
+Company states that both the PPOA and the Supplemental
+PPOA explicitly recognize that Birchwood may operate the
+Facility as a QF or a non-QF electric generating facility.
+Furthermore, Birchwood states that the PPOA will expire in
+2021, unless extended, and that the Supplemental PPOA
+expires in 2003, unless extended. The Company indicates that
+both the PPOA and the Supplemental PPOA resulted from
+bidding procedures implemented by Virginia Power and
+approved by the Commission. Thus, according to the
+Company, none of the foregoing is predicated on the Facility
+maintaining its status as a QF.
+The Company also indicates in its Petition that Birchwood has
+obtained authorization from the FERC to own and operate the
+Facility as an exempt wholesale generator ("EWG"). Further,
+the Company states that to operate as a non-QF electric
+generating facility, Birchwood will also seek FERC approval of
+its wholesale sales rates.
+At the heart of this application is Birchwood's plan to cease
+operating the Facility as a QF and to operate it instead as a
+non-QF electric generating facility. Thus, according to the
+Company, the Facility no longer will be required to meet the
+technical requirements of a cogeneration QF, producing both
+steam and electricity for sale, but instead may operate solely
+as an electric generating facility. Birchwood believes that, as a
+matter of law, it is not required to obtain a CPCN from the
+Commission in order to operate the Facility as a non-QF
+electric generating facility. Therefore, the Company seeks a
+declaratory ruling from the Commission that no certificate is
+required for that purpose. In the alternative, Birchwood states
+that if the Commission determines that a certificate is
+required, then the Company requests the Petition be treated
+as an application to the Commission for a CPCN.
+Birchwood argues in its Petition that the Virginia Utility
+Facilities Act ("Facilities Act"), Va. Code §  56-265.1 et seq.,
+requires a public utility to obtain a certificate in two sets of
+circumstances, neither of which—in the Company's view—are
+pertinent to the Company's plans to operate as a non-QF.
+Birchwood first asserts that Va. Code §  56-265.2 does not
+apply to it because the Company does not seek to "construct,
+enlarge, or acquire" any facility. Secondly, the Company
+contends Birchwood does not have to obtain a certificate
+under Va. Code §  56-265.3 A, which makes it unlawful for a
+public utility to furnish public utility service in an exclusive
+service territory without having first obtained a certificate,
+because Birchwood is not furnishing traditional "public utility
+service." Inasmuch as Birchwood (as a non-QF) does not
+seek to furnish public utility service within an exclusive territory
+but only intends to operate its electric generating facility to sell
+to power to Virginia Power for resale under negotiated
+agreements, the Company argues that this fact lends further
+weight to its view that the Facilities Act's requirements for
+certification are inapplicable in these circumstances.
+The Company notes in its Petition that the Commission has
+required certain independent power producers to obtain
+certificates pursuant to Va. Code § 56-265.2, but not pursuant
+to Va. Code §  56-265.3, and tha t the Commission has not
+issued rules to guide applications to "operate" generation
+
+General Notices/Errata
+Virginia Register of Regulations
+1758
+facilities similar to the circumstances presented here. In
+addition, Birchwood explains that § 56-577 A 3 of the Virginia
+Electric Utility Restructuring Act, Va. Code §  56-576 et seq.
+("Act"), provides that the generation of electricity shall no
+longer be subject to regulation under Title 56 other than as
+specified in the Act. Birchwood points out that the
+Commission, in the recent case establishing new rules for
+"merchant plant" electric generation facilities, relied on that
+provision of the Act in holding that §  56-265.2 will no longer
+apply to applications to construct new generation in the
+Commonwealth on and after January 1, 2002.1 The Company
+argues that although the Commission limited its ruling in
+PUE010313 to the impact of the Act on Va. Code §  56-265.2
+(and § 56-234.3), the rationale supporting that ruling applies to
+§ 56-265.3 and, thus, Birchwood should not be required to
+obtain a CPCN in this case. Finally, the Company argues that
+if the Commission determines a CPCN is required, the
+operation of the facility as a non-QF would satisfy the "public
+convenience and necessity" as the Commission has applied
+that phrase in granting CPCNs to electric generation facilities.
+Birchwood's petition raises a number of issues not previously
+addressed by this Commission. The generating facility in
+question was constructed and operated as a qualifying
+cogeneration facility pursuant to PURPA. The Commission did
+not issue certificates for these facilities at the time they were
+constructed based on its interpretation of PURPA. The facility
+now wishes to operate solely as an electric generating facility
+in the Commonwealth and not as a PURPA-qualified entity,
+selling power at wholesale to one customer, Virginia Power.
+Many of the issues brought forth by the Petition involve the
+scope of the Commission's authority under relevant provisions
+of the Facilities Act and the Act, particularly, Code §§  56-
+265.2, 56-265.3 and 56-580 D, as well as FERC's authority
+under various provisions of PURPA and other relevant
+statutes.
+NOW, in consideration of the foregoing, the Commission is of
+the opinion and finds that this matter should be docketed and
+interested persons be given notice and provided an
+opportunity to file comments on Birchwood's Petition.
+Significantly, Birchwood is representative of a number of QF
+facilities in this Commonwealth that were constructed as QFs
+under the aegis of PURPA and operated as such under
+PURPA's cogeneration constraints. However, these QF
+facilities were not required to obtain certificates of public
+convenience and necessity under Virginia's Facilities Act as a
+prerequisite to their construction and operation. Consequently,
+Birchwood's application puts this Commission in the unusual
+posture of passing on the Facilities Act's certification
+requirements with respect to a plant that is already sited,
+constructed, and operational.
+Birchwood's legal arguments set forth in its Petition amply
+demonstrate that neither the Facilities Act nor the Act's
+"merchant plant" statute (§ 56-580) provide an explicit answer
+                                                       
+1 The Commission established new rules for merchant plant electric generation
+facilities in Ex Parte: In the matter of amending filing requirements for
+applications to construct and operate electric generating facilities, Case
+No. PUE010313, in its Order Adopting Rules And Prescribing Additional Notice,
+issued December 14, 2001.
+to the overarching legal issue this application presents: What
+certification or approval, if any, is required from the
+Commission in conjunction with the transformation of an
+operational QF facility within the Commonwealth into non-QF
+facility? Because the outcome of this issue is significant not
+only to the Company and others like it but also to Virginia's
+wholesale market in connection with the movement to retail
+competition, we believe that stakeholders and other parties
+interested in this issue should be provided an opportunity to
+comment thereon.
+Accordingly, IT IS ORDERED THAT:
+(1) This matter is docketed as Case No. PUE010719 and all
+associated papers shall be filed therein.
+(2) On or before March 27, 2002, the Commission Staff and
+any interested persons may file an original and fifteen (15)
+copies of written comments on the Petition with Joel H. Peck,
+Clerk, State Corporation Commission, c/o Document Control
+Center, P.O. Box 2118, Richmond, Virginia 23218. Comments
+shall refer to Case No. PUE010719. A copy of any comments
+filed shall also be served on Birchwood's counsel, Edward L.
+Petrini, Esquire, Christian & Barton, L.L.P., 909 East Main
+Street, Suite 1200, Richmond, Virginia 23219-3095.
+(3) On or before April 9, 2002, the Company may file its
+response to the comments filed.
+(4) The Company shall publish on or before March 4, 2002, as
+display advertising (not classified) in a newspaper or
+newspapers of general circulation in King George County, and
+the Commission Staff shall have published in the next volume
+of the Virginia Register of Regulations, the following notice:
+NOTICE TO THE PUBLIC OF A PETITION BY
+BIRCHWOOD POWER PARTNERS, L.P.,
+FOR AN ORDER DECLARING THAT IT MAY OPERATE
+ITS QUALIFYING COGENERATION FACILITY UNDER
+PURPA AS A NON-QUALIFYING GENERATING
+FACILITY WITHOUT OBTAINING A CERTIFICATE OF
+PUBLIC CONVENIENCE AND NECESSITY, OR IN THE
+ALTERNATIVE, APPLICATION FOR CERTIFICATE OF
+PUBLIC CONVENIENCE AND NECESSITY
+CASE NO. PUE010719
+On December 20, 2001, Birchwood Power Partners, L.P.
+("Birchwood"), filed a petition with the State Corporation
+Commission ("Commission") for an order declaring that
+the Company's electric generation facility located in King
+George County may cease operation as a qualifying
+cogeneration facility ("QF") under the Public Utilities
+Regulatory Policies Act ("PURPA") and commence
+operation as a non-QF electric generating facility without
+obtaining a certificate of public convenience and
+necessity from the Commission. The Petition provides
+that if the Commission finds that a certificate of public
+convenience and necessity is needed, Birchwood
+requests that the Commission treat the Petition as an
+application for a certificate of public convenience and
+necessity.
+A copy of the application and other materials may be
+obtained, at no charge, by making a request in writing to
+counsel for the Company, Edward L. Petrini, Esquire,
+
+General Notices/Errata
+Volume 18, Issue 13 Monday, March 11, 2002
+1759
+Christian & Barton, L.L.P., 909 East Main Street, Suite
+1200, Richmond, Virginia 23219-3095. The Petition may
+also be inspected in the Commission's Document Control
+Center, Office of the Clerk of the Commission, First Floor,
+Tyler Building, 1300 East Main Street, Richmond,
+Virginia, during Commission business hours.
+On or before March 27, 2002, any interested person may
+file comments on the Company's Petition with the Clerk,
+State Corporation Commission, c/o Document Control
+Center, P.O. Box  2118, Richmond, Virginia 23218-2118.
+Such comments shall refer to Case  No. PUE010719.
+Persons wishing to file such comments shall also serve a
+copy on counsel to the Company, Edward L. Petrini,
+Esquire, at the address set forth above.
+A copy of the Order for Notice and Comment may be
+obtained from the Clerk of the Commission. The text of
+the Order may also be viewed at the Commission's
+website: http://www.state.va.us/scc/caseinfo/orders.htm.
+The Rules of Practice and Procedure and other
+information may also be viewed on the website.
+BIRCHWOOD POWER PARTNERS, L.P.
+(5) On or before March 4, 2002, the Company shall serve a
+copy of this Order on the chairman of the board of supervisors
+of King George County. Service shall be made by first-class
+mail or delivery to the customary place of business or
+residence of the person served.
+(6) On or before March 21, 2002, the Company shall file with
+the Clerk proof of the newspaper publication and proof of
+service required by ordering paragraphs (4) and (5).
+The Clerk of the Commission shall mail an attested copy of
+this order to: Edward L. Petrini, Esquire, Christian & Barton,
+L.L.P., 909 East Main Street, Suite 1200, Virginia 23219-3095;
+Raymond L. Doggett, Esquire, Division of Consumer Counsel,
+Office of Attorney General, 900 East Main Street, Second
+Floor, Richmond, Virginia 23219;  upon the representative of
+every public utility and every public service cooperative listed
+on Appendix A; every gas company as shown on Appendix B;
+the service list as set out in Appendix  C; and shall deliver
+copies to the Commission's Divisions of Economics and
+Finance, Energy Regulation, and Public Utility Accounting.
+* * * * * * * *
+AT RICHMOND, FEBRUARY 14, 2002
+COMMONWEALTH OF VIRGINIA
+At the relation of the
+STATE CORPORATION COMMISSION
+CASE NO. PUE010297
+Ex parte: In the matter of
+establishing rules and regulations
+pursuant to the Virginia Electric
+Utility Restructuring Act for
+consolidated billing services
+ORDER GRANTING MOTION FOR EXTENSION
+On February 7, 2002, the Staff of the State Corporation
+Commission ("Staff"), by counsel, filed with the State
+Corporation Commission ("Commission") a Staff Motion for
+Extension to File Proposed Rules and Report ("Motion"). The
+Motion requests that the Commission extend the time for the
+Staff to file proposed rules for consolidated billing services,
+and the Staff report in support of such proposed rules, from
+February 14, 2002, and February 28, 2002, respectively, to
+May 24, 2002 (for both the proposed rules and Staff report).
+The Motion also requests a corresponding extension in the
+time for interested parties to file comments and requests for
+hearing on the proposed rules and Staff report from March 22,
+2002, to June 27, 2002.
+Section 56-581.1 of the Virginia Electric Utility Restructuring
+Act (the "Act") requires the Commission to promulgate rules
+and regulations for competitive billing services, including
+consolidated billing.
+In support of the Motion, the Staff described in some detail the
+efforts of the work group formed to assist the Staff in
+developing proposed rules. The Motion explained that at an
+October 2, 2001, work group meeting, several participants
+volunteered to participate in a subgroup to identify competitive
+service provider ("CSP") consolidated billing issues and
+develop a " strawman" rules document. The subgroup
+developed an extensive issues list, but was unable to develop
+a strawman. The Staff advised that the full work group met
+eight days during December, January, and February to
+discuss and evaluate the issues identified by the subgroup,
+and has two additional meetings scheduled for late February.
+The Motion states that during the course of the work group
+meetings, the Staff developed a fuller appreciation of the
+complexity of issues associated with CSP consolidated billing.
+The Staff explains that when the CSP performs consolidated
+billing, one party, the CSP, controls the issuance of the bill
+and the processing of customer payments while another party,
+the LDC, controls service disconnection activities for non-
+payment of its regulated charges. This separation of
+responsibilities may result in increased opportunities for
+confusion that, in turn, could be potentially detrimental to the
+advancement of competition in the Commonwealth.
+The Staff contends that due to the complexity of issues
+associated with CSP consolidated billing, and based on its
+opinion that additional analysis and input from the work group
+are necessary to develop proposed rules that will reasonably
+ensure billing accuracy and timeliness, as well as minimize
+the potential for confusion and unwarranted credit action
+against consumers, the Staff requires additional time to
+develop proposed rules for CSP consolidated billing.
+The Staff believes it is essential that the work group identify
+and perform a more comprehensive and detailed review than
+originally anticipated of possible billing scenarios with respect
+to assumptions regarding customer switching, payment
+remittance, arrearages, payment arrangements, pending
+disconnection, budget billing, multi-period billing adjustments,
+bill cancellation and rebilling (catastrophic and minor data
+processing, billing and metering errors), and other key
+variables. According to the Staff, this detailed level of review
+
+General Notices/Errata
+Virginia Register of Regulations
+1760
+may require significant interaction with and assistance from
+the Virginia Electronic Data Transfer Working Group that
+oversees the development of standardized business practices
+and electronic data communication protocols.
+The Staff notes in its Motion that several incumbent electric
+utilities have advised the work group that approximately nine
+months will be required for the development and testing of
+electronic data exchange protocols and LDC billing system
+modifications subsequent to the Commission's adoption of
+final rules. The Motion advises that the Commission should
+reasonably anticipate that parties to this proceeding will
+request a delay, as provided for in §  56-581.1 C, beyond the
+January 1, 2003, target date for CSP consolidated billing.
+In further support of the Motion, the Staff states that, at
+present, only one supplier in Virginia, The New Power
+Company, has expressed significant interest in CSP
+consolidated billing; and that The New Power Company has
+informed Staff that it does not object to this requested
+extension. The Staff further states that, on February 5, 2002, it
+informed all persons having filed a statement of interest in this
+proceeding of the Motion, and was advised by the following
+interested parties that they do not object to the requested
+extension: AES New Energy; Allegheny Energy Supply
+Company; Appalachian Power Company d/b/a American
+Electric Power - Virginia; Delmarva Power & Light Company;
+Itron; Virginia Electric and Power Company; Division of
+Consumer Counsel, Office of Attorney General; The Potomac
+Edison Company d/b/a Allegheny Power; and the Virginia,
+Maryland & Delaware Association of Electric Cooperatives. No
+interested party has opposed the Motion.
+NOW THE COMMISSION, having considered the Motion, the
+absence of opposition from interested parties, and the
+applicable law, is of the opinion that the request is reasonable
+and should be granted.
+Accordingly, IT IS ORDERED THAT:
+(1) The February 7, 2002, Staff Motion for Extension to File
+Proposed Rules and Report is granted.
+(2) The time for the Staff to file proposed rules for
+consolidated billing services is extended from February 14,
+2002, to May 24, 2002.
+(3) The time for the Staff to file a report on its proposed rules
+for consolidated billing services is extended from February 28,
+2002, to May 24, 2002.
+(4) The time for interested parties to file comments and
+requests for hearing on the proposed rules and Staff report is
+extended from March 22, 2002, to June 27, 2002.
+(5) The Staff and interested parties shall, except as otherwise
+provided above, make their filings in accordance with ordering
+paragraphs (7) and (8) of the Commission's May 15, 2001,
+Order Establishing Proceedings in this case.
+AN ATTESTED COPY hereof shall be sent by the Clerk of the
+Commission to:
+Ron Sewell, P.E. and VP, Utiliread, 1150 Northmeadow
+Parkway, Suite 100, Roswell, Georgia 30076; Philip J. Bray,
+Esquire and Robert C. Carder, Jr., Allegheny Power, 10435
+Downsville Pike, Hagerstown, Maryland 21740; Eric
+Matheson, AES NewEnergy, #2 Penn Center, 1500 JFK
+Boulevard, Floor 2, Suite 222, Philadelphia, Pennsylvania
+19102; Carter Glass, IV, Esquire, Troutman Sander Mays &
+Valentine, P.O. Box 1122, Richmond, Virginia 23218; Louis R.
+Monacell, Esquire, Edward L. Petrini, Esquire, and Clionia M.
+Robb, Esquire, Christian & Barton, LLP, 909 East Main Street,
+Suite 1200, Richmond, Virginia 23219; Anthony Gambardella,
+Esquire, AEP-Virginia, c/o Woods Rogers & Hazlegrove, 823
+East Main Street, Suite 1200, Richmond, Virginia 23219; Guy
+T. Tripp, III, Esquire, Hunton & Williams, Riverfront Plaza,
+East Tower, 951 East Byrd Street, Richmond, Virginia 23219-
+4074; Jack Greenhalgh, Energy Consultants Inc., 421 South
+Lynnhaven Road, Suite 101, Virginia Beach, Virginia 23452;
+Emmett Kelly, Manager Regulatory Affairs, Itron Inc., 2019
+Hillcroft Drive, Forest Hill, Maryland 21050; Deborah J. Henry,
+Esquire, Allegheny Energy Service Corporation, 800 Cabin
+Hill Drive, Greensburg, Pennsylvania 15601; Donald R.
+Hayes, Esquire, Washington Gas Light Company, 1100 H
+Street N.W., Washington, D.C. 20080; John A. Pirko, Esquire,
+LeClair Ryan PC, 4201 Dominion Boulevard, Suite 200, Glen
+Allen, Virginia 23060; Robert A. Omberg, Vice President, VA
+MD & DE Associates Electric Cooperative, 4201 Dominion
+Boulevard, Glen Allen, Virginia 23060; Stephen H. Watts, II,
+Esquire, McGuireWoods LLP, 901 East Cary Street, One
+James Center, Richmond, Virginia 23219; Karen L. Bell,
+Esquire, Dominion Resources Services Inc., 210 Tredegar
+Street, Richmond, Virginia 23219; Howard W. Dobbins,
+Esquire, and Thomas B. Nicholson, Esquire, Williams, Mullen,
+Clark & Dobbins, P.O. Box 1320, Richmond, Virginia 23218;
+Martha A. Duggan, Director, Government Affairs, The New
+Power Company, 3102 North 6th Street, Arlington Virginia
+22201; James S. Copenhaver, Senior Attorney, Columbia Gas
+of Virginia, Inc., P.O. Box 35674, Richmond, Virginia 23235-
+0674; Dennis McDowell, Conectiv, P.O. Box 9239, Newark,
+Delaware 19714; Carolyn Conrad, Allegheny Energy Supply
+Company, LLC, 4350 Northern Pike, Monroeville,
+Pennsylvania 15146; R. Lance Terpenny, Manager, Town of
+Christiansburg, 100 East Main Street, Christiansburg, Virginia
+24073; C.W. Sutherland, Jr., Manager, Town of Wytheville,
+P.O. Box 533, Wytheville, Virginia, 23482; Christy McCormick,
+Esquire, Office of the Attorney General, 900 East Main Street,
+2nd Floor, Richmond, Virginia 23219; and the Commission's
+Divisions of Energy Regulation, Economic and Finance, and
+Office of General Counsel.
+DEPARTMENT OF ENVIRONMENTAL QUALITY
+Total Maximum Daily Loads (TMDLs) for Benthic
+Impairment
+The Department of Environmental Quality (DEQ) and the
+Department of Conservation and Recreation (DCR) seek
+written and oral comments from interested persons on the
+development of a Total Maximum Daily Loads (TMDLs) for
+benthic impairment on the following streams: Castaline Spring
+Branch (0.8 miles), Cockran Spring Branch (0.8 miles),
+Coursey Springs Branch/ Pheasanty Run (0.43 miles), Lacey
+Spring Branch (0.2 miles), Montebello Spring Branch (0.02
+miles), and Orndorff Spring Branch (0.15 miles). The
+
+General Notices/Errata
+Volume 18, Issue 13 Monday, March 11, 2002
+1761
+Castaline Spring Branch segment, located in Augusta County,
+begins at the Castaline Trout Farm discharge and extends to
+the confluent with Byrd Spring. The Cockran Spring Branch
+segment, located in Augusta County, begins at the Castaline
+Trout Farm discharge and extends to the confluence with
+Middle River. The Coursey Springs Branch/ Pheasanty Run,
+located in Bath County, begins at the Coursey Springs Trout
+Cultural Station discharge and extends to the confluence with
+Cowpasture River . The Lacey Spring Branch segment,
+located in Rockingham County, begins at the Shenandoah
+Fisheries Trout Farm discharge and extends to the confluence
+with Smith Creek. The Montebello Spring Branch segment,
+located in Nelson County, begins at the Montebello Fish
+Cultural Station discharge and extends to the confluence with
+Mill Creek. The Orndorff Spring Branch segment, located in
+Shenandoah County, begins at the Orndorff Trout Farm
+discharge and extends to the confluence with Cedar Creek.
+Virginia’s 1998 §  303(d) TMDL Priority List and Report
+identified the segments as impaired due to violations of the
+state’s water quality for General Standard ( Benthics). Section
+303(d) of the Clean Water Act and §  62.1-44.19:7 C of the
+Code of Virginia require DEQ to develop TMDLs for pollutants
+responsible for each impaired water contained in Virginia’s
+§ 303(d) TMDL Priority List and Report.
+The final public meeting on the development of the TMDLs for
+the six segments will be held on Wednesday, March 27, 2002,
+at 7 p.m. in the Conference Room at the Department of
+Environmental Quality, located at 4411 Early Road,
+Harrisonburg, Virginia 22801. The draft TMDL study will be
+presented at this meeting.
+The public comment period will end on April 19, 2002. A copy
+of the draft TMDL document addressing the benthic
+impairment for the six segments is available upon request.
+Questions or information requests should be addressed to the
+individual listed below. Written comments should include the
+name, address, and telephone number of the person
+submitting the comments and be sent to Sandra Mueller,
+Department of Environmental Quality, 4411 Early Road,
+Harrisonburg, VA 22801, telephone (540) 574-7848, FAX
+(540) 574-7878 or e-mail stmueller@deq.state.va.us.
+Total Maximum Daily Loads (TMDLs) for Cooks
+Creek and Blacks Run
+The Department of Environmental Quality (DEQ) and the
+Department of Conservation and Recreation (DCR) seek
+written and oral comments from interested persons on the
+development of Total Maximum Daily Loads (TMDLs) for
+Cooks Creek and Blacks Run: they are listed on the 1998
+§ 303(d) TMDL Priority List and Report as impaired due to
+violations of the state’s water quality standards for Fecal
+Coliform and Violation of the General Standard ( Benthics).
+The Cooks Creek stream segment begins at the headwaters
+and continues to the confluence with the North River. The
+segment is 13.32 miles in length and is listed for Fecal
+Coliform and violation of the General Standard ( Benthics).
+TMDLs will be developed for both impairments (Fecal Coliform
+and Benthics). The Blacks Run segment is 10.74 miles in
+length: it begins at the headwaters and ends at the confluence
+with Cooks Creek. This segment is listed for violation of the
+General Standard and for Fecal Coliform. This group of
+TMDLs only covers the Benthic portion of the impairments in
+Blacks Run.
+Section 303(d) of the Clean Water Act and § 62.1-44.19:7 C of
+the Code of Virginia require DEQ to develop TMDLs for
+pollutants responsible for each impaired water contained in
+Virginia’s § 303(d) TMDL Priority List and Report.
+The final public meeting on the development of these TMDLs
+will be held on Thursday, March 28, 2002, at 7 p.m. in the
+Conference Room at the Department of Environmental
+Quality, located at 4411 Early Road, Harrisonburg, Virginia
+22801. The draft TMDL study will be presented at this
+meeting.
+A copy of the draft TMDL documents addressing these
+impairments will be ready for review on March 20, 2002. The
+public comment period will run from March 20, 2002 to April
+19, 2002. Questions or information requests should be
+addressed to the individual listed below. Written comments
+should include the name, address, and telephone number of
+the person submitting the comments and be sent to Sandra
+Mueller, Department of Environmental Quality, 4411 Early
+Road, Harrisonburg, VA 22801, telephone (540) 574-7848,
+FAX (540) 574-7878 or e-mail stmueller@deq.state.va.us.
+Total Maximum Daily Load (TMDL) for Fecal
+Coliform Bacteria on an Approximately 2.62 Mile
+Segment of Dodd Creek
+The Department of Environmental Quality (DEQ) and the
+Department of Conservation and Recreation (DCR) seek
+written and oral comments from interested persons on the
+development of a Total Maximum Daily Load (TMDL) for fecal
+coliform bacteria on an approximately 2.62 mile segment of
+Dodd Creek. The Dodd Creek impaired segment is located in
+Floyd County. It begins at the mouth of the West Fork of Dodd
+Creek and extends downstream to the Floyd County Public
+Service Authority's discharge outfall on Dodd Creek
+approximately 0.2 miles downstream of the Route 221 bridge
+over Dodd Creek. Dodd Creek is identified in Virginia's 1998
+§ 303(d) TMDL Priority List and Report as impaired due to
+violations of the state's water quality standard for fecal
+coliform bacteria.
+Section 303(d) of the Clean Water Act and § 62.1-44.19:7 C of
+the Code of Virginia, require DEQ to develop TMDLs for
+pollutants responsible for each impaired water contained in
+Virginia's § 303(d) TMDL Priority List and Report.
+The third public meeting on the development of the Dodd
+Creek fecal coliform TMDL will be held on Thursday March 28,
+2002, at 7 p.m. at the auditorium at Floyd County High School
+located at 721 Baker Street, Floyd, Virginia. Final water quality
+modeling results, fecal coliform bacteria source identification,
+and load allocations will be presented.
+The public comment period will end on April 12, 2002. A fact
+sheet on the development of the TMDL for fecal coliform
+bacteria on Dodd Creek is available upon request. Questions
+or information requests should be addressed to Jay Roberts.
+Written comments should include the name, address, and
+
+General Notices/Errata
+Virginia Register of Regulations
+1762
+telephone number of the person submitting the comments and
+should be sent to Jay Roberts, Department of Environmental
+Quality, 3019 Peters Creek Road, Roanoke, VA 24019,
+telephone (540) 562-6785, FAX (540) 562-6860 or e-mail
+jaroberts@deq.state.va.us.
+Total Maximum Daily Load (TMDL) for Fecal
+Coliform Bacteria on an 8.0 Mile Segment of Four
+Mile Run
+The Department of Environmental Quality (DEQ) and the
+Department of Conservation and Recreation (DCR) seek
+written and oral comments from interested persons on the
+development of a Total Maximum Daily Load (TMDL) for fecal
+coliform bacteria on an 8.0 mile segment of Four Mile Run.
+The Four Mile Run impaired segment is located in Arlington
+County, Fairfax County, the City of Falls Church and the City
+of Alexandria. It begins at the headwaters of Four Mile Run
+and extends downstream to river mile 1.46, approximately
+0.27 river miles upstream of Mount Vernon Avenue Bridge.
+Four Mile Run is identified in Virginia's 1998 §  303(d) TMDL
+Priority List and Report as impaired due to violations of the
+state's water quality standard for fecal coliform bacteria.
+Section 303(d) of the Clean Water Act and § 62.1-44.19:7 C of
+the Code of Virginia, require DEQ to develop TMDLs for
+pollutants responsible for each impaired water contained in
+Virginia's § 303(d) TMDL Priority List and Report.
+The second public meeting on the development of the Four
+Mile Run fecal coliform TMDL will be held on Monday, March
+25, 2002, at 7 p.m. in the auditorium of the Nannie J. Lee
+Memorial Recreation Center located at 1108 Jefferson Street,
+Alexandria, VA. The final TMDL Draft Report (final water
+quality modeling results, and load allocations) will be
+presented.
+The public comment period will end on April 9, 2002. A fact
+sheet on the development of the TMDL for fecal coliform
+bacteria on Four Mile Run and a copy of the draft report is
+available upon request. Questions or information requests
+should be addressed to Kate Bennett. Written comments
+should include the name, address, and telephone number of
+the person submitting the comments and should be sent to
+Ms. Katherine Bennett, Department of Environmental Quality,
+13901 Crown Court, Woodbridge, VA 22193, telephone (703)
+583-3896, FAX (703) 583-3841 or e-mail
+kebennett@deq.state.va.us.
+Total Maximum Daily Load (TMDL) for Fecal
+Coliform Bacteria on an Approximately 5.68 Mile
+Segment of Mill Creek
+The Department of Environmental Quality (DEQ) and the
+Department of Conservation and Recreation (DCR) seek
+written and oral comments from interested persons on the
+development of a Total Maximum Daily Load (TMDL) for fecal
+coliform bacteria on an approximately 5.68 mile segment of
+Mill Creek. The Mill Creek impaired segment is located in
+Montgomery County. It begins south of the town of Riner and
+0.4 miles upstream of the Route 8 bridge crossing of Mill
+Creek and extends downstream to the point where Mill Creek
+enters Meadow Creek adjacent to the Route 600 bridge. Mill
+Creek is identified in Virginia's 1998 §  303(d) TMDL Priority
+List and Report as impaired due to violations of the state's
+water quality standard for fecal coliform bacteria.
+Section 303(d) of the Clean Water Act and § 62.1-44.19:7 C of
+the Code of Virginia require DEQ to develop TMDLs for
+pollutants responsible for each impaired water contained in
+Virginia's § 303(d) TMDL Priority List and Report.
+The third public meeting on the development of the Mill Creek
+fecal coliform TMDL will be held on Tuesday, March 26, 2002,
+at 7 p.m. at the auditorium at Auburn High School located at
+4163 Riner Road, Riner, Virginia. Final water quality modeling
+results, fecal coliform bacteria source identification, and load
+allocations will be presented.
+The public comment period will end on April 12, 2002. A fact
+sheet on the development of the TMDL for fecal coliform
+bacteria on Mill Creek is available upon request. Questions or
+information requests should be addressed to Jay Roberts.
+Written comments should include the name, address, and
+telephone number of the person submitting the comments and
+should be sent to Jay Roberts, Department of Environmental
+Quality, 3019 Peters Creek Road, Roanoke, VA 24019,
+telephone (540) 562-6785, FAX (540) 562-6860 or e-mail
+jaroberts@deq.state.va.us.
+Total Maximum Daily Load (TMDL) for Fecal
+Coliform on a 6.37 Mile Segment of Moore's Creek
+The Department of Environmental Quality (DEQ) and the
+Department of Conservation and Recreation (DCR) seek
+written and oral comments from interested persons on the
+development of a Total Maximum Daily Load (TMDL) for fecal
+coliform on a 6.37 mile segment of Moore's Creek. This
+impaired segment is located in Albemarle County and the City
+of Charlottesville. The segment begins at the intersection of
+U.S. Route 29 and Route 1106 and extends to the confluence
+of the Rivanna River. Virginia’s 1998 §  303(d) TMDL Priority
+List and Report identified this segment as impaired due to
+violations of the state’s water quality standard for fecal
+coliform.
+Section 303(d) of the Clean Water Act and § 62.1-44.19:7 C of
+the Code of Virginia require DEQ to develop TMDLs for
+pollutants responsible for each impaired water contained in
+Virginia’s § 303(d) TMDL Priority List and Report.
+The final public meeting on the development of the Moore's
+Creek TMDL will be held on Monday, March 25, 2002, at 7
+p.m. at the Jefferson Pre-school Center located at 201 4th
+Street, NW, Charlottesville, Virginia (across from the Vinegar
+Hill Shopping Center).
+The public comment period will end on April 19, 2002. A copy
+of the draft TMDL document for fecal coliform bacteria on
+Moore's Creek is available upon request. Questions or
+information requests should be addressed to Sandra Mueller.
+Written comments should include the name, address, and
+telephone number of the person submitting the comments and
+should be sent to Sandra Mueller, Department of
+Environmental Quality, 4411 Early Road, Harrisonburg, VA
+
+General Notices/Errata
+Volume 18, Issue 13 Monday, March 11, 2002
+1763
+22801, telephone (540) 574-7848, FAX (540) 574-7878 or e-
+mail stmueller@deq.state.va.us.
+Total Maximum Daily Load (TMDL) for Fecal
+Coliform Bacteria on an Approximately 7.4 Mile
+Segment of Thumb Run
+The Department of Environmental Quality (DEQ) and the
+Department of Conservation and Recreation (DCR) seek
+written and oral comments from interested persons on the
+development of a Total Maximum Daily Load (TMDL) for fecal
+coliform bacteria on an approximately 7.4 mile segment of
+Thumb Run. The Thumb Run impaired segment is located in
+Fauquier County. It begins at the confluence of West Branch
+Thumb Run and East Branch Thumb Run downstream to its
+confluence with the Rappahannock River. Thumb Run is
+identified in Virginia's 1998 §  303(d) TMDL Priority List and
+Report as impaired due to violations of the state's water
+quality standard for fecal coliform bacteria.
+Section 303(d) of the Clean Water Act and § 62.1-44.19:7 C of
+the Code of Virginia require DEQ to develop TMDLs for
+pollutants responsible for each impaired water contained in
+Virginia's § 303(d) TMDL Priority List and Report.
+The third public meeting on the development of the Thumb
+Run fecal coliform TMDL will be held on Thursday, April 4,
+2002, at 7 p.m. at the Orlean Volunteer Fire Department
+located at 6838 Leeds Manor Road (State Route 688), Orlean,
+Virginia.
+The public comment period will begin on March 20, 2002, and
+end on April 18, 2002. A fact sheet on the development of the
+TMDL for fecal coliform bacteria on Thumb Run is available
+upon request. Questions or information requests should be
+addressed to Kate Bennett. Written comments should include
+the name, address, and telephone number of the person
+submitting the comments and should be sent to Ms. Katherine
+Bennett, Department of Environmental Quality, 13901 Crown
+Court, Woodbridge, VA 22193, telephone (703) 583-3896,
+FAX (703) 583-3841 or e-mail kebennett@deq.state.va.us.
+STATE WATER CONTROL BOARD
+Proposed Special Order
+Sugar Creek Trucking Company
+The State Water Control Board proposes to take an
+enforcement action against the above listed company. Under
+the terms of the proposed Special Order, the company has
+agreed to be bound by the terms and conditions of a schedule
+of compliance contained in the appendix of the order. The
+requirements contained in the order bring the facility into
+compliance with state law and protects water quality.
+On behalf of the State Water Control Board, the Department
+of Environmental Quality will receive comments relating to the
+Special Order until April 11, 2002. Comments should be
+addressed to Dallas Sizemore, Department of Environmental
+Quality, Southwest Regional Office, P.O. Box 1688, Abingdon,
+VA 24212, and should refer to the Consent Special Order.
+Comments can also be sent by e -mail to:
+drsizemore@deq.state.va.us. Anyone wishing to comment
+must include their name, address and phone number and all
+comments must be received before the end of the comment
+period.
+The proposed order may be examined at the Department of
+Environmental Quality, 355 Deadmore Street, Abingdon,
+Virginia.
+A copy of the order may be obtained in person or by mail from
+the above office.
+VIRGINIA CODE COMMISSION
+Notice to State Agencies
+Mailing Address:  Virginia Code Commission, 910 Capitol
+Street, General Assembly Building, 2nd Floor, Richmond, VA
+23219, FAX (804) 692-0625.
+Forms for Filing Material for Publication in The
+Virginia Register of Regulations
+All agencies are required to use the appropriate forms when
+furnishing material for publication in The Virginia Register of
+Regulations. The forms may be obtained from: Virginia Code
+Commission, 910 Capitol Street, General Assembly Building,
+2nd Floor, Richmond, VA 23219, telephone (804) 786-3591.
+Internet: Forms and other Virginia Register resources may be
+printed or downloaded from the Virginia Register web page:
+http://legis.state.va.us/codecomm/register/regindex.htm
+FORMS:
+NOTICE of INTENDED REGULATORY ACTION - RR01
+NOTICE of COMMENT PERIOD - RR02
+PROPOSED (Transmittal Sheet) - RR03
+FINAL (Transmittal Sheet) - RR04
+EMERGENCY (Transmittal Sheet) - RR05
+NOTICE of MEETING - RR06
+AGENCY RESPONSE TO LEGISLATIVE OBJECTIONS -
+RR08
+ERRATA
+CHESAPEAKE BAY LOCAL ASSISTANCE BOARD
+Title of Regulation:  9 VAC 10-20. Chesapeake Bay
+Preservation Area Designation and Management
+Regulations.
+Publication: 18:9 VA.R. 1196-1212 January 14, 2002.
+Correction to Final Regulation:
+Page 1197, 9 VAC 10-20-40, definition of "Highly
+permeable soils," line 7, after "Soils" insert "Soil"
+Page 1197, 9 VAC 10-20-40, definition of "Highly
+permeable soils," line 9, after "Resources" strike "Soil"
+
+General Notices/Errata
+Virginia Register of Regulations
+1764
+Page 1204, 9 VAC 10-20-130, subdivision 1 e, line 14, after
+"(iv) ]" strike "if"
+Page 1205, 9 VAC 10-20-130, subdivision 4 b, line 3,
+change "February 14" to "March 1"
+Page 1209, 9 VAC 10-20-181, line 4, change "Articles 1
+through 7 of Chapter 22 (§ 15.2-2200 et seq.) of Title 15.2"
+to "Articles 1 (§ 2.2-2200 et seq.), 2 (§ 2.2-2210 et seq.), 4
+(§ 2.2-2233 et seq.), 5 (§ 2.2-2239), 6 (§ 2.2-2240 et seq.),
+and 7 (§ 2.2-2280 et seq.) of Chapter 22 of Title 15.2
+Page 1210, 9 VAC 10-20-191 B 2, line 3, change "Articles 1
+through 7 of Chapter 22 (§ 15.2-2200 et seq.) of Title 15.2"
+to "Articles 1 (§ 2.2-2200 et seq.), 2 (§ 2.2-2210 et seq.), 4
+(§ 2.2-2233 et seq.), 5 (§ 2.2-2239), 6 (§ 2.2-2240 et seq.),
+and 7 (§ 2.2-2280 et seq.) of Chapter 22 of Title 15.2
+STATE BOARD OF HEALTH
+Title of Regulation:  12 VAC 5-66. Regulations Governing
+Durable Do Not Resuscitate Orders.
+Publication: 18:12 VA.R. 1685-1690 February 25, 2002.
+Correction to Final Regulation:
+Page 1685, title of regulation, change "adding 12 VAC 5-66-
+10 through 12 VAC 5-66-110" to read "adding 12 VAC 5-66-
+10 through 12 VAC 5-66-80."
+
+CALENDAR OF EVENTS
+Symbol Key
+  Location accessible to persons with disabilities
+( Teletype (TTY)/Voice Designation
+NOTICE
+Only those meetings which are filed with the Registrar of Regulations by the filing deadline noted at the beginning of this
+publication are listed.  Since some meetings are called on short notice, please be aware that this listing of meetings may be
+incomplete.  Also, all meetings are subject to cancellation and the Virginia Register deadline may preclude a notice of such
+cancellation.  If you are unable to find a meeting notice for an organization in which you are interested, please check the
+Commonwealth Calendar at www.vipnet.org or contact the organization directly.
+For additional information on open meetings and public hearings held by the standing committees of the legislature during the
+interim, please call Legislative Information at (804) 698-1500 or Senate Information and Constituent Services at (804) 698-
+7410 or (804) 698-7419/TTY (, or visit the General Assembly web site's Legislative Information System
+(http://leg1.state.va.us/lis.htm) and select "Meetings."
+VIRGINIA CODE COMMISSION
+Volume 18, Issue 13 Monday, March 11, 2002
+1765
+CALENDAR OF EVENTS
+EXECUTIVE
+BOARD OF ACCOUNTANCY
+March 19, 2002 - 9 a.m. -- Open Meeting
+Virginia Department of Transportation, Procurement Building,
+87 Deacon Road, Fredericksburg, Virginia.  (Interpreter for
+the deaf provided upon request)
+A meeting of the Enforcement Committee for training and to
+review pending complaints. Public comment will not be
+received.
+Contact:  Nancy Taylor Feldman, Executive Director, Board of
+Accountancy, 3600 W. Broad St., Suite 696, Richmond, VA
+23230-4916, telephone (804) 367-8505, FAX (804) 367-2174,
+(804) 367-9753/TTY (, e-mail boa@boa.state.va.us.
+BOARD OF AGRICULTURE AND CONSUMER
+SERVICES
+March 14, 2002 - 9 a.m. -- Open Meeting
+Department of Agriculture and Consumer Services,
+Washington Building, 1100 Bank Street, 2nd Floor, Board
+Room, Richmond, Virginia.
+The board will meet to discuss issues related to Virginia
+agriculture and consumer services. The public hearings on
+the proposed regulations begin at 10 a.m. The board will
+entertain public comment at the conclusion of all other
+business for a period not to exceed 30 minutes. Any person
+who needs any accommodation in order to participate at the
+meeting should contact Roy E. Seward at least five days
+before the meeting date so that suitable arrangements can
+be made.
+Contact:  Roy E. Seward, Secretary, Board of Agriculture and
+Consumer Services, Washington Bldg., 1100 Bank St.,
+Richmond, VA 23219, telephone (804) 786-3538, FAX (804)
+371-2945, (800) 828-1120/TTY (, e-mail
+rseward@vdacs.state.va.us.
+* * * * * * * *
+March 14, 2002 - 10 a.m. -- Public Hearing
+Department of Agriculture and Consumer Services,
+Washington Building, 1100 Bank Street, 2nd Floor, Board
+Room, Richmond, Virginia.
+Notice is hereby given in accordance with § 2.2-4007 of the
+Code of Virginia that the State Board of Agriculture and
+Consumer Services intends to amend regulations entitled: 2
+VAC 5-400. Rules and Regulations for the Enforcement
+of the Virginia Fertilizer Law.  The purpose of the
+proposed amendments is to ensure that: ( i) regulated
+products are properly formulated and labeled; (ii) the
+manufacturer’s recommendations for use of these regulated
+products are in accordance with methods and procedures
+that enhance the safety, quality and quantity of the food
+supply for both humans and animals; (iii) guidelines are
+established for the methods used to provide verification of
+labeling claims for regulated products; and (iv) assessments
+against the manufacturer of a product is deficient when
+compared to its guarantee, or that is not properly labeled
+and thus has caused a negative economic impact on a
+consumer, are paid to the consumer when he may be
+identified. The amendments also include changes needed
+to make the regulation compatible with the 1994 changes to
+the Virginia Fertilizer Act.
+Statutory Authority: § 3.1-106.4 of the Code of Virginia.
+Contact: J. Alan Rogers, Program Manager, Department of
+Agriculture and Consumer Services, P.O. Box 1163,
+Richmond, VA 23218, telephone (804) 786-2476, FAX (804)
+786-1571 or (804) 828-1120/TTY (
+* * * * * * * *
+March 14, 2002 - 10 a.m. -- Public Hearing
+Department of Agriculture and Consumer Services,
+Washington Building, 1100 Bank Street, 2nd Floor, Board
+Room, Richmond, Virginia.
+Notice is hereby given in accordance with § 2.2-4007 of the
+Code of Virginia that the State Board of Agriculture and
+Consumer Services intends to amend regulations entitled: 2
+VAC 5-610. Rules Governing the Solicitation of
+
+Calendar of Events
+Virginia Register of Regulations
+1766
+Contributions. The purpose of the proposed regulatory
+action is to amend the regulation to conform with
+amendments to the Virginia Solicitation of Contributions
+Law relating to ( i) the annual registration process and
+exemption to such registration, (ii) rules governing a
+professional solicitor, and (iii) general provisions relating to
+disclosure requirements by for-profit organizations and the
+use of private mailboxes by the regulated entities.
+Statutory Authority: § 57-66 of the Code of Virginia.
+Contact: Andy Alvarez, Program Manager, Office of
+Consumer Affairs, Department of Agriculture and Consumer
+Services, 1100 Bank St., Suite 1101, Richmond, VA 23219,
+telephone (804) 786-1381, FAX (804) 786-5112, toll-free 1-
+800-9963 or 1-800-828-1120/TTY (
+DEPARTMENT OF AGRICULTURE AND CONSUMER
+SERVICES
+Virginia State Apple Board
+† April 3, 2002 - 1 p.m. -- Open Meeting
+Rowe's Restaurant, 74 Rowe Road (intersection of I-81/Route
+250), Staunton, Virginia.
+A meeting to approve the minutes of the last meeting held
+on January 21, 2002. In addition, the board will review its
+financial statement. The board is expected to discuss old
+business arising from the last board meeting and any new
+business to come before the board. The board will entertain
+public comment at the conclusion of all other business for a
+period not to exceed 30 minutes. Any person who needs
+any accommodation in order to participate at the meeting
+should contact Dave Robishaw at least five days before the
+meeting date so that suitable arrangements can be made.
+Contact:  Dave Robishaw, Secretary, Virginia State Apple
+Board, 900 Natural Resources Dr., Suite 300, Charlottesville,
+VA 22903, telephone (434) 984-0573, FAX (434) 984-4156.
+Farmland Preservation Task Force
+† March 12, 2002 - 10 a.m. -- Open Meeting
+Virginia Department of Forestry, 900 Natural Resources Drive,
+Charlottesville, Virginia.
+The task force has the responsibility of developing a
+proposed Purchase of Development Rights ( PDR) program
+for the state. The task force will begin to review the
+experiences of other states with PDR programs and
+develop a vision for farmland preservation in Virginia. The
+task force plans to have a draft proposal ready for public
+comment in the fall of 2002. Any person who needs any
+accommodation in order to participate at the meeting should
+contact William Dickinson, Jr., so that suitable
+arrangements can be made.
+Contact:  William Dickinson, Jr., Assistant Commissioner,
+Department of Agriculture and Consumer Services,
+Washington Bldg., 1100 Bank St., Suite 210, Richmond, VA
+23219, telephone (804) 786-3501, FAX (804) 371-2945, e-
+mail wdickinson@vdacs.state.va.us.
+Virginia Peanut Board
+March 19, 2002 - 10 a.m. -- Open Meeting
+Tidewater Agricultural Research and Extension Center, 6321
+Holland Road, Suffolk, Virginia.
+A meeting to review peanut research projects for possible
+funding in 2002. The minutes of the last meeting will be
+heard and approved. The board's financial statement will be
+reviewed. The board will entertain public comment at the
+conclusion of all other business for a period not to exceed
+30 minutes. Any person who needs any accommodation in
+order to participate at the meeting should contact Russell C.
+Schools at least five days before the meeting date so that
+suitable arrangements can be made.
+Contact:  Russell C. Schools, Program Director, Virginia
+Peanut Board, P O Box 356, Capron, VA 23829, telephone
+(434) 658-4573, FAX (434) 658-4531.
+STATE AIR POLLUTION CONTROL BOARD
+March 11, 2002 - 7 p.m. -- Public Hearing
+Axton Middle School, 1500 Axton Middle School Road,
+Gymtorium, Axton, Virginia.
+A public hearing to receive comments on an air permit
+application from Henry County Power, LLC, to construct a
+1,100 megawatt electric power generating facility near
+Axton, in Henry County, approximately 10 miles southeast
+of Martinsville.
+Contact:  Dean Downs, State Air Pollution Control Board,
+Department of Environmental Quality, 3019 Peters Creek Rd.,
+Roanoke, VA 24019, telephone (540) 562-6768, e-mail
+hddowns@deq.state.va.us.
+ALCOHOLIC BEVERAGE CONTROL BOARD
+March 29, 2002 - 10 a.m. -- Public Hearing
+Department of Alcoholic Beverage Control, 2901 Hermitage
+Road, Richmond, Virginia.
+April 1, 2002 - Public comments may be submitted until this
+date.
+Notice is hereby given in accordance with § 2.2-4007 of the
+Code of Virginia that the Alcoholic Beverage Control Board
+intends to amend regulations entitled:  3 VAC 5-20.
+Advertising.  The purpose of the proposed amendments is
+to amend 3 VAC 5-20-10 to allow limited use of point of sale
+advertising using professional athletes and athletic teams
+by beer and wine retailers, and to amend 3 VAC 5-20-60 to
+increase the maximum wholesale value of novelty and
+specialty items bearing alcoholic beverage advertising
+which may be given away by alcoholic beverage
+manufacturers and wholesalers.
+Statutory Authority:  §§ 4.1-111 and 4.1-320 of the Code of
+Virginia.
+Contact:  Sara M. Gilliam, Assistant Secretary, Alcoholic
+Beverage Control Board, 2901 Hermitage Rd., P.O. Box
+
+Calendar of Events
+Volume 18, Issue 13 Monday, March 11, 2002
+1767
+27491, Richmond, VA 23261, telephone (804) 213-4440, FAX
+(804) 213-4411 or (804) 213-4687/TTY (
+* * * * * * * *
+March 29, 2002 - 10 a.m. -- Public Hearing
+Department of Alcoholic Beverage Control, 2901 Hermitage
+Road, Richmond, Virginia.
+April 1, 2002 - Public comments may be submitted until this
+date.
+Notice is hereby given in accordance with § 2.2-4007 of the
+Code of Virginia that the Alcoholic Beverage Control Board
+intends to amend regulations entitled:  3 VAC 5-30. Tied-
+House.  The purpose of the proposed amendments is to
+allow alcoholic beverage manufacturers, bottlers, and
+wholesalers to provide advertising materials to retail
+licensees that have been customized for the individual
+retailer, with some restrictions.
+Statutory Authority:  §§ 4.1-103 and 4.1-111 of the Code of
+Virginia.
+Contact:  Sara M. Gilliam, Assistant Secretary, Alcoholic
+Beverage Control Board, 2901 Hermitage Rd., P.O. Box
+27491, Richmond, VA 23261, telephone (804) 213-4440, FAX
+(804) 213-4411 or (804) 213-4687/TTY (
+* * * * * * * *
+March 29, 2002 - 10 a.m. -- Public Hearing
+Department of Alcoholic Beverage Control, 2901 Hermitage
+Road, Richmond, Virginia.
+April 1, 2002 - Public comments may be submitted until this
+date.
+Notice is hereby given in accordance with § 2.2-4007 of the
+Code of Virginia that the Alcoholic Beverage Control Board
+intends to amend regulations entitled:  3 VAC 5-50. Retail
+Operations.  The purpose of the proposed amendments is
+to reduce the advance notice required of events to be
+catered under a caterer's license from two days to 24 hours.
+Statutory Authority:  §§ 4.1-103 and 4.1-111 of the Code of
+Virginia.
+Contact:  Sara M. Gilliam, Assistant Secretary, Alcoholic
+Beverage Control Board, 2901 Hermitage Rd., P.O. Box
+27491, Richmond, VA 23261, telephone (804) 213-4440, FAX
+(804) 213-4411 or (804) 213-4687/TTY (
+* * * * * * * *
+March 29, 2002 - 10 a.m. -- Public Hearing
+Department of Alcoholic Beverage Control, 2901 Hermitage
+Road, Richmond, Virginia.
+April 1, 2002 - Public comments may be submitted until this
+date.
+Notice is hereby given in accordance with § 2.2-4007 of the
+Code of Virginia that the Alcoholic Beverage Control Board
+intends to amend regulations entitled:  3 VAC 5-60.
+Manufacturers and Wholesalers Operations.   The
+purpose of the proposed amendments is to increase the
+maximum wholesale value of novelty and specialty items
+that may be given away by representatives of distilled
+beverage manufacturers, and to allow such representatives
+to provide routine business entertainment to mixed
+beverage licensees.
+Statutory Authority:  §§ 4.1-103 and 4.1-111 of the Code of
+Virginia.
+Contact:  Sara M. Gilliam, Assistant Secretary, Alcoholic
+Beverage Control Board, 2901 Hermitage Rd., P.O. Box
+27491, Richmond, VA 23261, telephone (804) 213-4440, FAX
+(804) 213-4411 or (804) 213-4687/TTY (
+* * * * * * * *
+March 29, 2002 - 10 a.m. -- Public Hearing
+Department of Alcoholic Beverage Control, 2901 Hermitage
+Road, Richmond, Virginia.
+April 1, 2002 - Public comments may be submitted until this
+date.
+Notice is hereby given in accordance with § 2.2-4007 of the
+Code of Virginia that the Alcoholic Beverage Control Board
+intends to amend regulations entitled:  3 VAC 5-70. Retail
+Operations.  The purpose of the proposed amendments is
+to (i) permit the peddling of cider and the reporting of cider
+sales by wholesale wine licensees in the same manner as
+beer and (ii) require all special event licensees in charge of
+public events to report to the board the income and
+expenses associated with the event when the licensee
+engages another person to organize, conduct, or operate
+the event on behalf of the licensee.
+Statutory Authority:  §§ 4.1-103 and 4.1-111, and 4.1-213 of
+the Code of Virginia.
+Contact:  Sara M. Gilliam, Assistant Secretary, Alcoholic
+Beverage Control Board, 2901 Hermitage Rd., P.O. Box
+27491, Richmond, VA 23261, telephone (804) 213-4440, FAX
+(804) 213-4411 or (804) 213-4687/TTY (
+BOARD FOR ARCHITECTS, PROFESSIONAL
+ENGINEERS, LAND SURVEYORS, CERTIFIED
+INTERIOR DESIGNERS AND LANDSCAPE
+ARCHITECTS
+NOTE:  CHANGE IN MEETING DATE
+March 14, 2002 - 9 a.m. -- Open Meeting
+Department of Professional and Occupational Regulation,
+3600 West Broad Street, Richmond, Virginia.  (Interpreter for
+the deaf provided upon request)
+A meeting of the full board to conduct board business.
+Persons desiring to participate in the meeting and requiring
+special accommodations or interpreter services should
+contact the department at least 10 days prior to the meeting
+so that suitable arrangements can be made. The
+department fully complies with the Americans with
+Disabilities Act.
+
+Calendar of Events
+Virginia Register of Regulations
+1768
+Contact:  Mark N. Courtney, Assistant Director, Department
+of Professional and Occupational Regulation, 3600 W. Broad
+St., Richmond, VA 23230-4917, telephone (804) 367-8514,
+FAX (804) 367-2475, (804) 367-9753/TTY (, e-mail
+apelsla@dpor.state.va.us.
+ART AND ARCHITECTURAL REVIEW BOARD
+April 5, 2002 - 10 a.m. -- Open Meeting
+May 3, 2002 - 10 a.m. -- Open Meeting
+† June 7, 2002 - 10 a.m. -- Open Meeting
+Science Museum of Virginia, 2500 West Broad Street, Forum
+Room, Richmond, Virginia.  (Interpreter for the deaf provided
+upon request)
+A monthly meeting to review projects submitted by state
+agencies. AARB submittal forms and submittal instructions
+can be downloaded by visiting the DGS forms center at
+www.dgs.state.va.us. Request submittal form DGS-30-905
+or submittal instructions form DGS-30-906.
+Contact:  Richard L. Ford, AIA, Chairman, Art and
+Architectural Review Board, 1011 E. Main St., Room 221,
+Richmond, VA 23219, telephone (804) 643-1977, FAX (804)
+643-1981, (804) 786-6152/TTY (
+VIRGINIA BOARD FOR ASBESTOS, LEAD, AND
+HOME INSPECTORS
+March 19, 2002 - 10 a.m. -- Open Meeting
+Department of Professional and Occupational Regulation,
+3600 West Broad Street, Conference Room 5W, Richmond,
+Virginia. 
+A meeting to conduct routine business. A public comment
+period will be held at the beginning of the meeting.
+Contact:  David Dick, Assistant Director, Department of
+Professional and Occupational Regulation, 3600 W. Broad St.,
+Richmond, VA 23230, telephone (804) 367-2648, FAX (804)
+367-6128, (804) 367-9753/TTY (, e-mail
+asbestos@dpor.state.va.us.
+CHESAPEAKE BAY LOCAL ASSISTANCE BOARD
+† March 18, 2002 - 10 a.m. -- Open Meeting
+James Monroe Building, 101 North 14th Street, Main Level,
+Conference Room C, Richmond, Virginia.  (Interpreter for the
+deaf provided upon request)
+A meeting to conduct general business including review of
+local Chesapeake Bay Preservation Area programs. The
+board will also consider approving grant funding for the
+FY03 Competitive Grants. Public comment will be taken in
+the meeting.
+Contact:  Carolyn J. Elliott, Administrative Assistant,
+Chesapeake Bay Local Assistance Department, James
+Monroe Bldg., 101 N. 14th St., 17th Floor, Richmond, Virginia
+23219, telephone (804) 371-7505, FAX (804) 225-3447, toll-
+free (800) 243-7229/TTY (, e-mail celliott@cblad.state.va.us.
+STATE BOARD FOR COMMUNITY COLLEGES
+† March 20, 2002 - 2:30 p.m. -- Open Meeting
+Virginia Community College System, James Monroe Building,
+101 North 14th Street, 15th Floor, Richmond, Virginia.
+(Interpreter for the deaf provided upon request)
+Meetings of the Academic and Student Affairs Committee,
+the Budget and Finance Committee, and the Audit
+Committee will be held at 2:30 p.m.  Meetings of the State
+Board for Community Colleges Facilities Committee and the
+Personnel Committee will be held at 3:30 p.m.  A meeting of
+the Executive Committee will be held at 4:30 p.m.
+Contact:  D. Susan Hayden, Public Relations Manager,
+Virginia Community College System, 15th Floor, 101 N. 14th
+Street, Richmond, VA 23219, telephone (804) 819-4961, FAX
+(804) 819-4768, (804) 371-8504/TTY (
+March 21, 2002 - 9 a.m. -- Open Meeting
+Virginia Community College System, James Monroe Building,
+101 North 14th Street, 15th Floor, Godwin-Hamel Board
+Room, Richmond, Virginia.  (Interpreter for the deaf provided
+upon request)
+A regular meeting. Public comment will be received at the
+beginning of the meeting.
+Contact:  D. Susan Hayden, Public Relations Manager, State
+Board for Community Colleges, Virginia Community College
+System, 15th Floor, 101 N. 14th Street, Richmond, VA 23219,
+telephone (804) 819-4961, FAX (804) 819-4768, (804) 371-
+8504/TTY (
+COMPENSATION BOARD
+March 26, 2002 - 11 a.m. -- Open Meeting
+Compensation Board, 202 North 9th Street, 10th Floor,
+Richmond, Virginia.
+A monthly board meeting.
+Contact:  Cindy Waddell, Administrative Assistant,
+Compensation Board, P.O. Box 710, Richmond, VA 23218,
+telephone (804) 786-0786, FAX (804) 371-0235, e-mail
+cwaddell@scb.state.va.us.
+DEPARTMENT OF CONSERVATION AND
+RECREATION
+Bear Creek Lake State Park Master Plan Technical
+Advisory Committee
+† March 19, 2002 - 9 a.m. -- Open Meeting
+Cumberland Central Virginia Bank, 1422 Anderson Highway,
+Cumberland, Virginia.  (Interpreter for the deaf provided
+upon request)
+The initial meeting of the Technical Advisory Committee on
+preparation of a new Bear Creek Lake State Park Master
+Plan. Requests for interpreter for the deaf should be filed
+two weeks prior to the meeting.
+
+Calendar of Events
+Volume 18, Issue 13 Monday, March 11, 2002
+1769
+Contact:  Jim Guyton, Environmental Program Planner,
+Department of Conservation and Recreation, 203 Governor
+St., Suite 326, Richmond, VA 23219, telephone (804) 786-
+2093, FAX (804) 371-7899, e-mail jguyton@dcr.state.va.us.
+Falls of the James Scenic  River Advisory Board
+April 4, 2002 - Noon -- Open Meeting
+Richmond City Hall, 900 East Broad Street, Planning
+Commission Conference Room, 5th Floor, Richmond,
+Virginia.  (Interpreter for the deaf provided upon request)
+A meeting to discuss river issues.
+Contact:  Richard G. Gibbons, Environmental Program
+Manager, Department of Conservation and Recreation, 203
+Governor St., Suite 326, Richmond, VA 23219, telephone
+(804) 786-4132, FAX (804) 371-7899, e-mail
+rgibbons@dcr.state.va.us.
+Mason Neck State Park Technical Advisory
+Committee
+† April 2, 2002 - 9 a.m. -- Open Meeting
+Gunston Hall Plantation, 10709 Gunston Road, Mason Neck,
+Virginia.  (Interpreter for the deaf provided upon request)
+The initial meeting of the Technical Advisory Committee on
+preparation of a new Mason Neck State Park Master Plan.
+Requests for interpreter for the deaf should be filed two
+weeks prior to the meeting.
+Contact:  John R. Davy, Division Director of Planning and
+Recreation Resources, Department of Conservation and
+Recreation, 203 Governor St., Suite 326, Richmond, VA
+23219, telephone (804) 786-1119, FAX (804) 371-7899, e-
+mail jdavy@dcr.state.va.us.
+Virginia Soil and Water Conservation Board
+† March 21, 2002 - 9 a.m. -- Open Meeting
+Natural Resources Conservation Service, 1606 Santa Rosa
+Road, Richmond, Virginia.  (Interpreter for the deaf provided
+upon request)
+A regular business meeting. Requests for interpreter for the
+deaf should be filed two weeks prior to the meeting date.
+Contact:  Leon E. App, Acting Director, Department of
+Conservation and Recreation, 203 Governor St., Suite 302,
+Richmond, VA 23219, telephone (804) 786-6124, FAX (804)
+786-6141, e-mail leonapp@dcr.state.va.us.
+Virginia State Parks Foundation
+† March 11, 2002 - 10 a.m. -- Open Meeting
+Department of Conservation and Recreation, 203 Governor
+Street, Richmond, Virginia.  (Interpreter for the deaf provided
+upon request)
+A regular business meeting. Requests for interpreter for the
+deaf should be filed two weeks prior to the meeting date.
+Contact:  Leon E. App, Acting Director, Department of
+Conservation and Recreation, 203 Governor St., Suite 302,
+Richmond, VA 23219, telephone (804) 786-6124, FAX (804)
+786-6141, e-mail leonapp@dcr.state.va.us.
+Wilderness Road State Park Technical Advisory
+Committee
+† March 13, 2002 - 7 p.m. -- Open Meeting
+Karlan Mansion, Wilderness Road State Park, Route 58,
+Ewing, Virginia.  (Interpreter for the deaf provided upon
+request)
+A discussion of amendments to the existing park master
+plan. For additional information contact  Donnie L. Harris,
+Park Manager, Route 2, Box 115, Ewing, VA 24248, 276-
+445-3065. Requests for interpreter for the deaf should be
+filed two weeks prior to the meeting.
+Contact:  Derral Jones, Planning Bureau Manager,
+Department of Conservation and Recreation, 203 Governor
+St., Suite 326, Richmond, VA 23219, telephone (804) 786-
+9042, FAX (804) 371-7899, e-mail djones@dcr.state.va.us.
+BOARD FOR CONTRACTORS
+† March 20, 2002 - 10 a.m. -- Open Meeting
+Department of Professional and Occupational Regulation,
+3600 West Broad Street, Richmond, Virginia.  (Interpreter for
+the deaf provided upon request)
+A regular meeting of the Tradesman Committee to consider
+items of interest to the tradesmen/ backflow workers and
+other appropriate matters pertaining to the tradesman
+section of the Board for Contractors.
+Contact:  Eric L. Olson, Assistant Director, Board for
+Contractors, 3600 W. Broad St., Richmond, VA 23230,
+telephone (804) 367-6166, FAX (804) 367-2474, (804) 367-
+9753/TTY (, e-mail olsone@dpor.state.va.us..
+BOARD OF CORRECTIONS
+April 26, 2002 - Public comments may be submitted until this
+date.
+Notice is hereby given in accordance with § 2.2-4007 of the
+Code of Virginia that the Board of Corrections intends to
+amend regulations entitled:  6 VAC 15-40.  Minimum
+Standards for Jails and Lockups.   The purpose of the
+proposed amendments is to reorganize and clarify the
+current standards to be more consistent with the actual
+practice in jails and lockups, and to eliminate duplicative
+provisions.
+Statutory Authority:  §§ 53.1-5, 53.1-68 and 53.1-131 of the
+Code of Virginia.
+Contact:  Donna Lawrence, Supervisor, Compliance and
+Accreditation Unit, Department of Corrections, 6900 Atmore
+Dr., Richmond, VA 23225, telephone (804) 674-3237 or FAX
+(804) 674-3587.
+
+Calendar of Events
+Virginia Register of Regulations
+1770
+CRIMINAL JUSTICE SERVICES BOARD
+† March 14, 2002 - 9 a.m. -- Open Meeting
+General Assembly Building, 9th and Broad Streets, House
+Room D, Richmond, Virginia.
+A regular meeting of the Committee on Training. Contact
+the board for an agenda.
+Contact:  Thomas Nowlin, Executive Secretary, Department
+of Criminal Justice Services, 805 E. Broad St., Richmond, VA
+23219, telephone (804) 786-6348, FAX (804) 371-8981, e-
+mail tnowlin@dcjs.state.va.us.
+† March 14, 2002 - 11 a.m. -- Open Meeting
+General Assembly Building, 9th and Broad Streets, House
+Room D, Richmond, Virginia.
+A full board meeting to welcome new board appointees,
+report on the Integrated Criminal Justice Information
+System, report on the 2002 legislative session, discuss
+private security matters, review Certified Crime Prevention
+Community Applications and Byrne Grant Applications, and
+conduct private security hearings.
+Contact:  Christine Wiedemer, Administrative Staff Assistant
+to the Director, Department of Criminal Justice Services, 805
+E. Broad St., Richmond, VA 23219, telephone (804) 786-
+8718, FAX (804) 371-8981, e-mail
+cwiedemer@dcjs.state.va.us.
+BOARD OF DENTISTRY
+† March 20, 2002 - 3 p.m. -- Open Meeting
+Department of Health Professions, 6606 West Broad Street,
+5th Floor, Conference Room 1, Richmond, Virginia.
+The Advisory Committee on Oral/ Maxillofacial Surgery will
+provide consultation to the Board of Dentistry on the
+education, training, and experience necessary for
+certification of oral and maxillofacial surgeons to perform
+certain cosmetic procedures. Public comment will be
+received at the beginning of the meeting.
+Contact:  Sandra Reen, Executive Director, Board of
+Dentistry, Southern States Bldg., 6606 W. Broad St., 4th
+Floor, Richmond, VA 23230-1717, telephone (804) 662-9906,
+FAX (804) 662-9943, (804) 662-7197/TTY (, e-mail
+sandra_reen@dhp.state.va.us.
+DESIGN-BUILD/CONSTRUCTION MANAGEMENT
+REVIEW BOARD
+March 21, 2002 - 11 a.m. -- Open Meeting
+April 18, 2002 - 11 a.m. -- Open Meeting
+May 16, 2002 - 11 a.m. -- Open Meeting
+Virginia War Memorial, 601 South Belvidere Street,
+Auditorium, Richmond, Virginia.  (Interpreter for the deaf
+provided upon request)
+A meeting to review requests submitted by localities to use
+design-build or construction management-type contracts.
+Contact the Division of Engineering and Buildings to confirm
+the meeting. Board rules and regulations can be obtained
+online at www.dgs.state.va.us under the DGS Forms, Form
+DGS-30-904.
+Contact:  Freddie M. Adcock, Administrative Assistant,
+Department of General Services, 805 E. Broad St., Room 101,
+Richmond, VA 23219, telephone (804) 786-3263, FAX (804)
+371-7934, (804) 786-6152/TTY (, e-mail
+fadcock@dgs.state.va.us.
+BOARD OF EDUCATION
+March 18, 2002 - 9:30 a.m. -- Open Meeting
+Old Dominion University, Norfolk, Virginia.  (Interpreter for
+the deaf provided upon request)
+April 15, 2002 - 9:30 a.m. -- Open Meeting
+Richmond area; location to be announced.  (Interpreter for
+the deaf provided upon request)
+A work session of the Advisory Board for Teacher
+Education and Licensure. No public comment will be
+received. Persons requesting the services of an interpreter
+for the deaf should do so in advance.
+Contact: Dr. Margaret N. Roberts, Office of Policy,
+Department of Education, P. O. Box 2120, James Monroe
+Bldg., 101 N. 14th St., 25th Floor, Richmond, VA 23219,
+telephone (804) 225-2540, FAX (804) 225-2524, e-mail
+mroberts@mail.vak12ed.edu.
+March 27, 2002 - 9 a.m. -- Open Meeting
+April 24, 2002 - 9 a.m. -- Open Meeting
+Richmond area; location to be announced.
+May 23, 2002 - 9 a.m. -- Open Meeting
+General Assembly Building, 910 Capitol Square, Senate
+Room B, Richmond, Virginia.  (Interpreter for the deaf
+provided upon request)
+A regular business meeting. Public comment will be
+received. Persons who wish to speak or who require the
+services of an interpreter for the deaf should contact the
+agency in advance.
+Contact: Dr. Margaret N. Roberts, Office of Policy,
+Department of Education, P.O. Box 2120, James Monroe
+Bldg., 101 N. 14th St., 25th Floor, Richmond, VA 23219,
+telephone (804) 225-2540, FAX (804) 225-2524, e-mail
+mroberts@mail.vak12ed.edu.
+April 25, 2002 - 9 a.m. -- Open Meeting
+April 26, 2002 - 9 a.m. -- Open Meeting
+Location to be announced.  (Interpreter for the deaf
+provided upon request)
+This is a working session and public comment will not be
+received. Persons requesting the services of an interpreter
+for the deaf should do so in advance.
+Contact:  Dr. Margaret N. Roberts, Office of Policy and Public
+Affairs, Department of Education, P.O. Box 2120, 101 N. 14th
+St., 25th Floor, Richmond, VA 23219, telephone (804) 225-
+2540, FAX (804) 225-2524, e-mail
+mroberts@mail.vak12ed.edu.
+
+Calendar of Events
+Volume 18, Issue 13 Monday, March 11, 2002
+1771
+LOCAL EMERGENCY PLANNING COMMITTEE -
+HANOVER COUNTY
+† March 20, 2002 - 9 a.m. -- Open Meeting
+Hanover County Emergency Operation Center, 13326
+Hanover Court House Road, Hanover, Virginia.
+A meeting to receive a LEPC update; receive a report from
+the division chief; a presentation on local, state and federal
+government responsibilities during a terrorism incident; and
+discuss old and new business.  There will be a 15-minute
+discussion period.
+Contact:  John F. Trivellin, CEM, Deputy Fire Marshal/ Haz-
+Mat Coordinator, P.O. Box 470, Hanover, VA 23069,
+telephone (804) 537-6195 or FAX (804) 537-5458.
+DEPARTMENT OF ENVIRONMENTAL QUALITY
+March 18, 2002 - 7 p.m. -- Open Meeting
+Trinity Ecumenical Parish, 40 Lakemount Drive (off Route 122
+near Hales Ford Bridge in Franklin County), Fellowship Hall,
+Moneta, Virginia.
+The final public meeting on the development of a fecal
+coliform TMDL for a 27.97 mile segment of Gills Creek in
+Franklin County.
+Contact:  Jay Roberts, Department of Environmental Quality,
+3019 Peters Creek Rd., Roanoke, VA 24019, telephone (540)
+562-6785, e-mail jaroberts@deq.state.va.us.
+March 19, 2002 - 9 a.m. -- Open Meeting
+Department of Environmental Quality, 629 East Main Street,
+Richmond, Virginia.
+A regular meeting of the Ground Water Protection Steering
+Committee. Meeting minutes and agenda are available from
+the contact person listed below.
+Contact:  Mary Ann Massie, Department of Environmental
+Quality, P.O. Box 10009, Richmond, VA 23240, telephone
+(804) 698-4042, e-mail mamassie@deq.state.va.us.
+† March 25, 2002 - 7 p.m. -- Open Meeting
+Nannie J. Lee Memorial Recreation Center, 1108 Jefferson
+Street, Alexandria, Virginia.
+The second public meeting on the development of a fecal
+coliform TMDL for an 8.0 mile segment of Four Mile Run
+located in Arlington and Fairfax Counties and the Cities of
+Falls Church and Alexandria. The comment period closes
+on April 9, 2002.
+Contact:  Katherine Bennett, Department of Environmental
+Quality, 13901 Crown Court, Woodbridge, VA 22193,
+telephone (703) 583-3896, e-mail
+kebennett@deq.state.va.us/.
+† March 25, 2002 - 7 p.m. -- Open Meeting
+Jefferson Pre-School Center, 201 4th Street, NW,
+Charlottesville, Virginia.
+The final public meeting on the development of a TMDL for
+fecal coliform for a segment of Moore's Creek in Albemarle
+County and the City of Charlottesville. The comment period
+closes on April 19, 2002, at 5 p.m.
+Contact:  Sandra Mueller, Department of Environmental
+Quality, 4411 Early Rd., Harrisonburg, VA 22801, telephone
+(540) 574-7848, e-mail stmueller@deq.state.va.us.
+† March 26, 2002 - 7 p.m. -- Open Meeting
+Auburn High School, 4163 Riner Road, Riner, Virginia.
+The third public meeting on the development of a fecal
+coliform TMDL for a 5.68 mile segment of Mill Creek located
+in Montgomery County. The comment period closes on April
+12, 2002.
+Contact:  Jay Roberts, Department of Environmental Quality,
+3019 Peters Creek Rd., Roanoke, VA 24019, telephone (540)
+562-6785, e-mail jaroberts@deq.state.va.us.
+† March 27, 2002 - 7 p.m. -- Open Meeting
+Department of Environmental Quality, Valley Regional Office,
+4411 Early Road, Harrisonburg, Virginia.
+The final public meeting on the development of a TMDL for
+benthic impairment for Castaline Spring Branch, Cockran
+Spring Branch, Coursey Springs Branch/ Pheasanty Run,
+Lacey Spring Branch, Montebello Spring Branch and
+Orndorff Spring Branch. Comment period on the TMDLs will
+close at 5 p.m. on April 19, 2002.
+Contact:  Sandra Mueller, Department of Environmental
+Quality, 4411 Early Rd., Harrisonburg, VA 22801, telephone
+(540) 574-7848, e-mail stmueller@deq.state.va.us.
+† March 27, 2002 - 7 p.m. -- Public Hearing
+James L. Hamner Public Library, 16351 Dunn Street, Amelia,
+Virginia.
+A public hearing to receive comments on a draft permit
+amendment for the Maplewood Recycling and Disposal
+Facility located on Route 640 approximately 5 miles west of
+the Township of Amelia. The amendment is for an
+experimental program for operating a bioreactor landfill
+under the U.S. EPA Project XL program. The public
+comment period on the draft permit amendment closes at 5
+p.m. on April 12, 2002.
+Contact:  Paul Farrell, Department of Environmental Quality,
+P.O. Box 10009, Richmond, VA 23240, telephone (804) 698-
+4214, e-mail epfarrell@deq.state.va.us.
+† March 28, 2002 - 7 p.m. -- Open Meeting
+Department of Environmental Quality, Valley Regional Office,
+4411 Early Road, Harrisonburg, Virginia.
+The final public meeting on the development of a TMDL for
+fecal coliform and benthics for Cooks Creek and Blacks
+Run. Comment period closes at 5 p.m. on April 19, 2002.
+Contact:  Sandra Mueller, Department of Environmental
+Quality, 4411 Early Rd., Harrisonburg, VA 22801, telephone
+(540) 574-7848, e-mail stmueller@deq.state.va.us.
+† March 28, 2002 - 7 p.m. -- Open Meeting
+Floyd County High School, 721 Baker Street, Floyd,
+Virginia.
+
+Calendar of Events
+Virginia Register of Regulations
+1772
+The third public meeting on the development of the fecal
+coliform TMDL for an approximately 2.62 mile segment of
+Dodd Creek in Floyd County. The comment period closes
+on April 12, 2002.
+Contact:  Jay Roberts, Department of Environmental Quality,
+3019 Peters Creek Rd., Roanoke, VA 24019, telephone (540)
+562-6785, e-mail jaroberts@deq.state.va.us.
+† April 4, 2002 - 7 p.m. -- Open Meeting
+Orlean Volunteer Fire Department, 6838 Leeds Manor Road
+(State Route 688), Orlean, Virginia.
+The third public meeting on the development of a fecal
+coliform TMDL for a 7.4 mile segment of Thumb Run
+located in Fauquier County. The comment period closes on
+April 18, 2002.
+Contact:  Katherine Bennett, Department of Environmental
+Quality, 13901 Crown Court, Woodbridge, VA 22193,
+telephone (703) 583-3896, e-mail kebennett@deq.state.va.us.
+† April 17, 2002 - 7 p.m. -- Public Hearing
+Franklin County Library, 128 East Court Street, Rocky Mount,
+Virginia.
+A public hearing to receive comments on the technical
+merits of the groundwater monitoring plan as it pertains to
+the facility's groundwater monitoring program. The comment
+period closes at 5 p.m. on May 2, 2002.
+Contact:  Rosemarie Ballance, Department of Environmental
+Quality, P.O. Box 10009, Richmond, VA 23240, telephone
+(804) 698-4223, e-mail rballance@deq.state.va.us.
+BOARD OF GAME AND INLAND FISHERIES
+† March 28, 2002 - 9 a.m. -- Open Meeting
+Department of Game and Inland Fisheries, 4000 West Broad
+Street, Richmond, Virginia.  (Interpreter for the deaf provided
+upon request)
+A meeting to discuss general and administrative issues and
+receive an update on relevant legislation from the 2002
+Session of the General Assembly. The board may hold a
+closed session at some point during the meeting, and may
+elect to hold a dinner Wednesday evening, March 27, at a
+location and time to be determined. If the board does not
+complete its entire agenda on March 28, it may convene for
+a second day beginning at 9 a.m. on March 29, 2002.
+Contact:  Phil Smith, Policy Analyst, Department of Game
+and Inland Fisheries, 4010 W. Broad St., Richmond VA
+23230, telephone (804) 367-1000, FAX (804) 367-0488, e-
+mail dgifweb@dgif.state.va.us.
+DEPARTMENT OF GAME AND INLAND FISHERIES
+March 11, 2002 - 7 p.m. -- Open Meeting
+Department of Game and Inland Fisheries, 4000 West Broad
+Street, Richmond, Virginia.  (Interpreter for the deaf provided
+upon request)
+Public forums to receive comments from the public on
+agency programs, regulations, and management of
+Virginia's wildlife diversity, or wildlife management other
+than in the context of hunting, fishing, and trapping. All
+interested citizens are invited to attend. The comments and
+suggestions received will be considered by staff as they
+refine current programs and regulations and develop new
+ones.
+Contact:  Phil Smith, Policy Analyst, Department of Game
+and Inland Fisheries, 4010 W. Broad St., Richmond 23230,
+telephone (804) 367-1000, FAX (804) 367-0488, e-mail
+RegComments@dgif.state.va.us.
+DEPARTMENT OF HEALTH
+March 12, 2002 - 9 a.m. -- Open Meeting
+Virginia Highlands Community College Campus, Southwest
+Virginia Higher Education Center, Abingdon, Virginia.
+March 13, 2002 - 9 a.m. -- Open Meeting
+Virginia Military Institute, Preston Library, Turman Room,
+Lexington, Virginia.
+March 14, 2002 - 9 a.m. -- Open Meeting
+Town of Culpeper, Board of Supervisor's Room, 302 North
+Main Street, Culpeper, Virginia.
+March 15, 2002 - 9 a.m. -- Open Meeting
+Town of Windsor's Municipal Building Counsel Chamber, 8
+East Windsor Boulevard, Windsor, Virginia.
+March 18, 2002 - 9 a.m. -- Open Meeting
+John Tyler Community College, 13101 Jefferson Davis
+Highway, Bird Hall, Room B116, Chester, Virginia.
+Informational meetings.  Attendance is on a first come basis
+and is limited to 50 people at each location.  Material will
+focus on drinking water construction funding available
+through VDH.  The Drinking Water State Revolving Fund
+(DWSRF) Program and the Water Supply Assistance Fund
+(WSAGF) Program will be discussed. Specific suggestions
+and opinions will be requested of individuals. Program
+criteria, program applications, and the project scheduling
+steps needed for smooth project implementation will be
+discussed. Any person who plans to attend a meeting
+should advise the contact person listed below by March 6,
+2002, so the meeting can be properly planned.
+Contact:  Thomas B. Gray, P.E., Department of Health, 1500
+E. Main St., Richmond, VA 23219.
+† April 11, 2002 - 8:30 a.m. -- Open Meeting
+Wyndham Hotel, 4700 South Laburnum Avenue, Richmond,
+Virginia.  (Interpreter for the deaf provided upon request)
+A meeting of the Virginia HIV Community Planning Group.
+The committee is charged with developing a comprehensive
+HIV Prevention Plan for Virginia.
+Contact:  Elaine Martin, Health Department Co-Chair, 1500
+Main Street Station, Richmond, VA 23219, telephone (804)
+786-5217 or FAX (804) 225-3517.
+BOARD FOR HEARING AID SPECIALISTS
+† April 8, 2002 - 8:30 a.m. -- Open Meeting
+Department of Professional and Occupational Regulation,
+3600 West Broad Street, Richmond, Virginia.
+
+Calendar of Events
+Volume 18, Issue 13 Monday, March 11, 2002
+1773
+A regular board meeting.
+Contact:  William H. Ferguson, II, Assistant Director,
+Department of Professional and Occupational Regulation,
+3600 W. Broad St., Richmond, VA 23230, telephone (804)
+367-8590, FAX (804) 367-6295, e-mail
+hearingaidspec@dpor.state.va.us.
+STATE COUNCIL OF HIGHER EDUCATION FOR
+VIRGINIA
+† March 20, 2002 - 3:30 p.m. -- Open Meeting
+James Monroe Building, 101 North 14th Street, 9th Floor,
+Richmond, Virginia.
+Agenda materials will be available on the website at
+www.schev.edu approximately one week prior to the
+meeting.  A public comment period will be allocated on the
+meeting agenda. To be scheduled, those interested in
+making public comment should contact the person listed
+below no later than 5 p.m. three business days prior to the
+meeting date. At the time of the request, the speaker’s
+name, address and topic must be provided. Each speaker
+will be given up to three minutes to address SCHEV.
+Speakers are asked to submit a written copy of their
+remarks at the time of comment.
+Contact:  Lee Ann Rung, State Council of Higher Education
+for Virginia, 101 N. 14th St., Richmond, VA 23219, telephone
+(804) 225-2602, FAX (804) 371-7911, e-mail
+lrung@schev.edu.
+BOARD OF HISTORIC RESOURCES
+March 13, 2002 - 10 a.m. -- Open Meeting
+Virginia Historical Society, 428 North Boulevard, Auditorium,
+Richmond, Virginia.
+A quarterly meeting of the State Review Board and Historic
+Resources Board to consider nominations to the National
+Register of Historic Places and the Virginia Landmarks
+Register. Register preliminary applications, highway
+markers and easements will also be considered.
+Contact:  Marc C. Wagner, Register Section, Department of
+Historic Resources, 2801 Kensington Ave., Richmond, VA
+23221, telephone (804) 367-2323, FAX (804) 367-2391, (804)
+367-2386/TTY (, e-mail mwagner@dhr.state.va.us.
+HOPEWELL INDUSTRIAL SAFETY COUNCIL
+† April 2, 2002 - 9 a.m. -- Open Meeting
+† May 7, 2002 - 9 a.m. -- Open Meeting
+† June 4, 2002 - 9 a.m. -- Open Meeting
+Hopewell Community Center, 100 West City Point Road,
+Hopewell, Virginia.  (Interpreter for the deaf provided upon
+request)
+A Local Emergency Preparedness committee meeting as
+required by SARA Title III.
+Contact:  Robert Brown, Emergency Services Coordinator,
+Hopewell Industrial Safety Council, 300 N. Main St., Hopewell,
+VA, telephone (804) 541-2298.
+DEPARTMENT OF LABOR AND INDUSTRY
+Virginia Apprenticeship Council
+March 21, 2002 - 10 a.m. -- Open Meeting
+Confederate Hills Recreation Building, 302 Lee Avenue,
+Highland Springs, Virginia.  (Interpreter for the deaf provided
+upon request)
+A quarterly meeting of the council.
+Contact:  Beverley Donati, Assistant Program Manager,
+Department of Labor and Industry, Powers-Taylor Bldg., 13 S.
+13th St., Richmond, VA 23219, telephone (804) 786-2382,
+FAX (804) 786-8418, (804) 786-2376/TTY (, e-mail
+bgd@doli.state.va.us.
+Virginia Migrant and Seasonal Farmworkers Board
+† April 24, 2002 - 10 a.m. -- Open Meeting
+State Capitol, House Room 1, Richmond, Virginia.
+(Interpreter for the deaf provided upon request)
+A regular quarterly meeting of the board.
+Contact:  Betty B. Jenkins, Board Administrator, Department
+of Labor and Industry, 13 S. 13th St., Richmond, VA 23219,
+telephone (804) 786-2391, FAX (804) 371-6524, (804) 786-
+2376/TTY (, e-mail bbj@doli.state.va.us.
+Safety and Health Codes Board
+† April 11, 2002 - 10 a.m. -- Open Meeting
+Department of Labor and Industry, Tyler Building, 1300 East
+Main Street, Courtroom B, 2nd Floor, Richmond, Virginia.
+(Interpreter for the deaf provided upon request)
+A regular meeting.
+Contact:  Regina P. Cobb, Agency Management Analyst
+Senior, Department of Labor and Industry, Powers-Taylor
+Bldg., 13 S. 13th St., Richmond, VA 23219, telephone (804)
+786-0610, FAX (804) 786-8418, (804) 786-2376/TTY (, e-
+mail rlc@doli.state.va.us.
+THE LIBRARY OF VIRGINIA
+March 18, 2002 - 7:30 a.m. -- Open Meeting
+† June 10, 2002 - 8:15 a.m. -- Open Meeting
+The Library of Virginia, 800 East Broad Street, Richmond,
+Virginia.
+Meetings of the board to discuss matters pertaining to the
+Library of Virginia and the board. Committees of the board
+will meet as follows:
+7:30 a.m. - Executive Committee, Conference Room B.
+8:15 a.m. - Public Library Development Committee,
+Orientation Room;
+
+Calendar of Events
+Virginia Register of Regulations
+1774
+Publications and Educational Services Committee,
+Conference Room B;
+Records Management Committee, Conference Room C.
+9:30 a.m. - Archival and Information Services Committee,
+Orientation Room;
+Collection Management Services Committee, Conference
+Room B;
+Legislative and Finance Committee, Conference Room C.
+10:30 a.m. - Library Board, Conference Room 2M.
+Contact: Jean H. Taylor, Executive Secretary to the Librarian,
+The Library of Virginia, 800 E. Broad St., Richmond, VA
+23219-2000, telephone (804) 692-3535, FAX (804) 692-3594,
+(804) 692-3976/TTY (, e-mail jtaylor@lva.lib.va.us.
+COMMISSION ON LOCAL GOVERNMENT
+† March 18, 2002 - 10:30 a.m. -- Open Meeting
+Grottoes Town Hall, 601 Dogwood Avenue, Grottoes, Virginia
+ (Interpreter for the deaf provided upon request)
+Oral presentations regarding the Town of
+Grottoes/Rockingham County agreement defining
+annexation rights.  A public hearing will be held at 7 p.m. on
+the same day.
+Contact:  Barbara W. Bingham, Administrative Assistant,
+Commission on Local Government, 900 E. Main St., Suite
+103, Richmond, VA 23219-3513, telephone (804) 786-6508,
+FAX (804) 371-7999, (800) 828-1120/TTY (, e-mail
+bbingham@clg.state.va.us.
+† March 18, 2002 - 2 p.m. -- Open Meeting
+Grottoes Town Hall, 601 Dogwood Avenue, Grottoes,
+Virginia.  (Interpreter for the deaf provided upon request)
+A regular meeting to consider such matters as may be
+presented.
+Contact:  Barbara W. Bingham, Administrative Assistant,
+Commission on Local Government, 900 E. Main St., Suite
+103, Richmond, VA 23219-3513, telephone (804) 786-6508,
+FAX (804) 371-7999, (800) 828-1120/TTY (, e-mail
+bbingham@clg.state.va.us.
+† March 18, 2002 - 7 p.m. -- Public Hearing
+Grottoes Town Hall, 601 Dogwood Avenue, Grottoes, Virginia
+ (Interpreter for the deaf provided upon request)
+A public hearing regarding the Town of
+Grottoes/Rockingham County agreement defining
+annexation rights.  Oral presentations will be held at 10:30
+a.m. on the same day.
+Contact:  Barbara w. Bingham, Administrative Assistant,
+Commission on Local Government, 900 E. Main St., Suite
+103, Richmond, VA 23219-3513, telephone (804) 786-6508,
+FAX (804) 371-7999, (800) 828-1120/TTY (, e-mail
+bbingham@clg.state.va.us.
+LONGWOOD COLLEGE
+March 22, 2002 - 9 a.m. -- Open Meeting
+Longwood College, 201 High Street, Lancaster 215, Stallard
+Board Room, Farmville, Virginia.
+A meeting to conduct routine business of the following
+committees:
+Institutional Advancement Committee - 9 a.m.
+Administration, Finance and Facilities Committee - 10:15
+a.m.
+Academic and Student Affairs Committee - 1:30 p.m.
+Audit Committee - 4 p.m.
+Contact:  Jeanne Hayden, Administrative Staff Assistant,
+Longwood College, 201 High St., Farmville, VA 23909,
+telephone (804) 395-2004, e-mail
+jhayden@longwood.lwc.edu.
+March 23, 2001 - 9 a.m. -- Open Meeting
+Longwood College, 201 High Street, Lancaster 215, Stallard
+Board Room, Farmville, Virginia.
+A meeting to conduct routine business of the Board of
+Visitors.
+Contact:  Jeanne Hayden, Administrative Staff Assistant,
+Longwood College, 201 High St., Farmville, VA 23909,
+telephone (804) 395-2004, e-mail
+jhayden@longwood.lwc.edu.
+VIRGINIA MANUFACTURED HOUSING BOARD
+March 21, 2002 - 10 a.m. -- Open Meeting
+The Jackson Center, 501 North Second Street, Board Room,
+1st Floor, Richmond, Virginia.  (Interpreter for the deaf
+provided upon request)
+A regular meeting to address complaints or claims against
+licensees, make case decisions to enforce the licensing
+regulations, and carry out other administrative and
+enforcement functions of the manufactured housing
+licensing laws and regulations.
+Contact:  Curtis L. McIver, State Building Code Administrator,
+Department of Housing and Community Development, State
+Building Code Administrative Office, The Jackson Center, 501
+N. Second St., Richmond, VA 23219, telephone (804) 371-
+7160, FAX (804) 371-7092, (804) 371-7089/TTY (, e-mail
+cmciver@dhcd.state.va.us.
+MARINE RESOURCES COMMISSION
+March 26, 2002 - 9:30 a.m. -- Open Meeting
+† April 23, 2002 - 9:30 a.m. -- Open Meeting
+† May 28, 2002 - 9:30 a.m. -- Open Meeting
+Marine Resources Commission, 2600 Washington Avenue,
+4th Floor, Newport News, Virginia.
+A monthly meeting.
+Contact: Stephanie Montgomery, Commission Secretary,
+Marine Resources Commission, 2600 Washington Ave.,
+Newport News, VA 23607, telephone (757) 247-8088, FAX
+
+Calendar of Events
+Volume 18, Issue 13 Monday, March 11, 2002
+1775
+(757) 247-2020, toll-free (800) 541-4646, (757) 247-2292/TTY
+(, e-mail smont@mrc.state.va.us.
+BOARD OF MEDICAL ASSISTANCE SERVICES
+April 9, 2002 - 10 a.m. -- Open Meeting
+† June 11, 2002 - 10 a.m. -- Open Meeting
+Department of Medical Assistance Services, 600 East Broad
+Street, Board Room, Suite 1300, Richmond, Virginia.
+A routine business meeting. An agenda will be posted prior
+to the meeting date.
+Contact:  Leah Hamaker, Communications Office,
+Department of Medical Assistance Services, 600 E. Broad St.,
+Suite 1300, Richmond, VA 23219, telephone (804) 786-4626,
+FAX (804) 371-4981, (800) 343-0634/TTY (, e-mail
+lhamaker@dmas.state.va.us.
+* * * * * * * *
+April 12, 2002 - Public comments may be submitted until this
+date.
+Notice is hereby given in accordance with § 2.2-4007 of the
+Code of Virginia that the Department of Medical Assistance
+Services intends to amend regulations entitled:  12 VAC 30-
+90.  Methods and Standards for Establishing Payment
+Rates for Long-Term Care (Nursing Home Payment
+System).  The proposed regulation replaces the current
+Patient Intensity Rating System ( PIRS) method of
+classifying nursing facility residents with the Resource
+Utilization Groups-III ( RUGs) methodology, as directed by
+the 2000 General Assembly (Chapter 1073 of the 2000 Acts
+of Assembly, Item 319 MM).  The proposed regulation also
+reclassifies nursing staff costs for quality assurance
+services as direct patient care costs rather than indirect
+costs and establishes a new method for calculating inflation
+in the nursing home payment system.
+Statutory Authority:  § 32.1-325 of the Code of Virginia.
+Public comments may be submitted until April 12, 2002, to
+Stan Fields, Division of Cost Settlement and Reimbursement,
+Department of Medical Assistance Services, 600 East Broad
+Street, Suite 1300, Richmond, VA 23219.
+Contact:  Victoria P. Simmons, Regulatory Coordinator,
+Department of Medical Assistance Services, 600 E. Broad St.,
+Suite 1300, Richmond, VA 23219, telephone (804) 786-7959
+or FAX (804) 786-1680.
+DEPARTMENT OF MEDICAL ASSISTANCE
+SERVICES
+† April 8, 2002 - 1 p.m. -- Open Meeting
+Department of Medical Assistance Services, 600 East Broad
+Street, Suite 1300, Board Room, Richmond, Virginia.
+A meeting to conduct the routine business of the Medicaid
+Pharmacy Liaison Committee.
+Contact:  Marianne Rollings, Pharmacist, Department of
+Medical Assistance Services, 600 E. Broad St., Suite 1300,
+Richmond, VA 23219, telephone (804) 225-4268, FAX (804)
+225-4393, (800) 343-0634/TTY (, e-mail
+mrollings@dmas.state.va.us.
+BOARD OF MEDICINE
+April 5, 2002 - 8 a.m. -- Open Meeting
+Department of Health Professions, 6606 West Broad Street,
+5th Floor, Conference Room 2, Richmond, Virginia.
+A meeting of the Executive Committee will be held in open
+and closed session to review disciplinary files requiring
+administrative action, adopt amendments and approve
+promulgation of regulations as presented, interview
+applicants and act on other issues that may come before
+the board. Public comment will be received for 15 minutes
+following adoption of the agenda.
+Contact:  William L. Harp, M.D., Executive Director, Board of
+Medicine, Southern States Bldg., 6606 W. Broad St., 4th
+Floor, Richmond, VA 23230-1717, telephone (804) 662-9908,
+FAX (804) 662-9943, (804) 662-7197/TTY (, e-mail
+wharp@dhp.state.va.us.
+Informal Conference Committee
+March 14, 2002 - 9 a.m. -- Open Meeting
+April 11, 2002 - 9 a.m. -- Open Meeting
+Holiday Inn Select, 2801 Plank Road, Fredericksburg,
+Virginia.
+March 27, 2002 - 9:45 a.m. -- Open Meeting
+Clarion Hotel, 3315 Ordway Drive, Roanoke, Virginia.
+A meeting to inquire into allegations that certain
+practitioners may have violated laws and regulations
+governing the practice of medicine and other healing arts in
+Virginia. The committee will meet in open and closed
+sessions pursuant to the Code of Virginia. Public comment
+will not be received.
+Contact:  Peggy Sadler or Renee Dixson, Staff, Board of
+Medicine, 6606 W. Broad St., Richmond, VA 23230,
+telephone (804) 662-7332, FAX (804) 662-9517, (804) 662-
+7197/TTY (, e-mail Peggy.Sadler@dhp.state.va.us.
+May 8, 2002 - 9 a.m. -- Open Meeting
+Department of Health Professions, 6606 West Broad Street,
+5th Floor, Conference Room 4, Richmond, Virginia 
+A meeting of the Advisory Committee on Acupuncture to
+consider regulatory issues as presented on the agenda.
+Public comment will be received at the beginning of the
+meeting.
+Contact:  William L. Harp, M.D., Executive Director, Board of
+Medicine, Southern States Bldg., 6606 W. Broad St., 4th
+Floor, Richmond, VA 23230-1717, telephone (804) 662-9908,
+FAX (804) 662-9943, (804) 662-7197/TTY (, e-mail
+wharp@dhp.state.va.us.
+May 8, 2002 - 1 p.m. -- Open Meeting
+Department of Health Professions, 6606 West Broad Street,
+5th Floor, Conference Room 4, Richmond, Virginia 
+A meeting of the Advisory Board on Radiologic Technology
+to consider regulatory issues as presented on the agenda.
+
+Calendar of Events
+Virginia Register of Regulations
+1776
+Public comment will be received at the beginning of the
+meeting.
+Contact:  William L. Harp, M.D., Executive Director, Board of
+Medicine, Southern States Bldg., 6606 W. Broad St., 4th
+Floor, Richmond, VA 23230-1717, telephone (804) 662-9908,
+FAX (804) 662-9943, (804) 662-7197/TTY (, e-mail
+wharp@dhp.state.va.us.
+May 9, 2002 - 9 a.m. -- Open Meeting
+Department of Health Professions, 6606 West Broad Street,
+5th Floor, Conference Room 4, Richmond, Virginia 
+A meeting of the Advisory Board on Occupational Therapy
+to consider regulatory issues as presented on the agenda.
+Public comment will be received at the beginning of the
+meeting.
+Contact:  William L. Harp, M.D., Executive Director, Board of
+Medicine, Southern States Bldg., 6606 W. Broad St., 4th
+Floor, Richmond, VA 23230-1717, telephone (804) 662-9908,
+FAX (804) 662-9943, (804) 662-7197/TTY (, e-mail
+wharp@dhp.state.va.us.
+May 9, 2002 - 1 p.m. -- Open Meeting
+Department of Health Professions, 6606 West Broad Street,
+5th Floor, Conference Room 4, Richmond, Virginia 
+A meeting of the Advisory Board on Respiratory Care to
+consider regulatory issues as presented on the agenda.
+Public comment will be received at the beginning of the
+meeting.
+Contact:  William L. Harp, M.D., Executive Director, Board of
+Medicine, Southern States Bldg., 6606 W. Broad St., 4th
+Floor, Richmond, VA 23230-1717, telephone (804) 662-9908,
+FAX (804) 662-9943, (804) 662-7197/TTY (, e-mail
+wharp@dhp.state.va.us.
+May 10, 2002 - 9 a.m. -- Open Meeting
+Department of Health Professions, 6606 West Broad Street,
+5th Floor, Conference Room 4, Richmond, Virginia 
+A meeting of the Advisory Board on Athletic Training to
+consider regulatory issues as presented on the agenda.
+Public comment will be received at the beginning of the
+meeting.
+Contact:  William L. Harp, M.D., Executive Director, Board of
+Medicine, Southern States Bldg., 6606 W. Broad St., 4th
+Floor, Richmond, VA 23230-1717, telephone (804) 662-9908,
+FAX (804) 662-9943, (804) 662-7197/TTY (, e-mail
+wharp@dhp.state.va.us.
+May 10, 2002 - 1 p.m. -- Open Meeting
+Department of Health Professions, 6606 West Broad Street,
+5th Floor, Conference Room 4, Richmond, Virginia 
+A meeting of the Advisory Board on Physicians Assistants
+to consider regulatory issues as presented on the agenda.
+Public comment will be received at the beginning of the
+meeting.
+Contact:  William L. Harp, M.D., Executive Director, Board of
+Medicine, Southern States Bldg., 6606 W. Broad St., 4th
+Floor, Richmond, VA 23230-1717, telephone (804) 662-9908,
+FAX (804) 662-9943, (804) 662-7197/TTY (, e-mail
+wharp@dhp.state.va.us.
+STATE MENTAL HEALTH, MENTAL RETARDATION
+AND SUBSTANCE ABUSE SERVICES BOARD
+† March 15, 2002 - 10 a.m. -- Open Meeting
+Southside Virginia Training Center, Petersburg, Virginia.
+† April 25, 2002 - 10 a.m. -- Open Meeting
+Holiday Inn North, Parham Road, Richmond, Virginia.
+A regular meeting.  A public comment period will be
+scheduled.
+Contact:  Marlene Butler, State Board Secretary, State Mental
+Health, Mental Retardation and Substance Abuse Services
+Board, P.O. Box 1797, Richmond, VA 23214, telephone (804)
+786-7945, FAX (804) 371-2308.
+MOTOR VEHICLE DEALER BOARD
+March 11, 2002 - 8:30 a.m. -- Open Meeting
+Department of Motor Vehicles, 2300 West Broad Street,
+Room 702, Richmond, Virginia.  (Interpreter for the deaf
+provided upon request)
+Committees will meet as follows:
+Dealer Practices Committee - 8:30 a.m.
+Franchise Law Committee - Five minutes after Dealer
+Practices Committee
+Licensing Committee - 9:30 a.m. or five minutes after
+Franchise Law
+Advertising Committee - 10 a.m. or five minutes after
+Licensing Committee
+Personnel Committee - Five minutes after Advertising
+Committee
+Finance Committee - 10:30 a.m. or five to 45 minutes after
+Personnel Committee
+Transaction Recovery Fund Committee - 11 a.m. or five to
+45 minutes after Finance
+The full board will meet at 1 p.m. or five to 45 minutes after
+the Transaction Recovery Fund Committee.  Meetings may
+begin later, but not earlier than scheduled. Meeting end
+times are approximate. Any person who needs any
+accommodation in order to participate in the meeting should
+contact the board at least 10 days before the meeting so
+that suitable arrangements can be made.
+Contact:  Alice R. Weedon, Administrative Assistant, Motor
+Vehicle Dealer Board, 2201 W. Broad St., Suite 104,
+Richmond, VA 23220, telephone (804) 367-1100, FAX (804)
+367-1053, toll-free (877) 270-0203, e-mail
+dboard@mvb.state.va.us.
+DEPARTMENT OF MOTOR VEHICLES
+† April 11, 2002 - 9 a.m. -- Open Meeting
+Department of Motor Vehicles, 2300 West Broad Street,
+Room 702, Richmond, Virginia.
+
+Calendar of Events
+Volume 18, Issue 13 Monday, March 11, 2002
+1777
+A meeting of the Digital Signature Implementation
+Workgroup. Meetings will be held on the second Thursday
+of every other month from 9 a.m. until noon at the location
+noted above unless otherwise noted. The room will be open
+for coffee and pre-session business at 8:30 a.m.; the
+business session will begin at 9.
+Contact:  Vivian Cheatham, Executive Staff Assistant,
+Department of Motor Vehicles, 2300 W. Broad St., Richmond,
+VA 23220, telephone (804) 367-6870, FAX (804) 367-6631,
+toll-free (866) 368-5463, e-mail dmvvrc@dmv.state.va.us.
+BOARD OF NURSING
+March 18, 2002 - 9 a.m. -- Open Meeting
+March 20, 2002 - 9 a.m. -- Open Meeting
+March 21, 2002 - 8:30 a.m. -- Open Meeting
+May 20, 2002 - 9 a.m. -- open Meeting
+May 22, 2002 - 9 a.m. -- Open Meeting
+May 23, 2002 - 8:30 a.m. -- Open Meeting
+Department of Health Professions, 6606 West Broad Street,
+5th Floor, Conference Room 2, Richmond, Virginia.
+A panel of the board will conduct formal hearings with
+licensees and/or certificate holders. Public comment will not
+be received.
+Contact:  Nancy K. Durrett, R.N., Executive Director, Board of
+Nursing, 6606 W. Broad St., 4th Floor, Richmond, VA 23230,
+telephone (804) 662-9909, FAX (804) 662-9512, (804) 662-
+7197/TTY (, e-mail nursebd@dhp.state.va.us.
+† March 19, 2002 - 9 a.m. -- Open Meeting
+Department of Health Professions, 6606 West Broad Street,
+5th Floor, Conference Room 2, Richmond, Virginia.
+A regular board meeting to conduct general business,
+including regulatory and disciplinary matters that may be
+presented on the agenda. Final regulations for continuing
+competency for nurse practitioners and proposed
+regulations for prescriptive authority will be considered for
+adoption. Public comment will be received at 11 a.m.
+Contact:  Nancy K. Durrett, R.N., Executive Director, Board of
+Nursing, Southern States Bldg., 6606 W. Broad St., 4th Floor,
+Richmond, VA 23230-1717, telephone (804) 662-9909, FAX
+(804) 662-9512, (804) 662-7197/TTY (, e-mail
+ndurrett@dhp.state.va.us.
+Special Conference Committee
+April 4, 2002 - 8:30 a.m. -- Open Meeting
+April 10, 2002 - 8:30 a.m. -- Open Meeting
+April 15, 2002 - 8:30 a.m. -- Open Meeting
+April 18, 2002 - 8:30 a.m. -- Open Meeting
+† June 4, 2002 - 8:30 a.m. -- Open Meeting
+† June 10, 2002 - 8:30 a.m. -- Open Meeting
+Department of Health Professions, 6606 West Broad Street,
+5th Floor, Conference Room 3, Richmond, Virginia.
+April 23, 2002 - 8:30 a.m. -- Open Meeting
+April 30, 2002 - 8:30 a.m. -- Open Meeting
+Department of Health Professions, 6606 West Broad Street,
+5th Floor, Conference Room 4, Richmond, Virginia.
+A Special Conference Committee, comprised of two or three
+members of the Virginia Board of Nursing, will conduct
+informal conferences with licensees or certificate holders.
+Public comment will not be received.
+Contact: Nancy K. Durrett, R.N., Executive Director, Board of
+Nursing, 6606 W. Broad St., 4th Floor, Richmond, VA 23230,
+telephone (804) 662-9909, FAX (804) 662-9512, (804) 662-
+7197/TTY (, e-mail nursebd@dhp.state.va.us.
+VIRGINIA OUTDOORS FOUNDATION
+† March 20, 2002 - 10 a.m. -- Open Meeting
+State Capitol, House Room 2, Richmond, Virginia.
+A regularly scheduled meeting of the Board of Trustees to
+discuss business of the foundation and accept conservation
+easements. Public input will be welcomed at 1 p.m.
+Contact:  Tamara Vance, Executive Director, Virginia
+Outdoors Foundation, 203 Governor St., Richmond, VA
+23219, telephone (804) 225-2147, e-mail
+ldtrew@virginiaoutdoorsfoundation.org.
+March 25, 2002 - 4 p.m. -- Public Hearing
+Richmond Regional PDC, 2104 West Laburnum Avenue,
+Richmond, Virginia.
+A public hearing to discuss grant proposal submitted for
+Transportation Enhancement Grant to purchase
+conservation easements along historic Route 5 (a
+designated Virginia Scenic Byway).
+Contact:  Leslie D Trew, Conservation Easement Specialist,
+Virginia Outdoors Foundation, 203 Governors St, Richmond,
+VA 23219, telephone (804) 225-2147, FAX (804) 371-4810, e-
+mail ldtrew@virginiaoutdoorsfoundation.org.
+BOARD OF PHARMACY
+March 12, 2002 - 9 a.m. -- Open Meeting
+March 20, 2002 - 9 a.m. -- Open Meeting
+† April 3, 2002 - 9 a.m. -- Open Meeting
+Department of Health Professions, 6606 West Broad Street,
+5th Floor, Conference Room 4, Richmond, Virginia.
+† April 30, 2002 - 9 a.m. -- Open Meeting
+Department of Health Professions, 6606 West Broad Street,
+5th Floor, Conference Room 1, Richmond, Virginia.
+A meeting of the Special Conference Committee to discuss
+disciplinary matters. Public comments will not be received.
+Contact:  Elizabeth Scott Russell, Executive Director, Board
+of Pharmacy, 6606 W. Broad St., 4th Floor, Richmond, VA
+23230, telephone (804) 662-9911, FAX (804) 662-9313.
+POLYGRAPH EXAMINERS ADVISORY BOARD
+March 20, 2002 - 10 a.m. -- Open Meeting
+Department of Professional and Occupational Regulation,
+3600 West Broad Street, Richmond, Virginia.  (Interpreter for
+the deaf provided upon request)
+
+Calendar of Events
+Virginia Register of Regulations
+1778
+A meeting to conduct board business. Persons desiring to
+participate in the meeting and requiring special
+accommodations or interpreter services should contact the
+department at least 10 days prior to the meeting so that
+suitable arrangements can be made. The department fully
+complies with the Americans with Disabilities Act.
+Contact:  Mark N. Courtney, Assistant Director, Department
+of Professional and Occupational Regulation, 3600 W. Broad
+St., Richmond, VA 23230-4917, telephone (804) 367-8514,
+FAX (804) 367-2475, (804) 367-9753/TTY (, e-mail
+polygraph@dpor.state.va.us.
+VIRGINIA PUBLIC BROADCASTING BOARD
+† March 13, 2002 - 10 a.m. -- Open Meeting
+State Capitol, House Room 1, Richmond, Virginia. 
+(Interpreter for the deaf provided upon request)
+A regular quarterly meeting.
+Contact:  Jim Roberts, Deputy Secretary of Administration,
+Governor's Cabinet, 202 N. Ninth St., Richmond, VA 23219,
+telephone (804) 786-1201, FAX (804) 371-0038.
+VIRGINIA RACING COMMISSION
+† March 20, 2002 - 9:30 a.m. -- Open Meeting
+Tyler Building, 1300 East Main Street, Richmond, Virginia 
+A monthly meeting with a segment for public participation.
+The commission will discuss revisions to its regulations
+pertaining to the Virginia Breeders Fund and Medication.
+Contact:  William H. Anderson, Policy Analyst, Virginia
+Racing Commission, 10700 Horsemen's Rd., New Kent, VA
+23124, telephone (804) 966-7404, FAX (804) 966-7418, e-
+mail Anderson@vrc.state.va.us.
+REAL ESTATE BOARD
+March 27, 2002 - 4 p.m. -- Open Meeting
+Department of Professional and Occupational Regulation,
+3600 West Broad Street, Richmond, Virginia.
+A general business meeting of the Education Committee.
+Contact: Karen W. O'Neal, Assistant Director, Department of
+Professional and Occupational Regulation, 3600 W. Broad St.,
+Richmond, VA 23230, telephone (804) 367-8552, FAX (804)
+367-2475, e-mail reboard@dpor.state.va.us.
+March 28, 2002 - 8 a.m. -- Open Meeting
+Department of Professional and Occupational Regulation,
+3600 West Broad Street, Richmond, Virginia.
+A general business meeting of the Fair Housing Committee.
+Contact: Karen W. O'Neal, Assistant Director, Department of
+Professional and Occupational Regulation, 3600 W. Broad St.,
+Richmond, VA 23230, telephone (804) 367-8552, FAX (804)
+367-2475, e-mail reboard@dpor.state.va.us.
+March 28, 2002 - 9 a.m. -- Open Meeting
+Department of Professional and Occupational Regulation,
+3600 West Broad Street, Richmond, Virginia.
+A general business meeting of the full board.
+Contact: Karen W. O'Neal, Assistant Director, Department of
+Professional and Occupational Regulation, 3600 W. Broad St.,
+Richmond, VA 23230, telephone (804) 367-8552, FAX (804)
+367-2475, e-mail reboard@dpor.state.va.us.
+DEPARTMENT OF REHABILITATIVE SERVICES
+† March 20, 2002 - 9:30 a.m. -- Open Meeting
+Department of Rehabilitative Services, 8004 Franklin Farms
+Drive, Richmond, Virginia.  (Interpreter for the deaf provided
+upon request)
+A meeting of the CNI Advisory Board to review first
+quarterly reports from Option B grant awards and issuance
+of next Request for Proposal to solicit grant submissions.
+Contact:  Sandra Prince, Program Specialist, Brain
+Injury/Spinal Cord Injury Services, Department of
+Rehabilitative Services, 8004 Franklin Farms Dr., Richmond,
+VA 23229, telephone (804) 662-7021, FAX (804) 662-7122,
+toll-free (800) 552-5019, (804) 464-9950/TTY (, e-mail
+princesw@drs.state.va.us.
+VIRGINIA RESOURCES AUTHORITY
+March 12, 2002 - 9 a.m. -- Open Meeting
+April 9, 2002 - 9 a.m. -- Open Meeting
+Virginia Resources Authority, 707 East Main Street, 2nd Floor
+Conference Room, Richmond, Virginia.
+A regular meeting of the Board of Directors to ( i) review
+and, if appropriate, approve the minutes from the most
+recent monthly meeting; (ii) review the authority’s
+operations for the prior month; (iii) review applications for
+loans submitted to the authority for approval; (iv) consider
+loan commitments for approval and ratification under its
+various programs; (v) approve the issuance of any bonds;
+(vi) review the results of any bond sales; and (vii) consider
+such other matters and take such other actions as it may
+deem appropriate. Various committees of the Board of
+Directors may also meet immediately before or after the
+regular meeting and consider matters within their purview.
+The planned agenda of the meeting and any committee
+meetings will be available at the offices of the authority one
+week prior to the date of the meeting. Any person who
+needs any accommodation in order to participate in the
+meeting should contact the authority at least 10 days before
+the meeting so that suitable arrangements can be made.
+Contact: Bonnie McRae, Executive Assistant, Virginia
+Resources Authority, 707 E. Main St., Suite 1350, Richmond,
+VA 23219, telephone (804) 644-3100, FAX (804) 644-3109, e-
+mail bhoyle@vra.state.va.us.
+
+Calendar of Events
+Volume 18, Issue 13 Monday, March 11, 2002
+1779
+DEPARTMENT OF SOCIAL SERVICES
+March 20, 2002 - 10 a.m. -- Open Meeting
+Department of Social Services, 730 East Broad Street,
+Richmond, Virginia.
+April 20, 2002 - 1 p.m. -- Open Meeting
+NOTE:  CHANGE IN MEETING LOCATION
+Virginia Beach Law Enforcement Training Academy, 411
+Integrity Way, Virginia Beach, Virginia.
+A strategic planning session of the Family and Children's
+Trust Fund Board of Trustees.
+Contact:  Nan McKenney, Executive Director, Department of
+Social Services, 730 E. Broad St., Richmond, VA 23219-1849,
+telephone (804) 692-1823, FAX (804) 692-1869.
+March 20, 2002 - 7 p.m. -- Public Hearing
+State Capitol, Capitol Square, House Room 4, Richmond,
+Virginia.
+A public hearing of the Secretary's Child Support Guideline
+Review Panel. Speakers will be asked to register at the
+door and will be limited to five minutes per speaker. A copy
+of the verbal comments to be presented is requested.
+Contact:  Bill Brownfield, Staff Director, Department of Social
+Services, 730 E. Broad St., 4th Floor, Richmond, VA 23219-
+1849, telephone (804) 692-2401, FAX (804) 692-2410, (800)
+828-1120/TTY (.
+March 21, 2002 - 9 a.m. -- Open Meeting
+Department of Social Services, 730 E. Broad Street, LL 1 and
+2 Richmond, Virginia 23219 
+The Secretary's Child Support Guideline Review Panel will
+convene for its second meeting. While there is no planned
+public participation in the meeting, the meeting is open to
+the public. The members of the panel will use comments
+received from the public the previous evening to assist them
+in establishing their future agenda and their approach to
+conducting their review.
+Contact:  Bill Brownfield, Staff Director, Department of Social
+Services, 730 E. Broad St., 4th Floor, Richmond, VA 23219-
+1849, telephone (804) 692-2401, FAX (804) 692-2410, (800)
+828-1120/TTY (
+April 19, 2002 - 1 p.m. -- Open Meeting
+Virginia Beach Law Enforcement Training Academy, 411
+Integrity Way, Virginia Beach, Virginia.
+A regular meeting of the Family and Children's Trust Fund
+Board of Trustees.
+Contact:  Nan McKenney, Executive Director, Department of
+Social Services, 730 E. Broad St., Richmond, VA 23219-1849,
+telephone (804) 692-1823, FAX (804) 692-1869.
+DEPARTMENT OF TECHNOLOGY PLANNING
+March 14, 2002 - 1:30 p.m. -- Open Meeting
+Department of Information Technology, 110 South 7th Street,
+3rd Floor Conference Room, Richmond, Virginia.
+A regular business meeting of the Enterprise Architecture
+Workgroup.
+Contact:  Paul Lubic, IT Manager, Department of Technology
+Planning, 110 S. 7th St., Suite 135, Richmond, VA 23219,
+telephone (804) 371-0004, e-mail plubic@dtp.state.va.us.
+COUNCIL ON TECHNOLOGY SERVICES
+March 14, 2002 - 9:30 a.m. -- Open Meeting
+Virginia Department of Transportation Auditorium, 1221 East
+Broad Street, Richmond, Virginia.
+A regular meeting. The agenda shall be posted to the COTS
+website (http://www.cots.state.va.us). Agenda items may
+include leading priorities and issues for technology in the
+Commonwealth, discussion and adoption of the COTS
+bylaws and workgroup charters, and a presentation by
+Steve Kolodney of AMS (former CIO of Washington state).
+Contact:  Jenny Wootton, Executive Director, Council on
+Technology Services, Office of the Secretary of Technology,
+202 N. 9th St., Suite 506, Richmond, VA 23219, telephone
+(804) 786-9579, FAX (804) 786-9584, e-mail
+jwootton@gov.state.va.us.
+VIRGINIA TOBACCO SETTLEMENT FOUNDATION
+March 12, 2002 - 1:30 p.m. -- Open Meeting
+The Siegel Center, 1200 West Broad Street, Richmond,
+Virginia.
+A meeting of the Board of Trustees to discuss the personnel
+policy manual and a marketing update.
+Contact:  Eloise Burke, Administrative Specialist, Virginia
+Tobacco Settlement Foundation, 701 E. Franklin St., Suite
+501, telephone (804) 786-2523, FAX (804) 225-2272, e-mail
+eburke@tsf.state.va.us.
+COMMONWEALTH TRANSPORTATION BOARD
+† March 20, 2002 - 2 p.m. -- Open Meeting
+Department of Transportation, 1221 East Broad Street,
+Auditorium, Richmond, Virginia.
+A work session of the Commonwealth Transportation Board
+and the Department of Transportation staff.
+Contact:  Katherine Tracy, Assistant Secretary to the Board,
+Department of Transportation, 1401 E. Broad St., Richmond,
+VA 23219, telephone (804) 786-2713, FAX (804) 786-6683, e-
+mail Mathis_ca@vdot.state.va.us.
+† March 21, 2002 - 10 a.m. -- Open Meeting
+Department of Transportation, 1221 East Broad Street,
+Auditorium, Richmond, Virginia.
+A monthly meeting to vote on proposals presented
+regarding bids, permits, additions and deletions to the
+highway system, and any other matters requiring board
+approval. Public comment will be received at the outset of
+the meeting on items on the meeting agenda for which the
+opportunity for public comment has not been afforded the
+
+Calendar of Events
+Virginia Register of Regulations
+1780
+public in another forum. Remarks will be limited to five
+minutes. Large groups are asked to select one individual to
+speak for the group. The board reserves the right to amend
+these conditions. Separate committee meetings may be
+held on call of the chairman. Contact VDOT Public Affairs at
+(804) 786-2715 for schedule.
+Contact:  Carol A. Mathis, Administrative Assistant,
+Department of Transportation, 1401 E. Broad St., Richmond,
+VA 23219, telephone (804) 786-2713, FAX (804) 786-6683, e-
+mail Mathis_ca@vdot.state.va.us.
+VIRGINIA VOLUNTARY FORMULARY BOARD
+† April 5, 2002 - 10 a.m. -- Public Hearing
+Washington Building, 1100 Bank Street, 2nd Floor Conference
+Room, Richmond, Virginia.
+A public hearing to consider the proposed adoption and
+issuance of revisions to the Virginia Voluntary Formulary.
+The proposed revisions to the Formulary add drugs to the
+Formulary that became effective April 9, 2001, and the most
+recent supplement to that revision. Copies of the proposed
+revisions to the Virginia Voluntary Formulary are available
+for inspection at the Bureau of Pharmacy Services, Virginia
+Department of Health, 101 N. 14th St., Room S-45,
+Richmond, Virginia. Written comments sent to the contact
+person below and received prior to 5 p.m. on April 5, 2002,
+will be made a part of the hearing record and considered by
+the board.
+Contact:  James K. Thomson, Department of Health, Bureau
+of Pharmacy Services, James Monroe Bldg., 101 N. 14th St.,
+Room S-45, Richmond, VA 23219, telephone (804) 786-4326.
+† April 30, 2002 - 10:30 a.m. -- Open Meeting
+Washington Building, 1100 Bank Street, 2nd Floor Conference
+Room, Richmond, Virginia. 
+A meeting to consider public hearing comments and
+evaluate data submitted by pharmaceutical manufacturers
+and distributors for products being considered for inclusion
+in the Virginia Voluntary Formulary.
+Contact:  James K. Thomson, Virginia Department of Health,
+Bureau of Pharmacy Services, James Monroe Bldg., 101 N
+14th St., Room S-45, Richmond, VA 23219, telephone (804)
+786-4326.
+STATE WATER CONTROL BOARD
+March 15, 2002 - Public comments may be submitted until
+this date.
+Notice is hereby given in accordance with § 2.2-4007 of the
+Code of Virginia that the State Water Control Board intends
+to adopt regulations entitled:  9 VAC 25-194.  General
+Virginia Pollutant Discharge Elimination System
+(VPDES) Permit for Car Wash Facilities.  The purpose of
+the proposed action is to reissue the existing general permit
+which expires on October 15, 2002.  This general permit
+regulation governs the discharge of wastewater from car
+wash facilities to surface waters.
+Statutory Authority:  § 62.1-44.15 of the Code of Virginia.
+Contact:  George Cosby, Environmental Engineer, Office of
+Water Permit Programs, Department of Environmental Quality,
+P.O. Box 10009, Richmond, VA 23240, telephone (804) 698-
+4067 or FAX (804) 698-4032.
+March 28, 2002 - 9 a.m. -- Open Meeting
+General Assembly Building, 9th and Broad Streets, House
+Room C, Richmond, Virginia.
+A regular meeting of the board. Agenda to be posted
+approximately 10 days before meeting.
+Contact:  Cindy Berndt, Regulatory Coordinator, State Water
+Control Board, Department of Environmental Quality, P.O.
+Box 10009, Richmond, VA 23240, telephone (804) 698-4378,
+FAX (804) 698-4346, e-mail cmberndt@deq.state.va.us.
+BOARD FOR WATERWORKS AND WASTEWATER
+WORKS OPERATORS
+March 21, 2002 - 8:30 a.m. -- Open Meeting
+Department of Professional and Occupational Regulation,
+3600 West Broad Street, Conference Room 5W, Richmond,
+Virginia.
+A meeting to conduct routine business. A public comment
+period will be held at the beginning of the meeting.
+Contact:  David Dick, Assistant Director, Department of
+Professional and Occupational Regulation, 3600 W. Broad St.,
+Richmond, Virginia 23230, telephone (804) 367-2648, FAX
+(804) 367-6128, (804) 367-9753/TTY (, e-mail
+waterwasteoper@dpor.state.va.us.
+VIRGINIA WORKFORCE COUNCIL
+March 20, 2002 - 10 a.m. -- Open Meeting
+Virginia Housing Development Authority, 601 South Belvidere
+Street, Richmond, Virginia.  (Interpreter for the deaf provided
+upon request)
+Items on the agenda are work keys, DOL regional
+roundtables, Workforce Training Access Program and Fund,
+revised incentive policy, and Economic Crisis Strike Force.
+Public comment will be received at 11 a.m.  Five minutes
+per person and a written copy of comments is requested.
+Public parking is available at the Virginia War Memorial.
+Contact:  Gail Robinson, Virginia Workforce Council Liaison,
+Virginia Employment Commission, P.O. Box 1358, Richmond,
+VA 23218-1358, telephone (804) 225-3070, FAX (804) 225-
+2190, (800) 828-1120/TTY (, e-mail
+grobinson@vec.state.va.us.
+INDEPENDENT
+VIRGINIA RETIREMENT SYSTEM
+March 13, 2002 - Noon -- Open Meeting
+May 14, 2002 - Noon --  Open Meeting
+VRS Headquarters, 1200 East Main Street, Richmond,
+Virginia.
+
+Calendar of Events
+Volume 18, Issue 13 Monday, March 11, 2002
+1781
+A regular meeting of the Optional Retirement Plan Advisory
+Committee of the VRS Board of Trustees.
+Contact:  Darla K. Glazier, Office Manager, Virginia
+Retirement System, 1200 E. Main St., Richmond, VA 23219,
+telephone (804) 649-8059, FAX (804) 786-1541, toll-free (888)
+827-3847, (804) 344-3190/TTY (, e-mail
+dglazier@vrs.state.va.us.
+March 14, 2002 - 9 a.m. -- Open Meeting
+May 16, 2002 - 9 a.m. -- Open Meeting
+VRS Headquarters, 1200 East Main Street, Richmond,
+Virginia.
+A regular meeting of the Board of Trustees.
+Contact:  Darla K. Glazier, Office Manager, Virginia
+Retirement System, P.O. Box 2500, Richmond, VA 23218,
+telephone (804) 649-8059, FAX (804) 786-1541, toll-free (888)
+827-3847, (804) 344-3190/TTY (, e-mail
+dkestner@vrs.state.va.us.
+May 15, 2002 - Noon -- Open Meeting
+VRS Headquarters, 1200 East Main Street, Richmond,
+Virginia.
+A regular meeting of the Audit and Compliance Committee.
+Contact:  Darla K. Glazier, Office Manager, Virginia
+Retirement System, P.O. Box 2500, Richmond, VA 23218,
+telephone (804) 649-8059, FAX (804) 786-1541, toll-free (888)
+827-3847, (804) 344-3190/TTY (, e-mail
+dkestner@vrs.state.va.us.
+May 15, 2002 - 1 p.m. -- Open Meeting
+Virginia Retirement System Headquarters, 1200 East Main
+Street, Richmond, Virginia.
+A special meeting of Benefits and Actuarial Committee.
+Contact:  Darla K. Glazier, Office Manager, Virginia
+Retirement System, P.O. Box 2500, Richmond, VA 23218,
+telephone (804) 649-8059, FAX (804) 786-1541, toll-free (888)
+827-3847, (804) 344-3190/TTY (, e-mail
+dglazier@vrs.state.va.us.
+May 15, 2002 - 2:30 p.m. -- Open Meeting
+VRS Headquarters, 1200 East Main Street, Richmond,
+Virginia.
+The regular meeting of the Administration and Personnel
+Committee.
+Contact:  Darla K. Glazier, Office Manager, Virginia
+Retirement System, P.O. Box 2500, Richmond, VA 23218,
+telephone (804) 649-8059, FAX (804) 786-1541, toll-free (888)
+827-3847, (804) 344-3190/TTY (, e-mail
+dkestner@vrs.state.va.us.
+LEGISLATIVE
+Notice to Subscribers
+Legislative meetings held during the Session of the General
+Assembly are exempted from publication in The Virginia
+Register of Regulations.  You may call Legislative Information
+for information on standing committee meetings. The number
+is (804) 698-1500.
+CHRONOLOGICAL LIST
+OPEN MEETINGS
+March 11
+† Conservation and Recreation, Department of
+- Virginia State Parks Foundation
+Motor Vehicle Dealer Board
+- Advertising Committee
+- Dealer Practices Committee
+- Finance Committee
+- Franchise Law Committee
+- Licensing Committee
+- Transaction Recovery Fund Committee
+March 12
+† Agriculture and Consumer Services, Department of
+- Farmland Preservation Task Force
+Health, Department of
+Pharmacy, Board of
+- Special Conference Committee
+Resources Authority, Virginia
+- Board of Directors
+Tobacco Settlement Foundation, Virginia
+- Board of Trustees
+March 13
+† Conservation and Recreation, Department of
+- Wilderness Road State Park Technical Advisory
+Committee
+Health, Department of
+Historic Resources, Board of
+- State Review Board and Historic Resources Board
+† Public Broadcasting Board, Virginia
+Retirement System, Virginia
+- Optional Retirement Plan Advisory Committee
+March 14
+Agriculture and Consumer Services, Board of
+Architects, Professional Engineers, Land Surveyors,
+Certified Interior Designers and Landscape Architects,
+Board for
+† Criminal Justice Services Board
+- Committee on Training
+Health, Department of
+Medicine, Board of
+- Informal Conference Committee
+Retirement System, Virginia
+- Board of Trustees
+Technology Planning, Department of
+- Enterprise Architecture Workgroup
+Technology Services, Council on
+March 15
+Health, Department of
+† Mental Health, Mental Retardation and Substance Abuse
+Services Board, State
+March 18
+† Chesapeake Bay Local Assistance Board
+Education, Board of
+- Advisory Board for Teacher Education and Licensure
+Environmental Quality, Department of
+
+Calendar of Events
+Virginia Register of Regulations
+1782
+Health, Department of
+Library of Virginia
+- Archival and Information Services Committee
+- Collection Management Services Committee
+- Executive Committee
+- Legislative and Finance Committee
+- Publications and Educational Services Committee
+- Public Library Development Committee
+- Records Management Committee
+† Local Government, Commission on
+Nursing, Board of
+March 19
+Accountancy, Board of
+- Enforcement Committee
+Agriculture and Consumer Services, Department of
+- Virginia Peanut Board
+Asbestos, Lead, and Home Inspectors, Virginia Board for
+† Conservation and Recreation, Department of
+- Bear Creek Lake State Park Master Plan Technical
+Advisory Committee
+Environmental Quality, Department of
+- Ground Water Protection Steering Committee
+† Nursing, Board of
+March 20
+† Community Colleges, State Board for
+- Academic and Student Affairs Committee
+- Audit Committee
+- Budget and Finance Committee
+- Facilities Committee
+- Personnel Committee
+† Contractors, Board for
+- Tradesman Committee
+† Dentistry, Board of
+- Advisory Committee on Oral/Maxillofacial Surgery
+† Emergency Planning Committee, Local - Hanover County
+† Higher Education for Virginia, State Council of
+Nursing, Board of
+† Outdoors Foundation, Virginia
+- Board of Trustees
+Pharmacy, Board of
+- Special Conference Committee
+Polygraph Examiners Advisory Board
+† Racing Commission, Virginia
+† Rehabilitative Services, Department of
+- CNI Advisory Board
+Social Services, State Board of
+- Secretary's Child Support Guideline Review Panel
+- Family and Children's Trust Fund Board of Trustees
+† Transportation Board, Commonwealth
+Virginia Workforce Council
+March 21
+† Community Colleges, State Board for
+† Conservation and Recreation, Department of
+- Virginia Soil and Water Conservation Board
+Design-Build/Construction Management Review Board
+Labor and Industry, Department of
+- Virginia Apprenticeship Council
+Manufactured Housing Board, Virginia
+Nursing, Board of
+Social Services, State Board of
+- Secretary's Child Support Guideline Review Panel
+† Transportation Board, Commonwealth
+Waterworks and Wastewater Works Operators, Virginia for
+Board
+March 22
+Longwood College
+- Academic and Student Affairs Committee
+- Administrative, Finance and Facilities Committee
+- Audit Committee
+- Institutional Advancement Committee
+March 23
+Longwood College
+March 25
+† Environmental Quality, Department of
+March 26
+Compensation Board
+† Environmental Quality, Department of
+Marine Resources Commission
+March 27
+Education, Board of
+† Environmental Quality, Department of
+Medicine, Board of
+- Informal Conference Committee
+Real Estate Board
+- Real Estate Education Committee
+March 28
+† Environmental Quality, Department of
+† Game and Inland Fisheries, Board of
+Real Estate Board
+- Fair Housing Committee
+Water Control Board, State
+April 2
+† Conservation and Recreation, Department of
+- Mason Neck State Park Technical Advisory Committee
+† Hopewell Industrial Safety Council
+April 3
+† Agriculture and Consumer Services, Department of
+- Virginia State Apple Board
+† Pharmacy, Board of
+- Special Conference Committee
+April 4
+Conservation and Recreation, Department of
+- Falls of the James Scenic River Advisory Board
+† Environmental Quality, Department of
+Nursing, Board of
+- Special Conference Committee
+April 5
+Art and Architectural Review Board
+Medicine, Board of
+- Executive Committee
+April 8
+† Hearing Aid Specialists, Board for
+† Medical Assistance Services, Department of
+- Medicaid Pharmacy Liaison Committee
+April 9
+Medical Assistance Services, Board of
+Resources Authority, Virginia
+- Board of Directors
+April 10
+Nursing, Board of
+- Special Conference Committee
+April 11
+† Health, Department of
+- HIV Community Planning Group, Virginia
+
+Calendar of Events
+Volume 18, Issue 13 Monday, March 11, 2002
+1783
+† Labor and Industry, Department of
+- Safety and Health Codes Board
+Medicine, Board of
+- Informal Conference Committee
+† Motor Vehicles, Department of
+- Digital Signature Implementation Workgroup
+April 15
+Board of Education
+- Advisory Board for Teacher Education and Licensure
+Nursing, Board of
+- Special Conference Committee
+April 18
+Design-Build/Construction Management Review Board
+Nursing, Board of
+- Special Conference Committee
+April 19
+Social Services, State Board of
+- Family and Children's Trust Fund Board of Trustees
+April 20
+Social Services, State Board of
+- Family and Children's Trust Fund
+April 23
+† Marine Resources Commission
+Nursing, Board of
+- Special Conference Committee
+April 24
+Education, Board of
+† Labor and Industry, Department of
+- Virginia Migrant and Seasonal Farmworkers Board
+April 25
+Education, Board of
+† Mental Health, Mental Retardation and Substance Abuse
+Services Board, State
+April 26
+Education, Board of
+April 30
+Nursing, Board of
+- Special Conference Committee
+† Pharmacy, Board of
+- Special Conference Committee
+† Voluntary Formulary Board, Virginia
+May 3
+Art and Architectural Review Board
+May 7
+† Hopewell Industrial Safety Council
+May 8
+Medicine, Board of
+- Advisory Committee on Acupuncture
+- Advisory Board on Radiologic Technology
+May 9
+Medicine, Board of
+- Advisory Board on Occupational Therapy
+- Advisory Board on Respiratory Care
+May 10
+Medicine, Board of
+- Advisory Board on Athletic Training
+- Advisory Board on Physician Assistants
+May 14
+Retirement System, Virginia
+- Optional Retirement Plan Advisory Committee
+May 15
+Retirement System, Virginia
+- Administration and Personnel Committee
+- Audit and Compliance Committee
+- Benefits and Actuarial Committee
+May 16
+Design-Build/Construction Management Review Board
+Retirement System, Virginia
+May 20
+Nursing, Board of
+May 22
+Nursing, Board of
+May 23
+Education, Board of
+Nursing, Board of
+May 28
+† Marine Resources Commission
+June 4
+† Hopewell Industrial Safety Council
+† Nursing, Board of
+- Special Conference Committee
+June 7
+† Art and Architectural Review Board
+June 10
+Library of Virginia
+- Archival and Information Services Committee
+- Collection Management Services Committee
+- Executive Committee
+- Legislative and Finance Committee
+- Publications and Educational Services Committee
+- Public Library Development Committee
+- Records Management Committee
+† Nursing, Board of
+- Special Conference Committee
+June 11
+† Medical Assistance Services, Board of
+PUBLIC HEARINGS
+March 11
+Air Pollution Control Board, State
+Game and Inland Fisheries, Department of
+March 14
+Agriculture and Consumer Services, Board of
+March 18
+† Local Government, Commission on
+March 19
+† Environmental Quality. Department of
+March 25
+Outdoors Foundation, Virginia
+March 27
+† Environmental Quality. Department of
+March 29
+Alcoholic Beverage Control Board
+April 5
+† Voluntary Formulary Board, Virginia
+April 17
+† Environmental Quality. Department of
