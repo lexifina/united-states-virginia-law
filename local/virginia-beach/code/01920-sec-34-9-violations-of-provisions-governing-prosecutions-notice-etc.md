@@ -1,0 +1,3 @@
+# Sec. 34-9. Violations of provisions governing prosecutions, notice, etc.
+
+The provisions of the Virginia Uniform Statewide Building Code shall govern the prosecution of violations relating to the design and construction of swimming pools and installation of related equipment. A violation of any other provision of this chapter shall constitute a Class 3 misdemeanor: provided, however, that violations of section 34-35 shall be punishable by a fine of not more than three hundred dollars ($300.00) or confinement in jail for not more than thirty (30) days, either or both, and each day's violation shall be deemed a separate offense. (Ord. No 2351, 10-17-95; Ord. No 2470, 2-10-98; Ord. No. 2866, 4-5-05)
