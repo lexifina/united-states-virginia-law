@@ -1,0 +1,3 @@
+# HB 62 Claims; Dungan, Christopher.
+
+1. § 1. That the Director of the Department of Veterans Affairs is hereby directed to examine the eligibility application submitted by Christopher Dugan and determine whether he meets the eligibility requirements, notwithstanding his age. If Christopher Dugan meets the eligibility requirements, the Director shall determine the amount of educational assistance he is entitled to pursuant to subsection A of § 23-7.4:1 , subject to the execution by Christopher Dugan of a release of all claims he may have against the Commonwealth or any agency, instrumentality, office, employee or political subdivision in connection with the aforesaid occurrence.
