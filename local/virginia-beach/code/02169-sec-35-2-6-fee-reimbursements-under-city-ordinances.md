@@ -1,0 +1,18 @@
+# Sec. 35.2-6. Fee reimbursements under city ordinances.
+
+The fee reimbursements provided below shall apply to qualified technology businesses and, where applicable, qualified zone residents, for new construction, alterations and rehabilitation, provided (i) that at least one hundred (100) percent of the total cost of the construction is expended on facilities which will house or directly accommodate a qualified technology business; and (ii) that the application for fee reimbursements is submitted to the director of economic development within eighteen (18) months from the date a certificate of occupancy is issued. Fees reimbursed pursuant to this article shall be paid out by the city.
+
+(a) *Fees imposed under the building code.* Applications for reimbursement of all fees imposed under Chapter 8 of the City Code entitled "Buildings and Building Regulations" shall be made to the director of economic development along with a certification from the city manager that the applicant is a qualified technology business or a qualified zone resident and evidence that the proposed construction will meet the criteria set out above for fee reimbursement. All building code fees must be paid by the qualified technology business or qualified zone resident prior to receiving reimbursement from the department of economic development.
+
+(b) *Fees imposed under the zoning ordinance.* Applications for reimbursement for fees imposed for rezonings and conditional rezonings under section 107 of the city zoning ordinance (Appendix A) and for fees imposed for conditional use permits under section 221(b) of the city zoning ordinance (Appendix A) shall be made to the director of economic development. Such application shall include certification from the city manager that the applicant is a qualified technology business or a qualified zone resident and evidence that the proposed land use and/or construction activities will meet the criteria set out above for fee reimbursement. All land use application fees must be paid by the qualified technology business or qualified zone resident prior to receiving reimbursement from the department of economic development.
+
+(c) *Fees imposed under subdivision regulations and site plan ordinance.* Application for reimbursement of fees imposed for subdivision and site plan review under the city’s subdivision regulations (Appendix B) and the city’s site plan ordinance (Appendix C) shall be made to the director of economic development. Such application shall include certification from the city manager that the applicant is a qualified technology business or a qualified zone resident and evidence that the proposed land use and/or construction activities will meet the criteria set out above for fee reimbursement. All subdivision and/or site plan review fees must be paid by the qualified technology business or qualified zone resident prior to receiving reimbursement from the department of economic development.
+
+(d) *Water and sewer connection fees.* Application for reimbursement of water and sewer connection fees imposed under Chapter 37 of the City Code shall be made to the director of economic development. Applications shall include certification from the city manager that the applicant is a qualified technology business or a qualified zone resident and evidence that the utility connections and related construction will meet the criteria set out above for fee reimbursement. All water and sewer connection fees must be paid by the qualified technology business or qualified zone resident prior to receiving reimbursement from the department of economic development.
+
+(Ord. No. 2682, 1-22-02)
+$\S 35.2-7$
+
+VIRGINIA BEACH CODE
+
+---
