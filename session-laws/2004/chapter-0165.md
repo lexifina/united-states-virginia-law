@@ -1,0 +1,7 @@
+# SB 163 Financial Institutions, SCC Bureau of; submission of confidential info. pursuant to grand jury sub.
+
+1. That § 6.1-1.1 of the Code of Virginia is amended and reenacted as follows:
+
+§ 6.1-1.1 . Confidentiality of information.
+
+Except as otherwise provided in this title or § 12.1-19 , neither a report of examination of any person or entity subject to this title, nor any information furnished to or obtained by the Bureau of Financial Institutions, the disclosure of which, in the opinion of the Commissioner of Financial Institutions, could endanger the safety and soundness of a bank, savings institution or credit union, nor any personal financial information furnished to, or obtained by the Bureau of Financial Institutions, shall be disclosed by the Commission or any of its employees. However, such reports and information may be provided to: (i) members and employees of the Commission in the performance of their duties; (ii) in the case of an entity, directors and officers thereof and such other persons as may be authorized by resolution of the entity's board of directors; (iii) such governmental instrumentalities or agencies as the Commissioner of Financial Institutions may determine, in his discretion, to be proper recipients of such reports or information; or (iv) other any persons pursuant to appropriate process and protective order issued by or under the authority of any court of competent jurisdiction ; or (v) other persons pursuant to grand jury subpoenas .
