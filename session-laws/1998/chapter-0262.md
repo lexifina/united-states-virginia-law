@@ -1,0 +1,29 @@
+# HB 994 Real Estate Board; exemptions from licensure.
+
+1. That § 54.1-2103 of the Code of Virginia is amended and reenacted as follows:
+
+§ 54.1-2103 . Exemptions from chapter.
+
+A. The provisions of this chapter shall not apply to:
+
+1. Any person, partnership, association or corporation, or their regular employees, who as owner or lessor perform any of the acts enumerated in §§ 54.1-2100 and 54.1-2101 with reference to property owned or leased by them, where the acts are performed in the regular course of or incident to the management of the property and the investment therein;
+
+2. Persons Any person acting without compensation as attorney-in-fact , except persons so acting and receiving compensation where the primary purpose is to avoid the licensure requirements of this chapter, under a power of attorney issued by the property's a property owner solely for the purpose of authorizing the final performance required of the such owner under a contract of for the sale , lease, purchase, or exchange or a lease of real estate ;
+
+3. Service rendered by an attorney-at-law in the performance of his duties as such;
+
+4. A person acting as a receiver, trustee in bankruptcy, administrator or executor, or any person selling real estate under order of any court;
+
+5. A trustee acting under a trust agreement, deed of trust, or will, or the regular salaried employees thereof;
+
+6. Any corporation managing rental housing when the officers, directors, and members in the ownership corporation and the management corporation are the same and the management corporation manages no other property for other persons, partnerships, associations, or corporations;
+
+7. Any existing tenant of a residential dwelling unit who refers a prospective tenant to the owner of the unit or to the owner's duly authorized agent or employee and for the referral receives, or is offered, a referral fee from the owner, agent or employee;
+
+8. Any auctioneer licensed in accordance with Chapter 6 (§ 54.1-600 et seq.) of this title selling real estate at public auction when employed for such purpose by the owner of the real estate and provided the bidding at such auction is held open for no longer than forty-eight hours. An auctioneer shall not advertise that he is authorized to sell real estate. An auctioneer may advertise for sale at public auction any real estate when employed to do so as herein provided, and may advertise that he is authorized to auction real estate at public auction.
+
+B. The provisions of this chapter shall not prohibit the selling of real estate (i) by an attorney-at-law in the performance of his duties as such, (ii) by a receiver, trustee in bankruptcy, administrator or executor, a special commissioner or any person selling real estate under order of court, or (iii) by a trustee acting under the trust agreement, deed of trust or will, or the regular salaried employees thereof.
+
+C. The provisions of this chapter shall not apply to any salaried person employed by a licensed real estate broker for and on behalf of the owner of any real estate or the improvements thereon which the licensed broker has contracted to manage for the owner if such salaried employee is employed on the premises of such real estate and limited in employment to exhibiting residential units on such real estate to prospective tenants, to providing such prospective tenants with information about the lease of such residential units, to accepting applications for lease of such units, and to accepting security deposits and rentals for such units. Such deposits and rentals shall be made payable to the owner or the broker employed by such owner. The salaried employee shall not negotiate the amounts of such security deposits or rentals and shall not negotiate any leases on behalf of such owner or broker.
+
+D. A licensee of the Board shall comply with the Board's regulations, notwithstanding the fact that the licensee would be otherwise exempt from licensure under subsection A. Nothing in this subsection shall be construed to require a person to be licensed in accordance with this chapter if he would be otherwise exempt from such licensure.
