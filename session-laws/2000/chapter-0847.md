@@ -1,0 +1,17 @@
+# HB 1397 Compensation of victims of crime; mental health counseling.
+
+1. That § 19.2-368.11:1 of the Code of Virginia is amended and reenacted as follows:
+
+§ 19.2-368.11:1 . Amount of award.
+
+A. Compensation for Total Loss of Earnings: An award made pursuant to this chapter for total loss of earnings which results directly from incapacity incurred by a crime victim shall be payable during total incapacity to the victim or to such other eligible person, at a weekly compensation rate equal to sixty-six and two-thirds percent of the victim's average weekly wages. The total amount of weekly compensation shall not exceed $200. The victim's average weekly wages shall be determined as provided in § 65.2-101 .
+
+B. Compensation for Partial Loss of Earnings: An award made pursuant to this chapter for partial loss of earnings which results directly from incapacity incurred by a crime victim shall be payable during incapacity at a weekly rate equal to sixty-six and two-thirds percent of the difference between the victim's average weekly wages before the injury and the weekly wages which the victim is able to earn thereafter. The combined total of actual weekly earnings and compensation for partial loss of earnings shall not exceed $200 per week.
+
+C. Compensation for Dependents of a Victim Who Is Killed: If death results to a victim of crime entitled to benefits, dependents of the victim shall be entitled to compensation in accordance with the provisions of §§ 65.2-512 and 65.2-515 in an amount not to exceed the maximum aggregate payment or the maximum weekly compensation which would have been payable to the deceased victim under this section.
+
+D. Compensation for Unreimbursed Medical Costs, Funeral Expenses, Services, etc.: Awards may also be made on claims or portions of claims based upon the claimant's actual expenses incurred as are determined by the Commission to be appropriate, for (i) unreimbursed medical expenses or indebtedness reasonably incurred for medical expenses; (ii) expenses reasonably incurred in obtaining ordinary and necessary services in lieu of those the victim would have performed, for the benefit of himself and his family, if he had not been a victim of crime; (iii) expenses in any way related to funeral or burial, not to exceed $3,500; (iv) expenses attributable to pregnancy resulting from forcible rape; (v) mental health counseling for survivors as defined under subdivisions A 2 and A 4 of § 19.2-368.4 , not to exceed $ 1,000 2,500 per claim; (vi) reasonable and necessary moving expenses, not to exceed $500, incurred by a victim or survivors as defined under subdivisions A 2 and A 4 of § 19.2-368.4 ; and (vii) any other reasonable and necessary expenses and indebtedness incurred as a direct result of the injury or death upon which such claim is based, not otherwise specifically provided for.
+
+E. Any claim made pursuant to this chapter shall be reduced by the amount of any payments received or to be received as a result of the injury from or on behalf of the person who committed the crime or from any other public or private source, including an emergency award by the Commission pursuant to § 19.2-368.9 .
+
+F. To qualify for an award under this chapter, a claim must have a minimum value of $100, and payments for injury or death to a victim of crime, to the victim's dependents or to others entitled to payment for covered expenses, after being reduced as provided in subsection E, shall not exceed $15,000 in the aggregate.
