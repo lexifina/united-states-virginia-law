@@ -1,0 +1,13 @@
+# HB 2051 Public Procurement Act; actions on payment bonds.
+
+1. That § 11-60 of the Code of Virginia is amended and reenacted as follows:
+
+§ 11-60 . Actions on payment bonds.
+
+A. Subject to the provisions of subsection B hereof, any claimant who has performed labor or furnished material in accordance with the contract documents in the prosecution of the work provided in any contract for which a payment bond has been given, and who has not been paid in full therefor before the expiration of ninety days after the day on which such claimant performed the last of such labor or furnished the last of such materials for which he claims payment, may bring an action on such payment bond to recover any amount due him for such labor or material, and may prosecute such action to final judgment and have execution on the judgment. The obligee named in the bond need not be named a party to such action.
+
+B. Any claimant who has a direct contractual relationship with any subcontractor from whom the contractor has not required a subcontractor payment bond under § 11-58 F but who has no contractual relationship, express or implied, with such contractor, may bring an action on the contractor's payment bond only if he has given written notice to such contractor within 180 days from the day on which the claimant performed the last of the labor or furnished the last of the materials for which he claims payment, stating with substantial accuracy the amount claimed and the name of the person for whom the work was performed or to whom the material was furnished. Any claimant who has a direct contractual relationship with a subcontractor from whom the contractor has required a subcontractor payment bond under § 11-58 F but who has no contractual relationship, express or implied, with such contractor, may bring an action on the subcontractor's payment bond. Notice to the contractor shall be served by registered or certified mail, postage prepaid, in an envelope addressed to such contractor at any place where his office is regularly maintained for the transaction of business. Claims for sums withheld as retainages with respect to labor performed or materials furnished, shall not be subject to the time limitations stated in this subsection.
+
+C. Any action on a payment bond must be brought within one year after the day on which the person bringing such action last performed labor or last furnished or supplied materials.
+
+D. Any waiver of the right to sue on the payment bond required by this section shall be void unless it is in writing, signed by the person whose right is waived, and executed after such person has performed labor or furnished material in accordance with the contract documents.
