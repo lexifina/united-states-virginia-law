@@ -1,0 +1,9 @@
+# Sec. 7.6. Release of bonds.
+
+Performance bonds or other sureties established in accordance with the provisions of section 7.3 shall be released when the director of planning or other affected official certifies that the requirements set forth therein have been met. On application by the owner or developer, portions of such bonds or other sureties may be released in proportion to the cost of the requirements certified by the director of public works or, in the case
+of water or sewer facilities, the director of public utilities as having been met; however, in no case shall the amount of surety be reduced to less than twenty (20) percent of the total construction costs of the improvement.
+
+Defect bonds or other sureties established in accordance with the provisions of section 7.5 shall be released at the end of two (2) years from the date of city acceptance of responsibility, or such lesser period of time deemed appropriate by the planning director, provided, however, that all improvements and requirements of this ordinance have been installed or met. Such release shall be in full if no defects have been found to exist, or if defects found to exist have been corrected by the
+owner or developer. If defects found to exist have been corrected by action of the city, the costs of such action shall be deducted from the defect bond. If defects found to exist within the two (2) year period have not been corrected after proper notice by the end of such period, the director of public works or, in the case of water or sewer facilities, the director of public utilities, shall estimate the cost of correction and such cost shall be deducted from the defect bond, and any balance remaining as a result of lesser actual than estimated cost shall be paid to the owner or developer.
+
+(Ord. No. 643; Ord. No. 762; Ord. No. 1335, 9-27-82; Ord. No. 2186, 10-13-92; Ord. No. 2402, 6-25-96; Ord. No. 2520, 1-12-99)
