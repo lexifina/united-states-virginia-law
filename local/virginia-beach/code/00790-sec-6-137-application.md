@@ -1,0 +1,3 @@
+# Sec. 6-137. Application.
+
+Any person desiring a permit required by this article shall file an application therefor with the department of planning. Such application shall be accompanied by plans and other data in reference to the work proposed to be done. Plans shall be prepared, stamped and endorsed by such qualified professional licensed to practice in the Commonwealth of Virginia as the planning director may require; provided, however, that this requirement may be waived if, in the judgment of the planning director, the nature of the work to be performed renders it unnecessary. (Code 1965, § 6-36; Ord. No. 2023, 12-18-90; Ord. No. 21-57, 6-23-92)
