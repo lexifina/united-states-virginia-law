@@ -1,0 +1,5 @@
+# Sec. 101. Legislative intent.
+
+This ordinance is enacted to promote and protect the health, safety and general welfare of the people of the city. It is the intention of the city council that the provisions of this ordinance will implement the purpose and intent of the comprehensive plan of the city by encouraging the most desirable use of the land for residential, recreational, agricultural, forestry, commercial, industrial, conservation, public service, floodplain, drainage, and other purposes, and the most desirable density of population in the several parts of the city, and by encouraging the most appropriate use and occupancy of buildings, and by protecting and improving the quality of the waters within and adjacent to the city, and by promoting good civic design and arrangement. The provisions of this ordinance provide reasonable standards with respect to the location, height, bulk, size of buildings, and other structures, yard areas, courts, off-street parking facilities and other open spaces, density of population, and the use of buildings, structures, and land for trade, industry, business, residence, or other purposes.
+
+(Ord. No. 2007, 11-6-90)
