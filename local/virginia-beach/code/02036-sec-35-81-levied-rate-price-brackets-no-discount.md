@@ -1,0 +1,5 @@
+# Sec. 35-81. Levied; rate; price brackets; no discount.
+
+There is hereby levied and imposed, in addition to all other taxes and fees of every kind now imposed, a general retail sales tax at the rate of one percent to provide revenue for the general fund of the city. The rate of tax shall be added to the rate of the retail sales tax imposed by chapter 8.1 of title 58 [chapter 6 of title 58.1] of the Code of Virginia (Virginia Retail Sales and Use Tax) and such tax shall be subject to all of the provisions of such chapter and all amendments thereof and the rules and regulations published with respect thereto, except that the applicable brackets of prices shall be as prescribed in sections 58-441.50 and 58-441.51 [58.1-628] of the Code of Virginia for the combined tax, and except that no discount under section 58-441.25 [58.1-622] of the Code of Virginia shall be allowed on the tax levied by this section. This tax shall not apply to artificial or propane gas, firewood, coal or home heating oil used for domestic consumption as defined in section 58-441.6(g1) [58.1-608(9)] of the Code of Virginia.
+
+(Code 1965, § 33-92; Ord. No. 1233, 11-2-81)
