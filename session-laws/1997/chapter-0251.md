@@ -1,0 +1,9 @@
+# HB 2187 Correction of erroneous assessments of local license taxes.
+
+1. That § 58.1-3984 of the Code of Virginia is amended and reenacted as follows:
+
+§ 58.1-3984 . Application to court to correct erroneous assessments of local levies generally.
+
+A. Any person assessed with local taxes, aggrieved by any such assessment, may, unless otherwise specially provided by law, (i) within three years from the last day of the tax year for which any such assessment is made, or (ii) within one year from the date of the assessment, or (iii) within one year from the date of the Tax Commissioner's final determination under § 58.1-3703.1 A 5, whichever is later, apply for relief to the circuit court of the county or city wherein such assessment was made. The application shall be before the court when it is filed in the clerk's office. In such proceeding the burden of proof shall be upon the taxpayer to show that the property in question is valued at more than its fair market value or that the assessment is not uniform in its application, or that the assessment is otherwise invalid or illegal, but it shall not be necessary for the taxpayer to show that intentional, systematic and wilful willful discrimination has been made. The proceedings shall be conducted as an action at law before the court, sitting without a jury. The county or city attorney, or if none, the attorney for the Commonwealth, shall defend the application.
+
+B. In the event it comes or is brought to the attention of the commissioner of revenue of the locality that the assessment of any tax is improper or is based on obvious error and should be corrected in order that the ends of justice may be served, and he is not able to correct it under § 58.1-3981 , the commissioner of the revenue shall apply to the appropriate court, in the manner herein provided for relief of the taxpayer. Such application may include a petition for relief for any of several taxpayers.
