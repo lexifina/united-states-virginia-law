@@ -1,0 +1,11 @@
+# SB 780 Powers of trustees of Town of York.
+
+1. That § 4, as amended, of Chapter 286 of the Acts of Assembly of 1926 is amended and reenacted as follows:
+
+§ 4. Said Trustees of the Town of York shall not lease or otherwise dispose of any of the property of the said Town of York, until any proposed lease or conveyance thereof has been advertised in accordance with the provisions of the general law governing leases and conveyances made by cities and towns; except and provided as follows: That the Trustees of the Town of York be, and they are hereby, authorized and empowered to convey to the United States of America, upon such terms and conditions as may be agreed upon by and between the said Trustees and the said United States, all that river shore land in the Town of York, being originally a part of the commons of the said town, lying and being on York River, and bounded as follows: On the northeast by York River; on the southeast by the northwest line of Ballard Street, extended to low water mark of York River; on the southwest by the northeast line of Water Street, which is forty (40) feet wide, and on the northwest by the northwest limit of the said Town of York, being the southeast line of the property of the Yorktown Ice and Storage Corporation. The said property to be held and used for the benefit of the Colonial National Monument, the Trustees of the Town of York, and York County, for the purposes and under the terms and conditions to be mutually agreed upon between the Trustees of the said town and the United States, and no other.
+
+Provided, however, that upon terms and conditions mutually agreeable and satisfactory to the Town Trustees of the Town of York and the United States, a portion of the aforesaid property may be used and held by the Post Office Department of the United States as a post office.
+
+Furthermore, the Trustees may approve and execute conveyances, leases, management agreements, or other instruments involving all or a portion of the river shore land described in this section with the Board of Supervisors of the County of York for such purposes and for such periods of time as the Trustees and the Board of Supervisors agree will be of benefit to the residents of the town and the county.
+
+2. That an emergency exists and this act is in force from its passage.
