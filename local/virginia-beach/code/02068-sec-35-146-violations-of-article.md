@@ -1,0 +1,3 @@
+# Sec. 35-146. Violations of article.
+
+Any person violating or failing to comply with any provision of this article shall be guilty of a Class 1 misdemeanor. Each violation of, or failure to comply with, this article shall constitute a separate offense. Conviction of such violation shall not relieve any person from the payment, collection or remittance of the taxes provided for in this article. An agreement by any person to pay the taxes provided for in this article by a series of installment payments shall not relieve such person of criminal liability for violation of this article until the full amount of taxes agreed to be paid by such person is received by the treasurer. (Code 1965, § 33-89; Ord. No. 1316, 8-9-82; Ord. No 2475, 2-24-98)
