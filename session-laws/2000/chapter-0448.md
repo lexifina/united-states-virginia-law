@@ -1,0 +1,33 @@
+# SB 481 Compensation of court-appointed counsel.
+
+1. That § 19.2-163 of the Code of Virginia is amended and reenacted as follows:
+
+§ 19.2-163 . Compensation of court-appointed counsel.
+
+Counsel appointed to represent an indigent accused in a criminal case shall be compensated for his services in an amount fixed by each of the courts in which he appears according to the time and effort expended by him in the particular case, not to exceed the amounts specified in the following schedule:
+
+1. In a district court, a sum not to exceed $100 $120 or such other amount as may be provided by law; such amount shall be allowed in any case wherein counsel conducts the defense of a single charge against the indigent through to its conclusion or a charge of violation of probation at any hearing conducted under § 19.2-306 , without a requirement for accounting of time devoted thereto; thereafter, compensation for additional charges against the same accused also conducted by the same counsel shall be allowed on the basis of additional time expended as to such additional charges;
+
+2. In a circuit court (i) to defend a felony charge that may be punishable by death an amount deemed reasonable by the court; (ii) to defend a felony charge that may be punishable by confinement in the state correctional facility for a period of more than twenty years, or a charge of violation of probation for such offense, a sum not to exceed $845 beginning July 1, 1998, and $882 beginning July 1, 1999, and thereafter $1,235 ; (iii) to defend any other felony charge, or a charge of violation of probation for such offense, a sum not to exceed $305 beginning July 1, 1998, and $318 beginning July 1, 1999, and thereafter $445 ; and (iv) to defend any misdemeanor charge punishable by confinement in jail or a charge of violation of probation for such offense, a sum not to exceed $132 $158 . In the event any case is required to be retried due to a mistrial for any cause or reversed on appeal, the court may allow an additional fee for each case in an amount not to exceed the amounts allowable in the initial trial. In the event counsel is appointed to defend an indigent charged with a felony that may be punishable by death, such counsel shall continue to receive compensation as provided in this paragraph for defending such a felony, regardless of whether the charge is reduced or amended to a felony that may not be punishable by death, prior to final disposition of the case.
+
+The circuit or district court shall direct the payment of such reasonable expenses incurred by such court-appointed attorney as it deems appropriate under the circumstances of the case. Counsel appointed by the court to represent an indigent charged with repeated violations of the same section of the Code of Virginia, with each of such violations arising out of the same incident, occurrence, or transaction, shall be compensated in an amount not to exceed the fee prescribed for the defense of a single charge, if such offenses are tried as part of the same judicial proceeding. The trial judge shall consider any guidelines established by the Supreme Court but shall have the sole discretion to fix the amount of compensation to be paid counsel appointed by the court to defend a felony charge that may be punishable by death.
+
+The circuit or district court shall direct that the foregoing payments shall be paid out by the Commonwealth, if the defendant is charged with a violation of a statute, or by the county, city or town, if the defendant is charged with a violation of a county, city or town ordinance, to the attorney so appointed to defend such person as compensation for such defense.
+
+Counsel representing a defendant charged with a Class 1 felony may submit to the court, on a monthly basis, a statement of all costs incurred and fees charged by him in the case during that month. Whenever the total charges as are deemed reasonable by the court for which payment has not previously been made or requested exceed $1,000, the court may direct that payment be made as otherwise provided in this section.
+
+When such directive is entered upon the order book of the court, the Commonwealth, county, city or town, as the case may be, shall provide for the payment out of its treasury of the sum of money so specified. If the defendant is convicted, the amount allowed by the court to the attorney appointed to defend him shall be taxed against the defendant as a part of the costs of prosecution and, if collected, the same shall be paid to the Commonwealth, or the county, city or town, as the case may be. An abstract of such costs shall be docketed in the judgment docket and execution lien book maintained by such court.
+
+Any statement submitted by an attorney for payments due him for indigent representation or for representation of a child pursuant to § 16.1-266 shall, after the submission of the statement, be forwarded forthwith by the clerk to the Commonwealth, county, city or town, as the case may be, responsible for payment.
+
+For the purposes of this section, the defense of a case may be considered conducted through to its conclusion and an appointed counsel entitled to compensation for his services in the event an indigent accused fails to appear in court subject to a capias for his arrest or a show cause summons for his failure to appear and remains a fugitive from justice for one year following the issuance of the capias or the summons to show cause, and appointed counsel has appeared at a hearing on behalf of the accused.
+
+2. That this act shall be effective if funds are appropriated by the 2000 Session of the General Assembly, subject to the restrictions of paragraphs a, b, c, and d.
+
+a. If the funds appropriated by the 2000 Session of the General Assembly are less than $8,173,204 for FY 2001 and $8,591,029 for FY 2002, the increases in fees authorized in this act for counsel appointed pursuant to § 19.2-163 shall be prorated by the Executive Secretary of the Supreme Court as provided for in paragraphs b, c and d.
+
+b. A proration factor for each year shall be derived by dividing the actual amounts included in the appropriations act for an increase in fees pursuant to this act for each year by the amounts in paragraph a above for each fiscal year.
+
+c. The increase in fees for each year, derived by subtracting the fees authorized in § 19.2-163 as of January 1, 2000, from the fees included in this act, shall be multiplied by the proration factor derived in paragraph b above.
+
+d. The actual fees to be paid to counsel appointed pursuant to this act shall not exceed the sum of the existing fees authorized in § 19.2-163 as of January 1, 2000, plus the prorated increase derived in paragraph c above.
