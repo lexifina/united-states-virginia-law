@@ -1,0 +1,31 @@
+# HB 544 Historic rehabilitation tax credit.
+
+1. That § 58.1-339.2 of the Code of Virginia is amended and reenacted as follows:
+
+§ 58.1-339.2 . Historic rehabilitation tax credit.
+
+A. Effective for taxable years beginning on and after January 1, 1997, any individual, trust or estate, or corporation incurring eligible expenses in the rehabilitation of a certified historic structure shall be entitled to a credit against the tax imposed by §§ 58.1-320 , 58.1-360 or § 58.1-400 , in accordance with the following schedule:
+
+Year % of Eligible Expenses
+
+1997 10%
+
+1998 15%
+
+1999 20%
+
+2000 and thereafter 25%
+
+If the amount of such credit exceeds the taxpayer's tax liability for such taxable year, the amount that exceeds the tax liability may be carried over for credit against the income taxes of such taxpayer in the next five taxable years or until the full credit is used, whichever occurs first. Credits granted to a partnership or electing small business corporation (S corporation) shall be passed through to the partners or shareholders, respectively.
+
+B. To claim the credit authorized under this section, the taxpayer shall apply to the Virginia Department of Historic Resources, which shall determine the amount of eligible rehabilitation expenses and issue a certificate thereof to the taxpayer. The taxpayer shall attach the certificate to the Virginia income tax return on which the credit is claimed.
+
+C. When used in this section:
+
+"Certified historic structure" means a property listed individually on the Virginia Landmarks Register, or certified by the Director of the Virginia Department of Historic Resources as contributing to the historic significance of a historic district that is listed on the Virginia Landmarks Register or certified by the Director of the Virginia Department of Historic Resources as meeting the criteria for listing on the Virginia Landmarks Register.
+
+"Eligible rehabilitation expenses" means expenses incurred in the material rehabilitation of a certified historic structure and added to the property's capital account.
+
+"Material rehabilitation" means improvements or reconstruction consistent with "The Secretary of the Interior's Standards for Rehabilitation," the cost of which amounts to at least fifty percent of the assessed value of such building for local real estate tax purposes for the year before such rehabilitation expenses were incurred prior to the initial expenditure of any rehabilitation expenses .
+
+D. The Director of the Department of Historic Resources shall establish by regulation the requirements needed for this program, including the fees to defray necessary expenses thereof.
