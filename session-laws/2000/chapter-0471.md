@@ -1,0 +1,3 @@
+# HB 80 Claims; Murray, George M.
+
+1. § 1. That there is hereby appropriated from the general fund of the state treasury 76.5459 percent of the amount of Virginia income taxes actually paid on Mr. Murray's federal retirement income for the taxable years 1985 through 1988, as verified by the Department of Taxation, to be paid by check issued by the State Treasurer on warrant of the Comptroller to George M. Murray, upon the release by him of all claims against the Commonwealth and its political subdivisions, agencies, instrumentalities, officers, or employees arising out of the aforesaid occurrence.
