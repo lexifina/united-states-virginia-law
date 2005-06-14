@@ -1,0 +1,18 @@
+# Sec. 16-11. Violations of chapter generally.
+
+(a) (1) Except as otherwise provided herein, any owner or any other person who shall violate any provision of this chapter or who shall fail, refuse or neglect to comply in all respects with the provisions of this chapter shall be deemed guilty of a misdemeanor, and upon conviction shall be punished by a fine of not more than twenty-five hundred dollars ($2,500.00).
+
+(2) Additionally, if the violation concerns a residential unit and if the violation remains uncorrected at the time of the conviction, the court shall order the violator to abate or remedy the violation in order to comply with the provisions of this chapter. Except as otherwise provided by the court for good cause shown, any such violator shall abate or remedy the violation within six (6) months of the date of conviction. Any person convicted of a second offense committed within less than five (5) years after a first offense under this chapter shall be punished by a fine of not less than one thousand dollars ($1,000.00) nor more than twenty-five hundred dollars ($2,500.00). Any person convicted of a second offense committed within a period of five (5) to ten (10) years of a first offense under this chapter shall be punished by a fine of not less than five hundred dollars ($500.00) nor more than twenty-five hundred dollars ($2,500.00). Any person convicted of a third or subsequent offense involving the same property committed within ten (10) years of an offense under this chapter after having been at least twice previously convicted shall be punished by confinement in jail for not more than ten (10) days and a fine of not less than twenty-five hundred dollars ($2,500.00) nor more than five thousand dollars ($5,000.00), either or both. No portion of the fine imposed for such third or subsequent offense committed within ten (10) years of an offense under this chapter shall be suspended.
+
+(3) Except as otherwise provided, each day that a violation continues shall constitute a separate offense.
+
+(b) (1) Any owner or any other person who violates any provision of this chapter relating to the removal or the covering of lead-based paint which poses a hazard to the health of pregnant women and children under the age of six (6) years who occupy the premises shall, upon conviction, be guilty of a misdemeanor and shall be subject to a fine of not more than twenty-five hundred dollars ($2,500.00). If the court convicts pursuant to this
+subsection and sets a time by which such hazard must be abated, each day the hazard remains unabated after the time set for the abatement has expired shall constitute a separate violation.
+
+(2) Upon a reasonable showing to the court by a landlord that such landlord is financially unable to abate the lead-based paint hazard, the court shall order any rental agreement related to the affected premises terminated effective thirty (30) days from the entry of the court order. For purposes of the preceding sentence, termination of the rental agreement shall not be deemed noncompliance by the landlord.
+
+(3) As used in this subsection, the term "landlord" means the owner, lessor or sublessor of a dwelling unit or the building of which such dwelling unit is a part; and "landlord" also means a manager of the premises who fails to disclose the name of such owner, lessor or sublessor.
+
+(c) Except as otherwise provided, conviction of a violation of any of the provisions of this chapter shall not preclude the institution of legal proceedings to restrain, correct or abate such violation or any other remedy at law or in equity.
+
+(Code 1965, § 19-25; Ord. No. 1658, 10-27-86; Ord. No. 1888, 7-3-89; Ord. No. 2248, 10-12-93; Ord. No. 2608, 8-22-00; Ord. No. 2884, 6-14-05)
