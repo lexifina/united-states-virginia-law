@@ -1,0 +1,3 @@
+# HB 1897 Lippa, Anthony A., Jr.; awarded handgun for noteworthy service to Capitol Police.
+
+1. § 1. That First Sergeant Anthony A. Lippa, Junior, be, and hereby is, vested with title to, and authorized to possess and retain as his own, his service pistol for payment of $1.05 and shotgun for payment of $150, which he used as a member of the Virginia Department of State Police. This transfer is made as a visible and express token of the appreciation of the General Assembly for the professionalism, devotion, and dedication of First Sergeant Anthony A. Lippa, Junior, in his 24 years and three months' service.
