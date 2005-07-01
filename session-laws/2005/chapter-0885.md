@@ -1,0 +1,33 @@
+# HB 2583 Commissioners in chancery; allowed to be used in certain circuit court cases.
+
+1. That §§ 8.01-607 , 25.1-241 , 56-522 and 58.1-3969 of the Code of Virginia are amended and reenacted as follows:
+
+§ 8.01-607 . Appointment and removal.
+
+A. Each circuit court shall may , from time to time, appoint such commissioners in chancery as may be deemed necessary for the convenient dispatch of the business of such court. Such commissioners shall be removable at pleasure.
+
+B. Commissioners in chancery may be appointed in cases in circuit court, including uncontested divorce cases, only when:
+
+1. There is agreement by the parties with the concurrence of the court; or
+
+2. Upon (i) motion of a party, or (ii) upon motion of the court, sua sponte. The court shall make a finding of good cause shown in each individual case.
+
+§ 25.1-241 . Hearing on controversy among claimants to money paid into court.
+
+A. If it appears to the court that there exists a controversy among claimants to the fund and any interest accrued thereon, or to the ownership of the property subject to the condemnation, the court shall enter an order setting a time for hearing the case and determining the rights and claims of all persons entitled to the fund or to any interest or share therein.
+
+B. In order to enable the court to determine the proper disposition of the fund and any interest accrued thereon, the court may , for good cause shown, appoint a commissioner in chancery to take evidence upon the conflicting claims. If the fund, exclusive of interest, is $500 or more, the costs incident to or arising out of a trial or a determination of such issues or out of a determination of the ownership of the fund and any interest accrued thereon or the distribution thereof shall not be taxed against the petitioner. If the fund, exclusive of interest, is less than $500, such costs shall be taxed against the petitioner.
+
+C. Upon a determination by the court of the rights and claims of the persons entitled to the fund and any interest accrued thereon, an order shall be entered directing the disbursement among the persons entitled thereto or to whomsoever they may by writing direct. Any party aggrieved thereby may apply for an appeal as provided in subsection B of § 25.1-239 .
+
+§ 56-522 . Compensation to utility.
+
+The utility shall be entitled to receive reasonable, proper and lawful compensation for the use of its business, facilities and properties by the Commonwealth. In the event the parties in interest are unable to agree upon the amount of such compensation either party may file a petition in the court rendering judgment requiring delivery of possession of the utility, or in the event no such judgment was rendered, in any court mentioned in § 56-516 , for the purpose of having the same judicially determined. The court shall, without a jury, hear such evidence and argument of counsel as may be deemed appropriate and render judgment thereon or may , subject to the provisions of § 8.01-607 , refer to a commissioner such questions as are considered proper and act upon the commissioner's report as in ordinary chancery proceedings. An appeal shall be to the Supreme Court from any final judgment of the court rendered under this section. If the amount of compensation so determined shall be less than the sum paid to the utility under the provisions of § 56-520 the utility shall return the excess by paying the same to the State Treasurer to be credited as the Governor may direct in accordance with the provisions of § 56-518 .
+
+§ 58.1-3969 . Order of reference; appointment of special commissioner to make sale; costs; attorney's fee.
+
+The court shall have the option , for good cause shown, to refer the case to a commissioner in chancery for hearing and report, in which case, the order of reference shall be to a commissioner in chancery or special master other than the attorney (or any attorney practicing in the same firm as the attorney) employed to subject the real estate to the lien of any taxes. Upon (i) receipt of proper service of process on all parties defendant, a written real estate title certificate and the deposition of a licensed real estate appraiser where there is no dispute as to title or value or (ii) the receipt of the report of the commissioner in chancery, the court may appoint a special commissioner to sell the properties and execute the necessary deeds when a sale is found necessary or advisable and in doing so the appointee may be the attorney employed by the governing body of the county, city or town to bring the suit. However, if the property is deemed abandoned in accordance with § 58.1-3965 , the court shall not be required to refer the case to the commissioner in chancery.
+
+The sale price achieved at a public auction shall be prima facie, but rebuttable, evidence of the value of the property for purposes of the approval of the sale. If the attorney employed by the governing body of the county, city, district or town be appointed a special commissioner to sell the land and execute the deed and he has already given the bond hereinabove mentioned, no additional bond shall be required of him as special commissioner unless the court regards the bond already given as insufficient in amount. No fee or commission shall be allowed or paid to any attorney for acting under the order of reference or as special commissioner, except as hereinafter provided, and the compensation contracted to be paid any such attorney by the governing body, whether the employment was on a salary, commission or other basis, shall be in full for all services rendered by him. The court shall allow as part of the costs, to be paid into the treasury of the county, city or town, a reasonable sum to defray the cost of its attorneys and the expenses of publication and appraisal necessary for the purpose of instituting such suit and such fees and commissions, including fees for preparing and executing deeds, as would be allowed if the suit were an ordinary lien creditor's suit. When the special commissioner is other than the attorney employed by the county, city or town the court may allow him reasonable fees for selling the land and executing the deed, payable out of the proceeds of sale.
+
+In any case in which the attorney representing the county, city or town and the governing body thereof have failed to reach an agreement as to a salary or commission or other basis as compensation for the services of such attorney, the court in which any proceedings are brought under this article may allow from the proceeds of the sale of any such real estate such fee as the court shall deem reasonable and proper to the attorney representing any such county, city or town in such proceeding.
