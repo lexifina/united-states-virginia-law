@@ -1,0 +1,9 @@
+# Sec. 21-1. Adoption of Title 46.2 and Article 2 (§ 18.2-266 et seq.) of Chapter 7 of Title 18.2 of the state code.
+
+(a) Pursuant to the authority of § 46.2-1313 of the Code of Virginia, 1950, as amended, all of the provisions and requirements of the laws of the State contained in Title 46.2 and Article 2 (§ 18.2-266 et seq.) of Chapter 7 of Title 18.2 of the Code of Virginia, as amended, and pursuant to § 1-220 of the Code of Virginia as amended in the future, except those provisions and requirements the violation of which constitutes a felony, and except those provisions and requirements which, by their very nature, can not have application to or within the City, are hereby adopted and incorporated in this Chapter by reference and made applicable within the City. Such provisions and requirements are hereby adopted and made a part of this Chapter as fully as though set forth at length herein, and it shall be unlawful for any person within the City to violate or fail, neglect or refuse to comply with any provision of the Code of Virginia, which is adopted by this section; provided, that in no event shall the penalty imposed for the violation of any provision or requirement hereby adopted exceed the penalty imposed for a similar offense under the Code of Virginia.
+
+(b) Any change to any Section of this Article resulting from a future amendment to a state law that is adopted and incorporated by reference shall become effective at the same time the amended state law becomes effective.
+
+(c) All definitions of words and phrases contained in the State law hereby adopted shall apply to such words and phrases, when used in this Chapter, unless clearly indicated to the contrary. Reference to "highways of the state" contained in such provisions and requirements hereby adopted shall be deemed to refer to the streets, highways and other public ways within the City.
+
+(Ord. No. 2903, 12-13-05; Ord. No. 2926, 2-28-06)
