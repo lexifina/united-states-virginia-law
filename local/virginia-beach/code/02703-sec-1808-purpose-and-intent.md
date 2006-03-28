@@ -1,0 +1,7 @@
+# Sec. 1808. Purpose and intent.
+
+In addition to the purposes set forth in section 1801, the purpose of this Part shall be to encourage the development of uses and structures in APZ-1 that are compatible with flight operations at NAS Oceana by providing certain incentives for development that will protect and enhance the health, safety, welfare and quality of life of the residents in APZ-1 and not adversely impact established residential neighborhoods. The provisions of this Part allow certain uses to be located in appropriate zoning districts within APZ-1 without the need for a conditional use permit, so long as the physical and other features of those uses, such as building design and materials, parking lot and site landscaping, landscape screening, site lighting and signage are of a quality demonstrably higher than normal and the hours of operation are strictly limited so as to not interfere with the quality of life in nearby residential neighborhoods.
+
+It is the intention of the City Council that a use be allowed without a conditional use permit pursuant to these provisions only: (i) in zoning districts within APZ-1 where the use is appropriate; (ii) when the characteristics of the use are clearly sufficient to prevent any adverse impacts to residential or apartment uses or other property within APZ-1; and (iii) when the design features and other characteristics of the proposed use meet or exceed the standards set forth in section 1810.
+
+(Ord. No. 2934, 3-28-06)
