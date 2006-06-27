@@ -1,0 +1,3 @@
+# Sec. 7-3. Inspections.
+
+A police officer at any time, upon reasonable cause to believe that a bicycle, electric personal assistive mobility device, electric power-assisted bicycle, motorized skateboard, motorized scooter, golf cart, low-speed vehicle, surrey or moped is unsafe and not equipped as required by this chapter or that the equipment is not in proper adjustment or repair, may require the person riding such wheeled device or vehicle to stop and submit the wheeled device or vehicle to an inspection and such test with reference thereto as may be appropriate. (Ord. No. 2848, 10-26-04; Ord. No. 2952, 6-27-06)
