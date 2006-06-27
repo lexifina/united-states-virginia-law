@@ -1,0 +1,3 @@
+# Sec. 7-8. Dealers not to purchase secondhand bicycles, electric personal assistive mobility devices, electric power-assisted bicycles, motor-driven cycles, motorized skateboards, motorized scooters golf carts, low-speed vehicles, surreys or mopeds from minors.
+
+It shall be unlawful for any person engaged in the business of buying, selling, exchanging or trading in used or secondhand bicycles, electric personal assistive mobility devices, electric power-assisted bicycles, motor-driven cycles, motorized skateboards, motorized scooters, golf carts, low-speed vehicles, surreys or mopeds, to purchase any such secondhand wheeled device or vehicle from a person under eighteen (18) years of age. (Ord. No. 2848, 10-26-04; Ord. No. 2952, 6-27-06)
