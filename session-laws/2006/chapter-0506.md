@@ -1,0 +1,5 @@
+# SB 609 Claims; Troy D. Hopkins.
+
+1. § 1. That the following shall be paid for the relief of Troy D. Hopkins from the general fund of the state treasury, upon execution of a release and waiver forever releasing (i) the Commonwealth or any agency, instrumentality, officer, employee, or political subdivision thereof, (ii) any legal counsel appointed pursuant to § 19.2-159 of the Code of Virginia, and (iii) all other parties of interest from any present or future claims he may have against such enumerated parties in connection with the aforesaid occurrence the sum of $229,419 to be paid to Troy D. Hopkins on or before August 1, 2006, by check issued by the State Treasurer on warrant of the Comptroller.
+
+§ 2. That Troy D. Hopkins shall be entitled to receive career and technical training within the Virginia Community College System free of tuition charges, up to a maximum of $10,000. The cost for the tuition benefit shall be paid by the community college at which the career or technical training is provided. The tuition benefit provided by this section shall expire on July 1, 2011.
