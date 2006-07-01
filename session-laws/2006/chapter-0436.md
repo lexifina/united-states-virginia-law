@@ -1,0 +1,13 @@
+# HB 901 Gangs; person on probation prohibited from any contact.
+
+1. That § 19.2-303 of the Code of Virginia is amended and reenacted as follows:
+
+§ 19.2-303 . Suspension or modification of sentence; probation; taking of fingerprints as condition of probation.
+
+After conviction, whether with or without jury, the court may suspend imposition of sentence or suspend the sentence in whole or part and in addition may place the accused on probation under such conditions as the court shall determine or may, as a condition of a suspended sentence, require the accused to make at least partial restitution to the aggrieved party or parties for damages or loss caused by the offense for which convicted, or to perform community service, or both, under terms and conditions which shall be entered in writing by the court. The judge, after convicting the accused of a felony, shall determine whether a copy of the accused's fingerprints are on file at the Central Criminal Records Exchange. In any case where fingerprints are not on file, the judge shall require that fingerprints be taken as a condition of probation. Such fingerprints shall be submitted to the Central Criminal Records Exchange under the provisions of subsection D of § 19.2-390 .
+
+After conviction and upon sentencing of an active participant or member of a criminal street gang, the court may, as a condition for suspending the imposition of the sentence in whole or in part or for placing the accused on probation, place reasonable restrictions on those persons with whom the accused may have contact. Such restrictions may include prohibiting the accused from having contact with anyone whom he knows to be a member of a criminal street gang, except that contact with a family or household member, as defined in § 16.1-228 , shall be permitted unless expressly prohibited by the court.
+
+If a person is sentenced to jail upon conviction of a misdemeanor or a felony, the court may, at any time before the sentence has been completely served, suspend the unserved portion of any such sentence, place the person on probation for such time as the court shall determine, or otherwise modify the sentence imposed.
+
+If a person has been sentenced for a felony to the Department of Corrections but has not actually been transferred to a receiving unit of the Department, the court which heard the case, if it appears compatible with the public interest and there are circumstances in mitigation of the offense, may, at any time before the person is transferred to the Department, suspend or otherwise modify the unserved portion of such a sentence. The court may place the person on probation for such time as the court shall determine.
