@@ -1,0 +1,9 @@
+# HB 670 Vehicle license fees, etc., local; DMV to develop & implement standardized procedures & fees.
+
+1. That § 46.2-756 of the Code of Virginia is amended and reenacted as follows:
+
+§ 46.2-756 . Collection by Department of certain license fees.
+
+The Department may shall develop and implement standardized procedures and fees whereby , upon the written request of the governing body of any county, city, or town, the Department may collect motor vehicle, trailer, and semitrailer license fees, or portions thereof, provided the portions are for the identical period as the state license plate, levied by such county, city, or town. The Department may make any contractual arrangements in connection with these collections which do not conflict with this chapter. The Department may shall make such charge as may be proper to defray the cost of handling such fees, and such moneys monies as may be received shall be used by the Commissioner to defray the expenses of the Department incurred hereunder. The receipts from the fees collected shall be disposed of as provided in the contract between the Department and the counties, cities, and towns involved. All such receipts from the local fees collected shall be deposited in a fiduciary account, and any interest that may accrue shall be credited to such account for the benefit of the participating counties, cities, and towns. However, before a registration or certificate of title is issued under the requirements of § 46.2-600 the owner of the motor vehicle, trailer, or semitrailer shall advise the Department of the situs, as provided in subsection A of § 46.2-752 , of the motor vehicle, trailer, or semitrailer. The Department of Motor Vehicles shall not collect the motor vehicle, trailer, or semitrailer license fee of a county, city, or town on motor vehicles or vehicles falling within the provisions of § 46.2-755 .
+
+2. That the provisions of this act shall become effective on January 1, 2007.
