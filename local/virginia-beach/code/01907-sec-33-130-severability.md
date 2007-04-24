@@ -1,0 +1,7 @@
+# Sec. 33-130. Severability.
+
+If any provision of this article or the application thereof to any person or circumstance is held invalid, the invalidity shall not affect the other provisions or application of this article
+
+which can be given effect without the invalid provision or application, and to this end the provisions of this article are severable.
+
+(Ord. No. 2975, 4-24-07)
