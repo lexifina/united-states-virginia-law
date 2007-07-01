@@ -1,0 +1,7 @@
+# HB 2764 Local employees; right to receive certain benefit information in writing.
+
+1. That the Code of Virginia is amended by adding a section numbered 15.2-1511.1 as follows:
+
+§ 15.2-1511.1 . Written benefit information to certain employees.
+
+If a local employee develops a life-threatening health condition, the local employer shall provide such employee written notification of all relevant benefit options and programs available to him, within 10 days of the date that the employer was given notice of the serious health condition by the employee or his agent, unless such information is otherwise provided annually by the local employer. The employer shall provide appropriate forms to the employee so that the employee can communicate any election of benefit options to the employer in writing on the forms.
