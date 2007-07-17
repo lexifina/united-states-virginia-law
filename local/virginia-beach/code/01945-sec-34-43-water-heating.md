@@ -1,0 +1,3 @@
+# Sec. 34-43. Water heating.
+
+Indoor type 2 pools shall be provided with water heating equipment thermostatically controlled and capable of maintaining the entire pool contents between seventy (70) and eighty-five (85) degrees Fahrenheit (twenty-one (21) degrees Centigrade and twenty-nine and forty-eight one hundredths (29.48) degrees Centigrade). All heated pools, spas and hot tubs shall maintain a minimum halogen residual of two (2.0) ppm or mg/l at all times. Spas and hot tubs shall have, on display, a clock and thermometer visible to occupants. Spas and pool water temperature shall not exceed one hundred and four (104) degrees Fahrenheit at any time that is occupied. (Ord. No. 2351, 10-17-95; Ord. No. 2995, 7-17-07)
