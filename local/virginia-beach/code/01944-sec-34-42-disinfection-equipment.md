@@ -1,0 +1,10 @@
+# Sec. 34-42. Disinfection equipment.
+
+(a) Chemical feeding equipment. Means shall be provided for regulating the feeding of chemicals to the water in the recirculation system. The installation and use of mechanical, automatically operated, positive displacement chemical feeders or dye type chemical feeders is required.
+
+(b) Chlorinating equipment. All type 2 pools shall be provided with approved chlorinating equipment which shall be capable of applying a dose of not less than ten (10) ppm of chlorine within the turnover time.
+
+(c) The use of chlorine gas as a disinfectant shall require the approval of the administrative authority. Such approval will be granted only after it has been demonstrated that the gas chlorinator room or area will be located in a manner which will not adversely affect the safety and health of patrons, pool personnel or the public. Chlorine gas feeding equipment and chlorine gas cylinders and other hazardous chemicals shall be installed in an enclosed space or room, separate from the filter room and electrical panels and shall be equipped with a door capable of being locked. The operating gas cylinder shall be placed on an accurate scale and fastened in place during storage and use. Gas chlorinator rooms shall be equipped with a forced draft fan exhausting to the
+outside room from the floor level. The exhaust fan shall be capable of providing sixty (60) air changes per hour against the resistance offered by duct work or any other local factors. A fresh air inlet shall be provided near the ceiling. The gas chlorinator shall be protected from direct sunlight.
+
+(d) An approved, self-contained gas mask for chlorine or a gas mask with a supply of oxygen under positive pressure or compressed air, either of which have been approved by the Bureau of Mines, in addition to local approval by the fire department, shall be provided where chlorine gas is being utilized. The mask shall be located accessible to, but outside of, the gas chlorinator room. (Ord. No 2351, 10-17-95; Ord. No. 2995, 7-17-07)
