@@ -1,0 +1,3 @@
+# HB 688 Claims; Anthony Fields.
+
+1. § 1. That there shall be paid for the relief of Anthony Fields from the State Insurance Reserve Trust Fund of the state treasury, upon execution of a release and waiver forever releasing (i) the Commonwealth or any agency, instrumentality, officer, employee, or political subdivision thereof, (ii) any legal counsel appointed pursuant to § 19.2-159 of the Code of Virginia, and (iii) all other parties of interest from any present or future claims he may have against such enumerated parties in connection with the aforesaid occurrence, the sum of $32,544 on or before August 1, 2008, by check issued by the State Treasurer on warrant of the Comptroller.
