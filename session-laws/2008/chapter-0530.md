@@ -1,0 +1,17 @@
+# SB 477 Development rights programs; State grants shall be distributed to local purchase thereof.
+
+1. That § 3.1-18.10 of the Code of Virginia is amended and reenacted as follows:
+
+§ 3.1-18.10 . Powers and duties of Office of Farmland Preservation.
+
+A. The Office of Farmland Preservation shall have the following powers and duties:
+
+1. To develop, in cooperation with the Department of Business Assistance, the Virginia Farm Bureau Federation, the American Farmland Trust, the Virginia Land Conservation Foundation, the Virginia Outdoors Foundation, the Virginia Association of Counties, and the Virginia Cooperative Extension, (i) model policies and practices that may be used as a guide to establish local purchase of development rights programs; (ii) criteria for the certification of local purchase of development rights programs as eligible to receive grants, loans or other funds from public sources; and (iii) methods and sources of revenue for allocating funds to localities to purchase agricultural conservation easements;
+
+2. To create programs to educate the public about the importance of farmland preservation to the quality of life in the Commonwealth;
+
+3. To provide technical, professional, and other assistance to farmers on matters related to farmland preservation; and
+
+4. To administer the Virginia Farm Link program established pursuant to § 3.1-18.11 .
+
+B. State grants shall be distributed to local purchase of development rights programs under policies, procedures, and guidelines developed by the Office of Farmland Preservation. In general, for each $1 in grant moneys awarded by the Office, the applicable local purchase of development rights program of the county or city shall be required to provide a $1 match. However, as part of these policies, procedures, and guidelines developed by the Office, the Office shall include incentives that recognize and encourage counties and cities participating in use value taxation pursuant to Article 4 (§ 58.1-3229 et seq.) of Chapter 32 of Title 58.1.
