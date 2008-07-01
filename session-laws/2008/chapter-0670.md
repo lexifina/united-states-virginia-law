@@ -1,0 +1,3 @@
+# HB 979 TAG; eligibility for students attending Edward Via Virginia College of Osteopathic Medicine.
+
+1. § 1. Notwithstanding the provisions of §§ 23-38.12 and 23-38.15 of the Code of Virginia, students attending the Edward Via Virginia College of Osteopathic Medicine shall be eligible for the Tuition Assistance Grant Program, pursuant to Chapter 4.1 (§ 23-38.11 et seq.) of Title 23. No student who enrolled at Edward Via Virginia College of Osteopathic Medicine as a full-time student prior to the fall of 2009 and is attending the College shall be eligible for the Tuition Assistance Grant Program.
