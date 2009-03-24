@@ -1,0 +1,5 @@
+# Sec. 5-422. Notification concerning lost, stolen or dead dogs or cats; civil penalty.
+
+If an adopted dog or cat is lost or stolen or dies before the animal is sterilized and before the date by which the dog or cat is required to be sterilized, the new owner shall, within seven days of the animal’s disappearance or death, notify the bureau of animal control of the animal’s disappearance or death. Any person who violates this section shall be subject to a civil penalty not to exceed twenty-five dollars ($25.00).
+
+(Ord. No. 3072, 3-24-09)
