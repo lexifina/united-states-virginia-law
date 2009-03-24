@@ -1,0 +1,3 @@
+# Sec. 5-600. Established; purpose.
+
+There is hereby established as a sanctuary for the protection of all birds all of that area north and west of the trace of the line beginning at the intersection of North Landing Road and the Chesapeake-Virginia Beach City boundary line; thence northward along North Landing Road to Indian River Road; thence eastward along Indian River Road to New Bridge Road; thence north-eastward along New Bridge Road to Sandbridge Road, thence eastward along Sandbridge Road to its intersection with the Atlantic Ocean; and all land north of False Cape State Park and east of Shipps Bay and Hells Point Creek. (Ord. No. 3072, 3-24-09)
