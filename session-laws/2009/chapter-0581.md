@@ -1,0 +1,15 @@
+# SB 1550 Jordan Bridge; Chesapeake City Council to provide for emergency replacement thereof.
+
+1. § 1. The City Council of the City of Chesapeake shall have the sole authority to authorize the emergency disposition of the bridge, its approaches, and the right-of-way formerly known as the Jordan Bridge (across the Southern Branch of the Elizabeth River west of Interstate Route 464 in the City of Chesapeake), which was decommissioned and closed to public use on November 8, 2008, and the authority to authorize the construction of an emergency bridge replacement in the same general location.
+
+Such emergency bridge replacement shall not be subject to the provisions of Title 33.1 of the Code of Virginia or to Chapter 20 (§ 56-535 et seq.) or 22 (§ 56-556 et seq.) of Title 56 of the Code of Virginia, or Chapter 43 (§ 2.2-4300 et seq.) of Title 2.2 of the Code of Virginia, provided that such emergency replacement bridge is exclusively designed, constructed, maintained, operated, and owned by a private entity without the obligation of any federal, state, or local funds. Nothing in this act shall exempt the private entity designing, constructing, and owning the emergency replacement bridge from acquiring any and all state, federal, and local permits and satisfying all other conditions of law required for connections of the bridge, its approaches, and accesses with state, federal, and local streets and highways.
+
+Neither the City of Chesapeake nor the Commonwealth shall have any obligation regarding the financing of the bridge, its construction, or operation. A private entity meeting the requirements of this enactment shall have the authority to construct and operate the replacement bridge and impose and collect tolls for its use.
+
+Subject to applicable permit requirements other than those specified in Title 33.1 and Chapters 20 (§ 56-535 et seq.) and 22 (§ 56-556 et seq.) of Title 56, the private entity shall have the authority to cross any canal or navigable watercourse so long as the crossing does not unreasonably interfere with navigation and the use of the waterway.
+
+In operating the roadway crossing such emergency replacement bridge, the private entity may classify traffic according to reasonable categories for imposition and collection of tolls and set maximum and minimum vehicle speed limits that conform to state and local practices and either exclude undesirable vehicles or cargoes or materials from the use of the bridge and its approaches or establish commuter lanes for use during all or any part of a day and limit the use of such lanes to certain vehicles.
+
+The private entity shall have the exclusive right to enlarge the emergency replacement bridge at such time as traffic volumes require such enlargement, provided such enlargement occurs within the same general vicinity as the initially constructed emergency bridge replacement. All the foregoing provisions of this act shall apply to any such enlargement.
+
+2. That an emergency exists and the provisions of this act shall apply retroactively to January 1, 2009.
