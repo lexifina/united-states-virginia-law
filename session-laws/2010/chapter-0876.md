@@ -1,0 +1,63 @@
+# HB 655 Conflicts of Interests Act; revisions applicable to House and Senate Ethics Advisory Panels.
+
+1. That §§ 30-112 , 30-113 , 30-114 , 30-116 , and 30-118 of the Code of Virginia are amended and reenacted and that the Code of Virginia is amended by adding a section numbered 30-113.1 as follows:
+
+§ 30-112 . Senate and House Ethics Advisory Panels; membership; terms; quorum; compensation and expenses.
+
+A. The Senate Ethics Advisory Panel and the House Ethics Advisory Panel are established in the legislative branch of state government. The provisions of §§ 30-112 through 30-119 shall be applicable to each panel.
+
+B. The Senate Ethics Advisory Panel shall be composed of five nonlegislative citizen members: three of whom shall be former members of the Senate; and two of whom shall be citizens of the Commonwealth at large who have not previously held such office. All members of the Panel shall be citizens of the Commonwealth. No member shall engage in activities requiring him to register as a lobbyist under § 24.2-422 during his tenure on the Panel.
+
+The members shall be nominated by the Committee on Rules of the Senate and confirmed by the Senate. After initial appointments, all appointments shall be for terms of four years each except for unexpired terms. Nominations shall be made so as to assure bipartisan representation on the Panel.
+
+C. The House Ethics Advisory Panel shall be composed of five nonlegislative citizen members: one of whom shall be a retired justice or judge of a court of record; two of whom shall be former members of the House of Delegates; and two of whom shall be citizens of the Commonwealth at large, at least one of whom shall not have previously held such office. All members of the Panel shall be citizens of the Commonwealth. No member shall engage in activities requiring him to register as a lobbyist under § 24.2-422 during his tenure on the Panel.
+
+The members shall be nominated by the Speaker of the House of Delegates and confirmed by the House of Delegates. After initial appointments, all appointments shall be for terms of four years each except for unexpired terms. Nominations shall be made so as to assure bipartisan representation on the Panel.
+
+D. Each panel shall elect its own chairman and vice-chairman from among its membership.
+
+E. No member shall serve more than three successive four-year terms. Vacancies shall be filled only for the unexpired term. Vacancies shall be filled in the same manner as the original appointments. The remainder of any term to which a member is appointed to fill a vacancy shall not constitute a term in determining the member's eligibility for reappointment.
+
+F. Three members shall constitute a quorum on each panel. A vacancy shall not impair the right of the remaining members to exercise all powers of the Panel. Meetings of each panel shall be held at the call of the chairman or whenever the majority of the members so request.
+
+G. The members of each panel, while serving on the business of the Panel, are performing legislative duties and shall be entitled to the compensation and reimbursement of expenses to which members of the General Assembly are entitled when performing legislative duties pursuant to §§ 2.2-2813 , 2.2-2825 , and 30-19.12 . Funding for the cost of compensation and expenses of the members of the Senate Ethics Advisory Panel shall be provided by the Office of the Clerk of the Senate and the funding for the cost of compensation and expenses of the House Ethics Advisory Panel shall be provided by the Office of the Clerk of the House of Delegates.
+
+§ 30-113 . Powers and duties of Panel.
+
+The powers and duties of the Panel shall be applied and used only in relation to members of the respective house of the General Assembly for which it is created. In addition to the other powers and duties specified in this article the Panel has the power to organize and preserve statements and reports filed with the Panel for a period of five years from the date of receipt. At the end of the five-year period, these documents may be destroyed The Panel shall establish its rules of procedure, including rules for the conduct of open meetings and hearings .
+
+§ 30-113.1 . Records.
+
+If a complaint is dismissed during the preliminary investigation, such records shall remain confidential and be retained for a period of five years and then destroyed. Records related to a complaint that has proceeded to an inquiry beyond a preliminary investigation shall be made available to the public and retained in a manner prescribed by the Virginia Public Records Act (§ 42.1-76 et seq.).
+
+§ 30-114 . Filing of complaints; procedures; disposition.
+
+A. In response to the signed and sworn complaint of any citizen of the Commonwealth , which is subscribed by the maker as true under penalty of perjury, submitted to the Panel, the Panel shall inquire into any alleged violation of Articles 2 (§ 30-102 et seq.) through 5 (§ 30-102 et seq.) (§ 30-109 et seq.) of this chapter by any member of the respective house of the General Assembly in his current term or his immediate prior term. Complaints shall be filed with the Director of the Division of Legislative Services, who shall promptly (i) submit the complaint to the chairman of the appropriate Panel and (ii) forward a copy of the complaint to the legislator named in the complaint. The chairman shall promptly notify the Panel of the complaint. No complaint shall be filed with the Panel 60 or fewer days before a primary election or other nominating event or before a general election in which the cited legislator is running for office, and the Panel shall not accept or act on any complaint received during this period.
+
+The Panel may use the Director of the Division of Legislative Services, and such additional staff as he may assign, to assist the Panel during its preliminary investigation.
+
+B. The Panel shall determine, during its preliminary investigation, whether the facts stated in the complaint taken as true are sufficient to show a violation of Articles 2 (§ 30-102 et seq.) through 5 (§ 30-109 et seq.) of this chapter. If the facts, as stated in the complaint, fail to give rise to such a violation, then the Panel shall dismiss the complaint. If the facts, as stated in the complaint, give rise to such a violation, then the Panel shall request that the complainant appear and testify under oath as to the complaint and the allegations therein. After hearing the testimony and reviewing any other evidence provided by the complainant, the Panel shall dismiss the complaint if the Panel fails to find by a preponderance of the evidence that such violation has occurred. If the Panel finds otherwise, it shall proceed with the inquiry.
+
+C. If after such preliminary investigation as it may make , the Panel determines to proceed with an inquiry into the conduct of any legislator, the Panel (i) shall immediately notify in writing the individual who filed the complaint and the cited legislator as to the fact of the inquiry and the charges against him the legislator and (ii) shall schedule one or more hearings on the matter. The legislator shall have the right to present evidence, cross-examine witnesses, face and examine the accuser, and be represented by counsel at any hearings. In its discretion, the Panel may grant the legislator any other rights or privileges not specifically enumerated in this subsection , and, in addition, may hold hearings in closed session. However, the legislator whose conduct is under inquiry, by written request filed with the Panel, may require that all hearings before the Panel concerning the legislator be public . Once the Panel has determined to proceed with an inquiry, its meetings and hearings shall be open to the public .
+
+D. Once the Panel determines to proceed with an inquiry into the conduct of any legislator, the Panel shall complete its investigations and dispose of the matter as provided in § 30-116 notwithstanding the resignation of the legislator during the course of the Panel's proceedings.
+
+§ 30-116 . Disposition of cases.
+
+Within 120 days of the chairman's receiving a forwarding the signed and sworn complaint to the Panel , the Panel, or a majority of its members acting in its name, shall dispose of the matter in one of the following ways:
+
+1 . a . If the Panel determines in its preliminary investigation that the complaint is without merit, the Panel shall dismiss the complaint, so advise the complainant and legislator , and take no further action. In such case, the Panel shall retain its records and findings in confidence unless the legislator under inquiry requests in writing that the records and findings be made public.
+
+b. If the Panel determines in the course of its proceedings that the facts and evidence show that the complaint is without merit, the Panel shall dismiss the complaint, so advise the complainant and legislator, and report its action to the Clerk of the appropriate house, for the information of the House or Senate.
+
+2. If the Panel determines that there is a reasonable basis to conclude that the legislator has violated the provisions of this chapter but that the violation was not made knowingly, the Panel shall refer the matter by a written report setting forth its findings and the reasons therefor to the appropriate house of the General Assembly for appropriate action. All Panel reports, which are advisory only, shall be delivered to the Clerk of the appropriate house, who shall refer the report to the Committee on Privileges and Elections in accordance with the rules of the appropriate house. Said Committee shall in all cases report, after due hearings and consideration, its determination of the matter and its recommendations and reasons for its resolves to the appropriate house. If the Committee deems disciplinary action warranted, it shall report a resolution to express such action. The appropriate house as a whole shall then consider the resolution, and if it finds the legislator in violation of any provision of this chapter, it may by recorded vote take such disciplinary action as it deems warranted.
+
+3. If the Panel determines that there is a reasonable basis to conclude that the legislator knowingly violated any provision of Article 2 (§ 30-102 et seq.), 3 (§ 30-104 et seq.), 4 (§ 30-107 et seq.) or 5 (§ 30-109 et seq.) of this chapter, except § 30-108 or subsection C of § 30-110 , it shall refer the matter by a written report setting forth its findings and the reasons therefor to the Attorney General for such action he deems appropriate. The Panel shall also file its report with the Clerk of the appropriate house, who shall refer the report in accordance with the rules of his house. In the event the Attorney General determines not to prosecute the alleged violation, he shall notify the Clerk of the appropriate house of his determination and the Clerk shall send the report to the Committee on Privileges and Elections. The matter shall thereafter be handled in accordance with the provisions of subdivision 2.
+
+4. If the Panel determines that there is a reasonable basis to conclude that the legislator has violated § 30-108 or subsection C of § 30-110 , it shall refer the matter by a written report to the appropriate house pursuant to subdivision 2. As its first order of business other than organizational matters and committee work, the house in which the member sits shall immediately upon the convening of the next regular or special session take up and dispose of the matter by taking one or more of the following actions: (i) dismiss the complaint; (ii) sustain the complaint and reprimand the member; (iii) sustain the complaint, censure the member, and strip the member of his seniority; (iv) sustain the complaint and expel the member by a two-thirds vote of the elected members; (v) in the event the house finds a knowing violation, it may refer the matter to the Attorney General pursuant to subdivision 3.
+
+5. The Panel shall make public any report that it refers makes pursuant to the provisions of subdivision 1 b, 2, 3 or 4 on the date it refers its report.
+
+§ 30-118 . Staff for Panel.
+
+The Panel shall have the authority to may hire staff and outside counsel to assist the Panel and to conduct examinations of witnesses , subject to the approval of the President Pro Tempore of the Senate for the Senate Ethics Advisory Panel and subject to the approval of the Speaker of the House of Delegates for the House Ethics Advisory Panel. The Panel may have the Director of the Division of Legislative Services, and such additional staff as he may assign, assist the Panel during its preliminary investigation and during its proceedings.
