@@ -1,0 +1,13 @@
+# HB 1113 Abduction or pandering; forfeiture of vehicle when involving a minor.
+
+1. That § 19.2-386.16 of the Code of Virginia is amended and reenacted as follows:
+
+§ 19.2-386.16 . Forfeiture of motor vehicles used in commission of certain crimes.
+
+A. Any vehicle knowingly used by the owner thereof or used by another with his knowledge of and during the commission of, or in an attempt to commit, a second or subsequent offense of §§ 18.2-346 , 18.2-347 , 18.2-348 , 18.2-349 , 18.2-355 , 18.2-356 or § 18.2-357 or of a similar ordinance of any county, city or town or knowingly used for the transportation of any stolen goods, chattels or other property, when the value of such stolen goods, chattels or other property is $200 or more, or any stolen property obtained as a result of a robbery, without regard to the value of the property, shall be forfeited to the Commonwealth. The vehicle shall be seized by any law-enforcement officer arresting the operator of such vehicle for the criminal offense, and delivered to the sheriff of the county or city in which the offense occurred. The officer shall take a receipt therefor.
+
+B. Any vehicle knowingly used by the owner thereof or used by another with his knowledge of and during the commission of, or in an attempt to commit, a felony violation of (i) Article 3, Chapter 4 of Title 18.2 (§§ 18.2-47 et seq.), or (ii) § 18.2-357 where the prostitute is a minor, shall be forfeited to the Commonwealth. The vehicle shall be seized by any law-enforcement officer arresting the operator of such vehicle for the criminal offense, and delivered to the sheriff of the county or city in which the offense occurred. The officer shall take a receipt therefor.
+
+C. Forfeiture of such vehicle shall be enforced as is provided in §§ 4.1-339 through 4.1-348 as to vehicles used for the transportation of illegally acquired alcoholic beverages, and the provisions of §§ 4.1-339 through 4.1-348 shall apply, mutatis mutandis, to proceedings for the enforcement of such forfeiture except that venue for the forfeiture proceeding shall be in the county or city in which the offense occurred.
+
+D. The agency seizing the motor vehicle or other conveyance shall, for such period of time as the court prescribes, be permitted the use and operation of the motor vehicle or other conveyance, after court forfeiture, for the investigation of crimes against the Commonwealth by the agency seizing the motor vehicle or other conveyance. The agency using or operating each motor vehicle shall have insurance on each vehicle used or operated for liability and property damage.
