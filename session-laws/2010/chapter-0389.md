@@ -1,0 +1,13 @@
+# SB 529 Sexually violent predators; evaluation determining whether a prisoner meets definition thereof.
+
+1. That § 37.2-903 of the Code of Virginia is amended and reenacted as follows:
+
+§ 37.2-903 . Database of prisoners convicted of sexually violent offenses; maintained by Department of Corrections; notice of pending release to CRC.
+
+A. The Director shall establish and maintain a database of each prisoner in his custody who is (i) incarcerated for a sexually violent offense or (ii) serving or will serve concurrent or consecutive time for another offense in addition to time for a sexually violent offense. The database shall include the following information regarding each prisoner: (a) the prisoner's criminal record and (b) the prisoner's sentences and scheduled date of release. A prisoner who is serving or will serve concurrent or consecutive time for other offenses in addition to his time for a sexually violent offense, shall remain in the database until such time as he is released from the custody or supervision of the Department of Corrections or Virginia Parole Board for all of his charges. Prior to the initial assessment of a prisoner under subsection C, the Director shall order a national criminal history records check to be conducted on the prisoner.
+
+B. Each month, the Director shall review the database and identify all such prisoners who are scheduled for release from prison within 10 months from the date of such review who receive a score of five or more on the Static-99 or a similar score on a comparable, scientifically validated instrument designated by the Commissioner, or a score of four on the Static-99 or a similar score on a comparable, scientifically validated instrument if the sexually violent offense mandating the prisoner's evaluation under this section was a violation of § 18.2-67.3 where the victim was under the age of 13 and suffered physical bodily injury and any of the following where the victim was under the age of 13: § 18.2-61 , 18.2-67.1 , or 18.2-67.2 .
+
+C. If the Director and the Commissioner agree that no specific scientifically validated instrument exists to measure the risk assessment of a prisoner, the prisoner may instead be evaluated screened by a licensed psychiatrist or , licensed clinical psychologist , or a licensed mental health professional certified by the Board of Psychology as a sex offender treatment provider pursuant to § 54.1-3600 for an initial determination of whether or not the prisoner may meet the definition of a sexually violent predator.
+
+D. Upon the identification of such prisoners, the Director shall forward their names, their scheduled dates of release, and copies of their files to the CRC for assessment.
