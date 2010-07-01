@@ -1,0 +1,35 @@
+# HB 710 Health care data and reporting; increase awareness thereof through nonprofit organization websites.
+
+1. That §§ 32.1-276.2 and 32.1-276.4 of the Code of Virginia are amended and reenacted as follows:
+
+§ 32.1-276.2 . Health care data reporting; purpose.
+
+The General Assembly finds that the establishment of effective health care data analysis and reporting initiatives is essential to the improvement of improving the quality and cost of health care , fostering competition among health care providers, and increasing consumer choice with regard to health care services in the Commonwealth, and that accurate and valuable health care data can best be identified by representatives of state government and the consumer, hospital, nursing home, physician, insurance, and business communities. For this reason, the State Board of Health and the State Health Commissioner, assisted by the State Department of Health, shall administer the health care data reporting initiatives established by this chapter.
+
+§ 32.1-276.4 . Agreements for certain data services.
+
+A. The Commissioner shall negotiate and enter into contracts or agreements with a nonprofit organization for the compilation, storage, analysis, and evaluation of data submitted by health care providers pursuant to this chapter and for the development and administration of a methodology for the measurement and review of the efficiency and productivity of health care providers. Such nonprofit organization shall be governed by a board of directors composed of representatives of state government, including the Commissioner, and the consumer, health care provider, and business communities. Of the health care provider representatives, there shall be an equal number of hospital, nursing home, physician and health plan representatives. The articles of incorporation of such nonprofit organization shall require the nomination of such board members by organizations and associations representing those categories of persons specified for representation on the board of directors.
+
+B. In addition to providing for the compilation, storage, analysis, and evaluation services described in subsection A, any contract or agreement with a nonprofit, tax-exempt health data organization made pursuant to this section shall require the board of directors of such organization to:
+
+1. Develop and disseminate other health care cost and quality information designed to assist businesses and consumers in purchasing health care and long-term care services;
+
+2. Prepare and make public summaries, compilations, or other supplementary reports based on the data provided by health care providers pursuant to this chapter;
+
+3. Collect, compile, and publish Health Employer Data and Information Set (HEDIS) information or reports or other quality of care or performance information sets approved by the Board, pursuant to § 32.1-276.5 , and submitted by health maintenance organizations or other health care plans;
+
+4. Jointly determine with the Board of Medicine any data concerning safety services and quality health care services rendered by physicians to Medicaid recipients that should be identified, collected, and disseminated. The board of directors shall further determine jointly with the Board of Medicine the costs of requiring physicians to identify, submit, or collect such information and identify sufficient funding sources to appropriate to physicians for the collection of the same. No physician shall be required to collect or submit safety and quality of health care services information that is already identified, collected, or submitted under this chapter; or for which funds for collection are not appropriated;
+
+5. Maintain the confidentiality of data as set forth in § 32.1-276.9 ;
+
+6. Submit a report to the Board, the Governor, and the General Assembly no later than October 1 of each year for the preceding fiscal year. Such report shall include a certified audit and provide information on the accomplishments, priorities, and current and planned activities of the nonprofit organization;
+
+7. Submit, as appropriate, strategic plans to the Board, the Governor, and the General Assembly recommending specific data projects to be undertaken and specifying data elements that will be required from health care providers. In developing strategic plans, the nonprofit organization shall incorporate similar activities of other public and private entities to maximize the quality of data projects and to minimize the cost and duplication of data projects. In its strategic plans, the nonprofit organization shall also evaluate the continued need for and efficacy of current data initiatives, including the use of patient level data for public health purposes. The nonprofit organization shall submit the first such strategic plan to the Board, the Governor, and the General Assembly by October 1, 1996. Such initial plan shall include recommendations for measuring quality of care for all health care providers and for funding all data projects undertaken pursuant to this chapter. The approval of the General Assembly shall be required prior to the implementation of any recommendations set forth in a strategic plan submitted pursuant to this section;
+
+8. Competitively bid or competitively negotiate all aspects of all data projects, if feasible.
+
+C. The Department shall take steps to increase public awareness of the data and information available through the nonprofit organization's website and how consumers can use the data and information when making decisions about health care providers and services.
+
+D. Except as provided in subdivision A 2 of § 2.2-4345 , the provisions of the Virginia Public Procurement Act (§ 2.2-4300 et seq.) shall not apply to the activities of the Commissioner authorized by this section. Funding for services provided pursuant to any such contract or agreement shall come from general appropriations and from fees determined pursuant to § 32.1-276.8 .
+
+2. That the Department prominently display a link to the website developed and maintained by the nonprofit organization, information about accessing and searching data available through the nonprofit organization's website, and information about how consumers can use data available through the nonprofit organization's website to evaluate and make decisions about health care providers and services on the Department's website.
