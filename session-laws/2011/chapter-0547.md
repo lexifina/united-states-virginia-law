@@ -1,0 +1,3 @@
+# SB 1458 Claims; Richard Hitt and Charles P. Jarrett.
+
+1. § 1. Upon execution of a release of all claims each may have against the Commonwealth or any agency, instrumentality, officer, employee, or political subdivision in connection with the aforesaid occurrences, and notwithstanding any other provision of law, the Virginia Retirement System is authorized to pay the allowance described in subsection B of § 51.1-206 of the Code of Virginia (i) to Richard Hitt effective with his revised retirement date of February 1, 2011, and (ii) to Charles P. Jarrett effective with his retirement date of December 1, 2010.
