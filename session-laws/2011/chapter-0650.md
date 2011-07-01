@@ -1,0 +1,31 @@
+# SB 1437 Motor vehicle dealers, etc.; burden of proof of evidence in hearings before DMV Commissioner.
+
+1. That § 46.2-1573 of the Code of Virginia is amended and reenacted as follows:
+
+§ 46.2-1573 . Hearings and other remedies; civil penalties.
+
+A. In every case of a hearing before the Commissioner authorized under this article, the Commissioner shall give reasonable notice of each hearing to all interested parties, and the Commissioner's decision shall be binding on the parties, subject to the rights of judicial review and appeal as provided in Chapter 40 (§ 2.2-4000 et seq.) of Title 2.2. In every case of a hearing before the Commissioner authorized under this article based on a request or petition of a motor vehicle dealer, the manufacturer, factory branch, distributor, or distributor branch shall have the burden of proving by a preponderance of the evidence that the manufacturer, factory branch, distributor, or distributor branch has good cause to take the action or actions for which the dealer has filed the petition for a hearing or that such actions are reasonable if required under the relevant provision.
+
+B. The hearing process before the Commissioner under this article shall commence within 90 days of the request for a hearing by prehearing conference between the hearing officer and the parties in person, by telephone, or by other electronic means designated by the Commissioner. The hearing officer will set the hearing on a date or dates consistent with the rights of due process of the parties. The Commissioner's decision shall be rendered within 60 days from the receipt of the hearing officer's recommendation. Hearings authorized under this article shall be presided over by a hearing officer selected from a list prepared by the Executive Secretary of the Supreme Court of Virginia within 60 days following the request for a hearing. On request of the Commissioner, the Executive Secretary will name a hearing officer from the list, selected on a rotation system administered by the Executive Secretary. The hearing officer shall provide recommendations to the Commissioner within ninety 90 days of the conclusion of the hearing.
+
+C. Notwithstanding any contrary provision of this article, the Commissioner shall initiate investigations, conduct hearings, and determine the rights of parties under this article whenever he is provided information by the Motor Vehicle Dealer Board or any other person indicating a possible violation of any provision of this article.
+
+D. For purposes of any matter brought to the Commissioner under subdivisions 3, 4, 5, 6 and 7b of § 46.2-1569 with respect to which the Commissioner is to determine whether there is good cause for a proposed action or whether it would be unreasonable under the circumstances, the Commissioner shall consider:
+
+1. The volume of the affected dealer's business in the relevant market area;
+
+2. The nature and extent of the dealer's investment in its business;
+
+3. The adequacy of the dealer's capitalization to the franchisor's standards and the adequacy of the dealer's facilities, equipment, parts, supplies, and personnel;
+
+4. The effect of the proposed action on the community;
+
+5. The extent and quality of the dealer's service under motor vehicle warranties;
+
+6. The dealer's performance under the terms of its franchise;
+
+7. Other economic and geographical factors reasonably associated with the proposed action; and
+
+8. The recommendations, if any, from a three-member panel composed of members of the Board who are franchised dealers not of the same line-make involved in the hearing and who are appointed to the panel by the Commissioner.
+
+E. An interested party in a hearing held pursuant to subsection A of this section shall comply with the effective date of compliance established by the Commissioner in his decision in such hearing, unless a stay or extension of such date is granted by the Commissioner or the Commissioner's decision is under judicial review and appeal as provided in subsection A of this section. If, after notice to such interested party and an opportunity to comment, the Commissioner finds an interested party has not complied with his decision by the designated date of compliance, unless a stay or extension of such date has been granted by the Commissioner or the Commissioner's decision is under judicial review and appeal, the Commissioner may assess such interested party a civil penalty not to exceed $1,000 per day of noncompliance. Civil penalties collected under this subsection shall be deposited into the Transportation Trust Fund.
