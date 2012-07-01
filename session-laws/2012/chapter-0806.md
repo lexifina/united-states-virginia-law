@@ -1,0 +1,11 @@
+# SB 22 Real estate tax; exemption for disabled veterans.
+
+1. That § 58.1-3219.5 of the Code of Virginia is amended and reenacted as follows:
+
+§ 58.1-3219.5 . Exemption from taxes on property for disabled veterans.
+
+A. Pursuant to Article X, Section 6-A of the Constitution of Virginia, and for tax years beginning on or after January 1, 2011, the General Assembly hereby exempts from taxation the real property, including the joint real property of husband and wife, of any veteran who has been rated by the U.S. Department of Veterans Affairs or its successor agency pursuant to federal law to have a 100 percent service-connected, permanent, and total disability, and who occupies the real property as his principal place of residence. If the veteran's disability rating occurs after January 1, 2011, and he has a qualified primary residence on the date of the rating, then the exemption for him under this section begins on the date of such rating. However, no county, city, or town shall be liable for any interest on any refund due to the veteran for taxes paid prior to the veteran's filing of the affidavit or written statement required by § 58.1-3219.6 . If the qualified veteran acquires the property after January 1, 2011, then the exemption shall begin on the date of acquisition, and the previous owner may be entitled to a refund for a pro rata portion of real property taxes paid pursuant to § 58.1-3360 .
+
+B. The surviving spouse of a veteran eligible for the exemption set forth in this article shall also qualify for the exemption, so long as the death of the veteran occurs on or after January 1, 2011, the surviving spouse does not remarry, and the surviving spouse continues to occupy the real property as his principal place of residence.
+
+C. A county, city, or town shall provide for the exemption from real property taxes the qualifying dwelling pursuant to this section, and shall provide for the exemption from real property taxes the land, not exceeding one acre, upon which it is situated. However, if a county, city, or town provides for an exemption from or deferral of real property taxes of more than one acre of land pursuant to Article 2 (§ 58.1-3210 et seq.) of this chapter, then the county, city, or town shall also provide an exemption for the same number of acres pursuant to this section.
