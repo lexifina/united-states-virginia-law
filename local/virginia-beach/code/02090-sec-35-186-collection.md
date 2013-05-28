@@ -1,0 +1,5 @@
+# Sec. 35-186. Collection.
+
+Every person receiving any payment, or any type of compensation other than cash, for any admission, participation in any sport or refreshments, service or merchandise, on which a tax is levied under this article, shall be responsible for collecting the amount of tax imposed by this article from the person making the payment at the time of the payment or compensation for such admission, participation or purchase, and shall be responsible for the payment of such tax if he or she fails to collect same. If tickets or cards of admission are issued, the tax shall be collected at the time for the issuance of such tickets or cards. The taxes required to be collected under this section shall be deemed to be held in trust by the person required to collect the same until remitted as provided in this article. The operator of the "place of amusement" shall be ultimately responsibility for the collection of the tax required by this section and the commissioner of the revenue shall assess such persons or businesses accordingly.
+
+(Code 1965, § 33-61; Ord. No. 2556, 7-13-99; Ord. No. 2622, 3-13-01; Ord. No. 3288, § 1, 5-28-13)
