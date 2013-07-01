@@ -1,0 +1,5 @@
+# SB 1132 Claims; Bennett Barbour's estate.
+
+1. § 1. That, notwithstanding the provisions of Article 18.2 (§ 8.01-195.10 et seq.) of Chapter 3 of Title 8.01 of the Code of Virginia and because Mr. Barbour was alive at the time a claim on his behalf was introduced into the 2013 Session of the General Assembly, there is hereby appropriated from the general fund of the state treasury the sum of $162,527 to be paid to the estate of Mr. Bennett Barbour (Mr. Barbour) upon execution of a release by the personal representative of Mr. Barbour's estate from any present or future claims Mr. Barbour or his estate may have against the Commonwealth or any agency, instrumentality, office, employee, or political subdivision thereof and any legal counsel appointed pursuant to § 19.2-159 of the Code of Virginia.
+
+The compensation, subject to the execution of the release described herein, shall be paid as a lump sum of $162,527 to the estate of Mr. Barbour by check issued by the State Treasurer on warrant of the Comptroller within 60 days immediately following the execution of such release.
