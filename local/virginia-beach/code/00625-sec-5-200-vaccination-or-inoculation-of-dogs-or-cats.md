@@ -1,0 +1,10 @@
+# Sec. 5-200. Vaccination or inoculation of dogs or cats.
+
+(a) It shall be unlawful for any person to own, keep, hold or harbor any dog or cat over the age of four (4) months within the city, unless such dog or cat is currently vaccinated with a rabies vaccine, licensed by the United States Department of Agriculture for use in that species. If, however, the requirement of vaccination or inoculation threatens the physical well-being of such dog or cat, the owner of such dog or cat shall have a certificate signed by a licensed veterinarian certifying the same and the owner shall keep such dog or cat in quarantine until the same is inoculated or vaccinated.
+
+(b) Any person transporting a dog or cat into the city from some other jurisdiction shall comply with this section within thirty (30) days from the day he brings such dog or cat into the city, if such dog or cat is to be kept in the city more than thirty (30) days.
+
+(c) The vaccination or inoculation required by this section shall be administered by or under the supervision of a licensed veterinarian. When so administered, the veterinarian shall issue to the owner of the dog or cat a tag and a certificate of rabies inoculation or vaccination, properly executed and signed by the veterinarian, certifying that the dog or cat in question has been inoculated or vaccinated in accordance with the provisions of this section. Such tag shall be firmly attached to the dog’s or cat’s collar and shall be worn at times when the dog or cat is not on the property of the owner or custodian of the dog or cat. The owner or custodian of the dog or
+cat shall furnish, within a reasonable period of time, upon request of any animal control officer, law enforcement officer or official of the department of health, the certificate of vaccination for such dog or cat.
+
+(d) City council authorizes a rabies clinic to be conducted at least once every two (2) years, and the animal control division shall ensure that the clinic is conducted in conformance with the requirements of Code of Virginia § 3.2-6521. (Ord. No. 3072, 3-24-09; Ord. No. 3292, 6-11-13, eff. 7-1-13)
