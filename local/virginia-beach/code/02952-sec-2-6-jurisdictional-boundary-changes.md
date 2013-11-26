@@ -1,0 +1,8 @@
+# Sec. 2.6. Jurisdictional boundary changes.
+
+A. The city floodplain ordinance in effect on the date of annexation shall remain in effect and shall be enforced by the municipality for all annexed areas. The city shall pass a resolution acknowledging and accepting responsibility for enforcing floodplain ordinance standards prior to annexation of any area containing identified flood hazards. If the FIRM for any annexed area includes SFHAs that have flood zones with regulatory requirements that are not set forth in this ordinance, the city shall prepare amendments to this ordinance to adopt the FIRM and appropriate requirements, and submit the amendments to the city council for adoption; such adoption shall take place at the same time as or prior to the date of annexation and a copy of the amended ordinance shall be provided to the department of conservation and recreation (division of dam safety and floodplain management) and FEMA.
+
+B. In accordance with the Code of Federal Regulations, Title 44 Subpart (B) Section 59.22(a)(9)(v), all NFIP participating communities shall notify FEMA and, optionally, the department of conservation and recreation in writing whenever the boundaries of the community have been modified by annexation or the community has otherwise assumed or no longer has authority to adopt and enforce floodplain management regulations for a particular area.
+$\S 2.6$
+
+C. So that all FIRMs accurately represent the community's boundaries, a copy of a map of the community suitable for reproduction, clearly delineating the new corporate limits or new area for which the community has assumed or relinquished floodplain management regulatory authority shall be included with the notification. (Ord. No. 3309, 11-26-13)
