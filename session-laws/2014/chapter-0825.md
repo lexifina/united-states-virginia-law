@@ -1,0 +1,5 @@
+# SB 657 Alternative onsite sewage system installers; extension of certain interim licenses.
+
+1. § 1. That the Board for Waterworks and Wastewater Works Operators and Onsite Sewage System Professionals shall extend one time and deem to be valid an interim license as an alternative onsite sewage system installer issued in accordance with regulations of the Board to any person who holds a valid interim license at such time as such person applies to take the examination required for issuance of an alternative onsite sewage system installer license in accordance with the requirements of § 54.1-2301 , as it is currently effective and as it shall become effective, of the Code of Virginia and regulations of the Board. An interim license extended in accordance with the provisions of this act shall be valid until such time as the licensee receives a passing score on the examination required for issuance of a license or for a period of six months, whichever occurs sooner.
+
+2. That an emergency exists and this act is in force from its passage.
