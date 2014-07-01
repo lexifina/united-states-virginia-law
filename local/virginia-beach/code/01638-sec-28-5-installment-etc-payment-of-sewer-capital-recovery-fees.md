@@ -1,0 +1,7 @@
+# Sec. 28-5. Installment, etc., payment of sewer capital recovery fees.
+
+(a) The director of public utilities is hereby authorized to accept, on behalf of the city, promissory notes for the payment of the sewer capital recovery fees due under this article, for single-family residences and duplexes. The terms of each such note shall be all tap and cleanout fees, given as a down payment, with the full sewer capital recovery fee to be paid within four (4) years. Installation payments must be made at least annually in four (4) installments during the four-year period, but may be made more frequently if agreed to by the owner and the director of public utilities. Interest shall be charged at a rate equal to the Prime Rate for U.S. Banks, as published in the Wall Street Journal, when the installment contract is executed, plus three (3) percentage points, not to exceed twelve (12) percent per annum.
+
+(b) When a hardship exists, the director of public utilities may allow the down payment prescribed in subsection (a) to be paid by installments over a one-year period; or, if the property is being offered for sale, the director of public utilities may enter into an agreement on behalf of the city whereby all fees shall be paid from the proceeds of the sale or within ninety (90) days of the date of the agreement, whichever shall be the sooner.
+
+(Code 1965, 29-3; Ord. No. 1020, 1-4-80; Ord. No. 1035, 4-4-80; Ord. No. 1209, 8-3-81; Ord. No. 1712, 7-6-87; Ord. No. 2184, 10-13-92; Ord. No 2485, 4-28-98; Ord. No. 2501, 8-4-98; Ord. No. 3346, 5-13-14, eff. 7-1-14)
