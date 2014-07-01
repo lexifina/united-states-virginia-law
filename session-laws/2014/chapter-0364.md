@@ -1,0 +1,3 @@
+# SB 261 DBHDS; qualifications of individuals performing certain evaluations.
+
+1. § 1. That the Department of Behavioral Health and Developmental Services shall review requirements related to qualifications, training, and oversight of individuals designated by community services boards to perform evaluations of individuals taken into custody pursuant to an emergency custody order and to make recommendations for increasing such qualifications, training, and oversight, in order to protect the safety and well-being of individuals who are subject to emergency custody orders and the public. The Department shall report its findings to the Governor and the General Assembly by December 1, 2014.
