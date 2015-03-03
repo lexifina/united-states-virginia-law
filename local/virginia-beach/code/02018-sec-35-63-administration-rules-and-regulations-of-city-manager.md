@@ -1,0 +1,5 @@
+# Sec. 35-63. Administration; rules and regulations of city manager.
+
+The exemption or freeze provided for in this division shall be administered by the city manager according to the general provisions contained in this division. The city manager is hereby authorized and empowered to prescribe, adopt and enforce such rules and regulations, including the requirement of answers under oath, as may be reasonably necessary to determine qualifications for the exemption or freeze provided for in this division. The city manager may require the production of certified tax returns, appraisal reports and other certifications to establish income, financial worth or disability. The city manager has designated the commissioner of the revenue as his agent for purposes of the administration of the exemption or freeze program, and the commissioner of the revenue shall have all of the duties and functions provided herein to the city manager.
+
+(Code 1965, § 33-2.1[b]; Ord. No. 1121, 11-24-80; Ord. No. 1274, 5-14-82; Ord. No. 1424, 12-12-83; Ord. No. 3254, § 2, 8-14-12; Ord. No. 3396, § 1, 3-3-15)
