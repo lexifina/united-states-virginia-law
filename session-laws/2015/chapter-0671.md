@@ -1,0 +1,3 @@
+# SB 1036 Dependents of active duty military members; DMAS shall amend waiver eligibility criteria.
+
+1. § 1. That the Department of Medical Assistance Services shall amend eligibility criteria for waivers supporting individuals with intellectual and developmental disabilities to allow the dependent of an active duty member of the military who was added to the waiting list for services through such waivers while he was a resident of the Commonwealth to maintain his position on the waiting list following a transfer of the active duty military member to an assignment outside of the Commonwealth, so long as the active duty military member maintains the Commonwealth as his legal residence to which he intends to return following completion of military service.
