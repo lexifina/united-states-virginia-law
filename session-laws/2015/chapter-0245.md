@@ -1,0 +1,5 @@
+# SB 979 License plates, special; issuance for recipients of Legion of Merit Medal.
+
+1. § 1. Special license plates for recipients of the Legion of Merit Medal; fees.
+
+On receipt of an application and written evidence that the applicant has been awarded a Legion of Merit Medal, the Commissioner of the Department of Motor Vehicles shall issue to the applicant special license plates for recipients of the Legion of Merit Medal. For each set of license plates issued to recipients of a Legion of Merit Medal, the Commissioner shall charge a one-time fee of $10 at the time the plates are issued in addition to the prescribed fee for state license plates. Such license plates shall not be subject to the provisions of subdivision B 1 or B 2 of § 46.2-725 of the Code of Virginia. The design of license plates issued to persons who have been awarded this decoration may vary to reflect the degree of such decoration. Surviving spouses of persons eligible to receive special license plates for recipients of the Legion of Merit Medal who have not remarried may also be issued such license plates.
