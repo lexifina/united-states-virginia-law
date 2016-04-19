@@ -1,0 +1,7 @@
+# Sec. 3-1. Definition of "sign".
+
+The word "sign," as used in this chapter, shall mean any structure, display, device or other object or thing, visible from any public street or right-of-way, any area open to use by the general public, or any navigable body of water, including, but not limited to, any word, letter, series of words or letters, painting, mural, logo, insignia, emblem, service mark or other graphic or pictorial representation, which that: (i) identifies or advertises, or directs or attracts attention to, any product, merchandise, service, business or establishment, (ii) or which suggests the identity or nature of any business or establishment, (iii) or which invites or proposes a commercial transaction, or (iv) communicates a message of a noncommercial nature. The term does not include architectural elements incorporated into the style or function of a building, numerals signifying a property address, or names of buildings, dates of erection, monumental citations, commemorative tablets and the like when carved into stone, concrete or similar material or made of bronze, aluminum or other permanent type construction and made an integral part of the structure.
+
+(Ord. No. 3443, 4-19-16)
+
+*Editor’s note—Ord. No. 3443, adopted April 19, 2016, amended § 3-1 in its entirety to read as herein set out. Former § 3-1, pertained to definition of "billboard". See Code Comparative Table for complete derivation.*
