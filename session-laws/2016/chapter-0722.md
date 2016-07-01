@@ -1,0 +1,9 @@
+# HB 700 Claims; Michael Kenneth McAlister.
+
+1. § 1. That there is hereby appropriated from the general fund of the state treasury the sum of $1,268,694 for the relief of Mr. McAlister, to be paid by check issued by the State Treasurer on warrant of the Comptroller upon execution of a release of any present or future claims Mr. McAlister may have against (i) the Commonwealth or any agency, instrumentality, officer, employee, or political subdivision thereof, (ii) any legal counsel appointed pursuant to § 19.2-159 of the Code of Virginia, and (iii) all other parties of interest in connection with the aforesaid occurrence.
+
+The compensation, subject to the execution of the release described herein, shall be paid as follows: (a) an initial lump sum of $253,740 to be paid to Mr. McAlister by check issued by the State Treasurer on warrant of the Comptroller within 60 days immediately following the execution of such release and (b) the sum of $1,014,954 to purchase an annuity no later than September 30, 2016, for the primary benefit of Mr. McAlister, the terms of such annuity structured in Mr. McAlister's best interests based on consultation among Mr. McAlister or his representatives, the State Treasurer, and other necessary parties.
+
+The State Treasurer shall purchase the annuity at the lowest cost available from any A+ rated company authorized to sell annuities in the Commonwealth, including any A+ rated company from which the State Lottery Department may purchase an annuity. The annuity shall provide that it shall not be sold, discounted, or used as securitization for loans and mortgages. The annuity shall, however, contain beneficiary provisions providing for the annuity's continued disbursement in the event of Mr. McAlister's death.
+
+2. That the provisions of § 8.01-195.12 of the Code of Virginia shall apply to any compensation awarded under this act.
