@@ -1,0 +1,15 @@
+# SB 1501 Physical evidence recovery kit; victim's right to notification of scientific analysis information.
+
+1. That § 19.2-11.11 of the Code of Virginia is amended and reenacted as follows:
+
+§ 19.2-11.11 . Victim's right to notification of scientific analysis information.
+
+A. In addition to the rights provided under Chapter 1.1 (§ 19.2-11.01 et seq.), a victim of sexual assault, a parent or guardian of a victim of a sexual assault who was a minor at the time of the offense, or a close relative the next of kin of a deceased victim of sexual assault shall have the right to request and receive information from the law-enforcement agency regarding (i) the submission of any physical evidence recovery kit for forensic analysis that was collected from the victim during the investigation of the offense; (ii) the status of any analysis being performed on any evidence that was collected during the investigation of the offense; and (iii) the results of any analysis, unless disclosing this information would interfere with the investigation or prosecution of the offense, in which case the victim, parent, guardian, or relative next of kin shall be informed of the estimated date on which the information may be disclosed, if known.
+
+B. In the case of a physical evidence recovery kit that was received by a law-enforcement agency prior to July 1, 2016, and that has subsequently been submitted for analysis, the victim, a parent or guardian of a minor victim, or the next of kin of a deceased victim shall be notified by the law-enforcement agency of the completion of the analysis and shall, upon request, receive information from the law-enforcement agency regarding the results of any analysis, unless disclosing this information would interfere with the investigation or prosecution of the offense, in which case the victim, parent, guardian, or next of kin shall be informed of the estimated date on which the information may be disclosed, if known. A good faith attempt to locate the victim, a parent or guardian of a minor victim, or the next of kin of a deceased victim shall be made if a current address for the victim, a parent or guardian of a minor victim, or the next of kin of a deceased victim is unavailable.
+
+C. The victim, parent, guardian, or relative next of kin who requests to be notified under subsection A must shall provide a current address and telephone number to the attorney for the Commonwealth and to the law-enforcement agency that is investigating the offense and keep such information updated.
+
+The victim, parent, guardian, or next of kin who requests to be notified under subsection B may provide a current address and telephone number to the attorney for the Commonwealth and to the law-enforcement agency that is investigating the offense and keep such information updated.
+
+D. Nothing contained in this section shall require a law-enforcement agency to disclose any information regarding the results of any analysis to a parent or guardian of a minor victim or to the next of kin of a deceased victim if such parent, guardian, or next of kin is the alleged perpetrator of the offense.
