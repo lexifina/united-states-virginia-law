@@ -1,0 +1,3 @@
+# HB 1451 Social Services, Department of; survey for children aging out of foster care.
+
+1. § 1. That the Department of Social Services shall, in coordination with the Commission on Youth, develop a process and standardized survey to gather feedback from children aging out of foster care. The survey shall include requests for information regarding the child's experience with and opinion of the Commonwealth's foster care services, recommendations for improvement of such services, the amount of time the child spent in the foster care system, and any other information deemed relevant by the Department of Social Services or the Commission on Youth.
