@@ -1,0 +1,3 @@
+# HB 1534 Radon; VDH shall review consumer complaints regarding testing and mitigation.
+
+1. § 1. That the Department of Health shall review consumer complaints regarding radon testing and mitigation received since 2013 and the current certification requirements for individuals performing radon testing and mitigation and shall determine the benefits of any additional oversight for individuals performing radon testing and mitigation. The Department of Health shall report its findings and any recommendations to the House Committee on Health, Welfare and Institutions and the Senate Committee on Education and Health by December 1, 2018.
