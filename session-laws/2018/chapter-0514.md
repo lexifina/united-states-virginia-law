@@ -1,0 +1,3 @@
+# SB 605 School boards, local, etc.; prohibits assisting person for new job if engaged in misconduct w/minor.
+
+1. § 1. The Department of Education and local school boards shall adopt policies to implement the provisions of 20 U.S.C. § 7926 that prohibit any local school board or any individual who is an employee, contractor, or agent of a local school board from assisting an employee, contractor, or agent of such local school board in obtaining a new job if such local school board or individual knows or has probable cause to believe that the employee, contractor, or agent engaged in sexual misconduct regarding a minor or student in violation of law.
