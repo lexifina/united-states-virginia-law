@@ -1,0 +1,11 @@
+# HB 1010 Relief; Davis, Robert Paul.
+
+1. § 1. That there is hereby appropriated from the general fund of the state treasury the sum of $582,313 for the relief of Robert Davis, to be paid by check issued by the State Treasurer on warrant of the Comptroller upon execution of a release of any present or future claims Robert Davis may have against (i) the Commonwealth or any agency, instrumentality, officer, employee, or political subdivision thereof, (ii) any legal counsel appointed pursuant to § 19.2-159 of the Code of Virginia, and (iii) all other parties of interest in connection with the aforesaid occurrence.
+
+The compensation, subject to the execution of the release described herein, shall be paid as follows: (a) an initial lump sum of $116,463 to be paid to Robert Davis by check issued by the State Treasurer on warrant of the Comptroller within 60 days immediately following the execution of such release and (b) the sum of $465,850 to purchase an annuity no later than September 30, 2018, for the primary benefit of Robert Davis, the terms of such annuity structured in Robert Davis's best interests based on consultation with Robert Davis or his representatives, the State Treasurer, and other necessary parties.
+
+The State Treasurer shall purchase the annuity at the lowest cost available from any A+ rated company authorized to sell annuities in the Commonwealth, including any A+ rated company from which the State Lottery Department may purchase an annuity. The annuity shall provide that it shall not be sold, discounted, or used as securitization for loans and mortgages. The annuity shall, however, contain beneficiary provisions providing for the annuity's continued disbursement in the event of Robert Davis's death.
+
+§ 2. That Robert Davis shall be entitled to receive career and technical training within the Virginia Community College System free of tuition charges, up to a maximum of $10,000. The cost for the tuition benefit shall be paid by the community college at which the career or technical training is provided. The tuition benefit provided by this section shall expire on January 1, 2023.
+
+2. That the provisions of § 8.01-195.12 of the Code of Virginia shall apply to any compensation awarded under this act.
