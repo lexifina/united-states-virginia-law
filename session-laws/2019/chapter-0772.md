@@ -1,0 +1,3 @@
+# SB 1746 Education, Department of; schools to partner with National Math and Science Initiative.
+
+1. § 1. The Department of Education shall encourage school boards of school divisions that have a significant number of enrolled military-connected students to partner with the National Math and Science Initiative to provide such students with the tools and resources necessary to advance science, technology, engineering, and mathematics learning opportunities and career readiness. The Department shall provide technical assistance to any school board seeking to enter into such a partnership, upon request.
