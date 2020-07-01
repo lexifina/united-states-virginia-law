@@ -1,0 +1,13 @@
+# HB 1641 Coal ash ponds; definitions, testing private wells and public water supply wells, etc.
+
+1. That the Code of Virginia is amended by adding in Article 2.1 of Chapter 14 of Title 10.1 a section numbered 10.1-1413.3 as follows:
+
+§ 10.1-1413.3 . Testing private wells and public water supply wells near coal ash ponds; resident notification.
+
+A. For the purposes of this section:
+
+"Coal ash pond" means any natural topographic depression, man-made excavation, or diked area that (i) is designed to hold an accumulation of coal combustion residuals and liquids; (ii) treats, stores, or disposes of coal combustion residuals; and (iii) is located in the Chesapeake Bay watershed at the Bremo Power Station in Fluvanna County, Chesapeake Energy Center in the City of Chesapeake, Chesterfield Power Station in Chesterfield County, or Possum Point Power Station in Prince William County.
+
+"Utility" means the owner or operator of a coal ash pond.
+
+B. No later than October 1, 2020, each utility shall submit to the Department a complete survey identifying all private wells and public water supply wells within 1.5 miles of any coal ash pond boundary. The utility shall use reasonable efforts to determine the locations of all such wells within 1.5 miles of the coal ash pond boundary and shall not rely solely on records maintained by the Virginia Department of Health or other public records. Such reasonable efforts shall include the distribution of notices that explain the purpose of the survey to each landowner. The utility shall distribute such notices through the United States mail to the owner of each parcel of land any part of which is located within 1.5 miles of a coal ash pond boundary and shall post a notice in at least one newspaper of general circulation in the locality.
