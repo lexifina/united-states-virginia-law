@@ -1,0 +1,7 @@
+# HB 334 Manufactured home parks; sale of park to developer, relocation expenses.
+
+1. That the Code of Virginia is amended by adding a section numbered 55.1-1308.1 as follows:
+
+§ 55.1-1308.1 . Sale of manufactured home park to developer; relocation expenses.
+
+If the termination of a rental agreement is due to the sale of the manufactured home park to a buyer that is going to redevelop the park and change its use, the landlord shall provide to each manufactured home owner in the park $2,500 in relocation expenses within the 180-day notice period provided for in subsection B of § 55.1-1308 for the purpose of removing the manufactured home from the park. For manufactured home parks located in Planning District 8, the landlord shall provide to each manufactured home owner in the park $3,500 in relocation expenses within the 180-day notice period provided for in subsection B of § 55.1-1308 for the purpose of removing the manufactured home from the park. Such relocation expenses shall be subject to a written agreement between the landlord and the manufactured home owner to remove the manufactured home from the park. Notwithstanding any other provision of law, a landlord shall not be subject to any other requirement under a zoning ordinance or conditional use or other permit under Title 15.2 to pay additional funds or provide additional financial assistance to a manufactured home owner if a rental agreement is terminated due to the sale of the manufactured home park to a buyer that is going to redevelop the park and change its use.
