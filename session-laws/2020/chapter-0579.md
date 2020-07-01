@@ -1,0 +1,7 @@
+# SB 44 Public elementary and secondary school students; use of topical sunscreen, etc.
+
+1. That the Code of Virginia is amended by adding a section numbered 22.1-274.5 as follows:
+
+§ 22.1-274.5 . Topical sunscreen.
+
+Any public elementary or secondary school student may possess and use unscented topical sunscreen in its original packaging on a school bus, on school property, or at a school-sponsored event without a note or prescription from a licensed health care professional if the topical sunscreen is approved by the U.S. Food and Drug Administration for nonprescription use for the purpose of limiting damage to skin caused by exposure to ultraviolet light.
