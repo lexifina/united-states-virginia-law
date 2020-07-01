@@ -1,0 +1,3 @@
+# HB 1310 Environmental Quality, Department of; notice of disposal of certain fill materials.
+
+1. § 1. That the Department of Environmental Quality (the Department) shall establish a process whereby any person that receives coverage under the General Virginia Pollutant Discharge Elimination System (VPDES) Permit for Discharges of Stormwater from Construction Activities and that will be transporting fill from a project site for disposal as part of its land-disturbing activities shall disclose to the Department the following information, which the Department shall disclose to every locality where such fill will be disposed of: (i) the source of the fill to be disposed of, (ii) the contents of the fill, and (iii) the location of the disposal.
