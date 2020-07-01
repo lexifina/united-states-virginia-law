@@ -1,0 +1,3 @@
+# SB 301 Medically underserved areas; transporting patients to 24-hour urgent care facilities.
+
+1. § 1. That the Board of Health shall develop regulations for when emergency medical services agencies in medically underserved areas as defined by the Board may transport patients to 24-hour urgent care facilities or appropriate medical care facilities other than hospitals. The regulations shall include provisions for what constitutes a medically underserved area, cases appropriate for transferring a patient to a medical facility other than a hospital, and other information deemed relevant by the Board.
