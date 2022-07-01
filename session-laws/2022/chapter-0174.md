@@ -1,0 +1,3 @@
+# HB 50 Infant relinquishment laws; DSS to establish hotline to make information available to public.
+
+1. § 1. That the Department of Social Services (the Department) shall establish a toll-free, 24-hour hotline to make information about the Commonwealth's safe haven laws that provide for relinquishment of an infant, infant relinquishment locations, and support and resources available for parents available to the public and shall make information about the hotline, including the toll-free number that may be used to contact the hotline, available on its website. The Department shall also undertake a campaign to increase public awareness of the Commonwealth's laws providing for relinquishment of an infant and the hotline established pursuant to this act.
