@@ -1,0 +1,3 @@
+# Sec. 2-110. Promotion.
+
+A promotion shall be defined as an advancement by an employee to a classification assigned a higher pay range with more complex job duties and responsibilities. Unless the city manager shall determine otherwise and notifies city council of that determination for a non-competitive promotion in advance of promotion, no employee may be promoted unless there is a position vacancy and the employee is selected pursuant to a competitive selection process that is either restricted to current employees or open to the general public. (Code 1965, § 2-37; Ord. No. 1024, 2-25-80; Ord. No. 1092, 9-22-80; Ord. No. 1229, 10-12-81; Ord. No. 1568, 12-9-85; Ord. No. 2272, 6-14-94; Ord. No. 2389, 5-14-96; Ord. No. 3494, 4-4-17; Ord. No. 3738, 5-9-23)
