@@ -1,0 +1,8 @@
+# Sec. 2-106. Reinstatement.
+
+Reinstatement shall be defined as the employment of a former city employee within twelve (12) consecutive months from the date of the employee’s separation from the city service. To be eligible for reinstatement the employee must have been in good standing at the time of separation from the city service. Part-time employees separated from city employment for any length of time will follow the reemployment procedure set forth in section 2-105. Furthermore, the appointing department head must be in agreement and a vacancy must exist. The director of human resources shall determine the appropriate merit date of the reinstated employee. The department head shall determine the position of the reinstated employee and the director of human resources shall determine the appropriate salary within the range of the position for the reinstated employee. Should the employee return in a lower position, the employee’s salary may not exceed the maximum salary of the new position. All time that a former employee is employed with the city prior to separation shall be credited toward the probation period, annual leave, service awards, or other longevity-based employment conditions or benefits subject to necessary adjustments to account for the number of months of separation. Sick leave accrued prior to separation shall be restored to employees who
+$\S 2-106$
+
+are reinstated to the extent that it is not transferred and used during interim employment with another participating employer.
+
+(Code 1965, $\S 2-34$ ; Ord. No. 1092, 9-22-80; Ord. No. 1229, 10-12-81; Ord. No. 1549, 8-19-85; Ord. No. 1807, 8-29-88; Ord. No. 2272, 6-14-94; Ord. No. 2389, 5-14-96; Ord. No. 3738, 5-9-23)
