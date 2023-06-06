@@ -1,0 +1,5 @@
+# Sec. 2402. Application of regulations.
+
+The Western Campus Overlay District shall be an opt-in overlay. Any property within the district boundaries may choose to opt into the District in addition to, and not in lieu of, the underlying zoning district classification of such property, such that any property situated in the Western Campus Overlay District shall also lie within one or more of the underlying zoning districts enumerated in section 102(a) of this ordinance. All such property that chooses to opt into the overlay shall be subject to all the requirements of this article as well as to all other regulations applicable to it, and to the extent that any provision of this article conflicts with any other ordinance or regulation, the provision of this article shall control. All uses permitted as principal uses in the underlying zoning districts shall be permitted as principal uses within the Western Campus Overlay District. When any use or development standard is utilized within this article, all applicable provisions of this article shall be in effect.
+
+(Ord. No. 3742, 6-6-23)
