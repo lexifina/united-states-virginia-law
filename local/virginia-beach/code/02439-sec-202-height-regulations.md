@@ -1,0 +1,12 @@
+# Sec. 202. Height regulations.
+
+(a) Except as otherwise provided in the Oceanfront Resort District Form-Based Code, whenever height limits for buildings and other
+structures are established, no portion of any building or other structure shall extend above such height limits, except residential chimneys, communication towers, broadcasting towers, radio or television antennas, spires, flagpoles, water tanks, roof-mounted wind energy conversion systems or monuments otherwise approved for erection; provided, however, that smokestacks may also extend beyond such limits, if they do not exceed in height the distance to the nearest lot line; and further provided that one tower for purposes of an amateur radio station operation, which may contain multiple antennas, may extend beyond said height limits but shall not exceed ninety (90) feet in height above ground elevation. Single-family dwellings, multi-family dwellings and duplexes that are raised or constructed to comply with the requirements of Appendix K, Floodplain Ordinance, may exceed the height requirements for the Zoning District in which they are located by the freeboard height required in the applicable floodplain district.
+
+(b) No artificial structure or tree or other natural growth which on the basis of its height would constitute an obstruction to air navigation pursuant to Part 77, Subpart C, of the Federal Aviation Administration Regulations, 14 C.F.R. §§ 77.21 et seq. or any successor regulation, or which would cause an adjustment to an airfield’s established straight-in, circling, alternate, takeoff and safety minima, or which would adversely affect radio reception or radar coverage for any airfield or FAA facility shall be allowed in any district.
+
+(c) Any person proposing to construct or alter any building or structure for which a notice or supplemental notice must be given to the Federal Aviation Administration (F.A.A.) pursuant to the provisions of Title 14, Part 77, Subpart B of the Code of Federal Regulations, or any successor regulation, shall be required to provide a copy of such notice as part of the application for site plan approval. In the event that no such notice or supplemental notice is required, the applicant for site plan approval shall certify that no notice or supplemental notice is required by the applicable regulations.
+
+(Ord. No. 2294, 8-23-94; Ord. No. 2781, 8-26-03; Ord. No. 3102, 9-8-09; Ord. No. 3247, 7-10-12; Ord. No. 3310, 11-26-13; Ord. No. 3741, 6-6-23)
+
+2518.3
