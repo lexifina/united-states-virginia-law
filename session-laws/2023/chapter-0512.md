@@ -1,0 +1,3 @@
+# SB 1544 Licensed providers; DBHDS shall review its regulations relating to required reporting.
+
+1. § 1. That the Department of Behavioral Health and Developmental Services (the Department) shall review its regulations that require providers licensed by the Department to report allegations of abuse, neglect, and exploitation and incidents classified as Level II and Level III. The Department shall collaborate with stakeholders to develop solutions to reduce administrative burdens on licensed providers. The Department shall report its recommendations to the Chairmen of the Senate Committee on Education and Health and the House Committee on Health, Welfare and Institutions by November 1, 2023.
