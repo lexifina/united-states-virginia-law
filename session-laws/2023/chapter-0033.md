@@ -1,0 +1,3 @@
+# HB 1403 Higher educational institutions, certain public; provision of university housing at no cost, etc.
+
+1. § 1. Any public institution of higher education that maintains and operates university housing during scheduled intersessions shall provide access to such housing at no cost to any student who is eligible for a grant pursuant to § 23.1-601 of the Code of Virginia, provided that the student (i) is a registered student for the immediately following academic term and (ii) meets the definitions and conditions of the federal McKinney-Vento Homeless Assistance Act, as amended (42 U.S.C. § 11431 et seq.).
