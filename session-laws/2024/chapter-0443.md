@@ -1,0 +1,3 @@
+# HB 426 Professional counselors; Board of Counseling to recognize NCE as a valid examination for licensure.
+
+1. § 1. That the Board of Counseling (the Board) shall recognize the National Counselor Examination (NCE) administered by the National Board for Certified Counselors as a valid examination to meet the qualifications for licensure as a professional counselor in the Commonwealth of Virginia. The Board shall incorporate the NCE into its licensure regulations and procedures, provided that such recognition does not conflict with the requirements set forth in any interstate compacts or agreements to which the Commonwealth is a party.
