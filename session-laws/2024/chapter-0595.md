@@ -1,0 +1,129 @@
+# SB 403 Behavioral health technicians, etc.; scope of practice, supervision, and qualifications.
+
+1. That §§ 54.1-3500 and 54.1-3505 of the Code of Virginia are amended and reenacted and that the Code of Virginia is amended by adding in Chapter 35 of Title 54.1 an article numbered 4, consisting of sections numbered 54.1-3518 through 54.1-3521 , as follows:
+
+§ 54.1-3500 . Definitions.
+
+As used in this chapter, unless the context requires a different meaning:
+
+"Appraisal activities" means the exercise of professional judgment based on observations and objective assessments of a client's behavior to evaluate current functioning, diagnose, and select appropriate treatment required to remediate identified problems or to make appropriate referrals.
+
+"Art therapist" means a person who has (i) completed a master's or doctoral degree program in art therapy, or an equivalent course of study, from an accredited educational institution; (ii) satisfied the requirements for licensure set forth in regulations adopted by the Board; and (iii) been issued a license for the independent practice of art therapy by the Board.
+
+"Art therapy" means the integrated use of psychotherapeutic principles, visual art media, and the creative process in the assessment, treatment, and remediation of psychosocial, emotional, cognitive, physical, and developmental disorders in children, adolescents, adults, families, or groups.
+
+"Art therapy associate" means a person who has (i) completed a master's or doctoral degree program in art therapy, or an equivalent course of study from an accredited educational institution; (ii) satisfied the requirements for licensure set forth in regulations adopted by the Board; and (iii) been issued a license to practice art therapy under an approved clinical supervisor in accordance with regulations of the Board.
+
+"Behavioral health technician" means a person who has completed, at a minimum, an associate degree and registered with the Board to practice in accordance with the provisions of § 54.1-3518 and regulations of the Board and provides collaborative behavioral health services. A "behavioral health technician" shall provide such services as an employee or independent contractor of the Department of Behavioral Health and Developmental Services, the Department of Corrections, or the Department of Education or a provider licensed by the Department of Behavioral Health and Developmental Services.
+
+"Behavioral health technician assistant" means a person who has completed a high school diploma or equivalent, at a minimum, and registered with the Board to practice in accordance with the regulations of the Board and the provisions of § 54.1-3519 to provide collaborative behavioral health services. A "behavioral health technician assistant" shall provide such services as an employee or independent contractor of the Department of Behavioral Health and Developmental Services, the Department of Corrections, or the Department of Education or a provider licensed by the Department of Behavioral Health and Developmental Services.
+
+"Board" means the Board of Counseling.
+
+"Certified substance abuse counseling assistant" means a person certified by the Board to practice in accordance with the provisions of § 54.1-3507.2 .
+
+"Certified substance abuse counselor" means a person certified by the Board to practice in accordance with the provisions of § 54.1-3507.1 .
+
+"Collaborative behavioral health services" means those supportive services that are provided by a registered behavioral health technician, registered behavioral health technician assistant, registered qualified mental health professional, or registered qualified mental health professional-trainee under the direction of and in collaboration with either a mental health professional licensed in the Commonwealth or a person under supervision as a prerequisite for licensure who has been approved by the Board of Counseling, Board of Psychology, or Board of Social Work.
+
+"Counseling" means the application of principles, standards, and methods of the counseling profession in (i) conducting assessments and diagnoses for the purpose of establishing treatment goals and objectives and (ii) planning, implementing, and evaluating treatment plans using treatment interventions to facilitate human development and to identify and remediate mental, emotional, or behavioral disorders and associated distresses that interfere with mental health.
+
+"Licensed substance abuse treatment practitioner" means a person who: (i) is trained in and engages in the practice of substance abuse treatment with individuals or groups of individuals suffering from the effects of substance abuse or dependence, and in the prevention of substance abuse or dependence; and (ii) is licensed to provide advanced substance abuse treatment and independent, direct, and unsupervised treatment to such individuals or groups of individuals, and to plan, evaluate, supervise, and direct substance abuse treatment provided by others.
+
+"Marriage and family therapist" means a person trained in the appraisal and treatment of cognitive, affective, or behavioral mental and emotional disorders within the context of marriage and family systems through the application of therapeutic and family systems theories and techniques.
+
+"Marriage and family therapy" means the appraisal and treatment of cognitive, affective, or behavioral mental and emotional disorders within the context of marriage and family systems through the application of therapeutic and family systems theories and techniques and delivery of services to individuals, couples, and families, singularly or in groups, for the purpose of treating such disorders.
+
+"Practice of counseling" means rendering or offering to render to individuals, groups, organizations, or the general public any service involving the application of principles, standards, and methods of the counseling profession, which shall include appraisal, counseling, and referral activities.
+
+"Practice of marriage and family therapy" means the appraisal and treatment of cognitive, affective, or behavioral mental and emotional disorders within the context of marriage and family systems through the application of therapeutic and family systems theories and techniques, which shall include assessment, treatment, and referral activities.
+
+"Practice of substance abuse treatment" means rendering or offering to render substance abuse treatment to individuals, groups, organizations, or the general public.
+
+"Professional counselor" means a person trained in the application of principles, standards, and methods of the counseling profession, including counseling interventions designed to facilitate an individual's achievement of human development goals and remediating mental, emotional, or behavioral disorders and associated distresses that interfere with mental health and development.
+
+"Qualified mental health professional" includes qualified mental health professionals-adult and qualified mental health professionals-child means a person who has (i) completed, at a minimum, a bachelor's degree; (ii) registered with the Board to practice in accordance with the provisions of § 54.1-3520 and the regulations of the Board; and (iii) a combination of work, training, or experience in providing collaborative behavioral health services for youth or adults. A "qualified mental health professional" includes a qualified mental health professional-adult and qualified mental health professional-child. A "qualified mental health professional" shall provide such services as an employee or independent contractor of the Department of Behavioral Health and Developmental Services, the Department of Corrections, or the Department of Education or a provider licensed by the Department of Behavioral Health and Developmental Services .
+
+"Qualified mental health professional-adult" means a qualified mental health professional who provides collaborative mental health services for adults . A qualified mental health professional-adult shall provide such services as an employee or independent contractor of the Department of Behavioral Health and Developmental Services or the Department of Corrections, or as a provider licensed by the Department of Behavioral Health and Developmental Services.
+
+"Qualified mental health professional-child" means a person who by education and experience is professionally qualified and registered by the Board to provide collaborative mental health services for children and adolescents up to 22 years of age. A qualified mental health professional-child shall provide such services as an employee or independent contractor of the Department of Behavioral Health and Developmental Services or the Department of Corrections, or as a provider licensed by the Department of Behavioral Health and Developmental Services.
+
+"Qualified mental health professional-trainee" means a person who is receiving supervised training to qualify as a qualified mental health professional in accordance with the provisions of § 54.1-3521 and is registered with the Board. A "qualified mental health professional-trainee" shall provide such services as an employee or independent contractor of the Department of Behavioral Health and Developmental Services, the Department of Corrections, or the Department of Education or a provider licensed by the Department of Behavioral Health and Developmental Services.
+
+"Referral activities" means the evaluation of data to identify problems and to determine advisability of referral to other specialists.
+
+"Registered peer recovery specialist" means a person who by education and experience is professionally qualified and registered by the Board to provide collaborative services to assist individuals in achieving sustained recovery from the effects of addiction or mental illness, or both. A registered peer recovery specialist shall provide such services as an employee or independent contractor of the Department of Behavioral Health and Developmental Services, a provider licensed by the Department of Behavioral Health and Developmental Services, a practitioner licensed by or holding a permit issued from the Department of Health Professions, or a facility licensed by the Department of Health.
+
+"Residency" means a post-internship supervised clinical experience registered with the Board.
+
+"Resident" means an individual who has submitted a supervisory contract to the Board and has received Board approval to provide clinical services in professional counseling under supervision.
+
+"Substance abuse" and "substance dependence" mean a maladaptive pattern of substance use leading to clinically significant impairment or distress.
+
+"Substance abuse treatment" means (i) the application of specific knowledge, skills, substance abuse treatment theory, and substance abuse treatment techniques to define goals and develop a treatment plan of action regarding substance abuse or dependence prevention, education, or treatment in the substance abuse or dependence recovery process and (ii) referrals to medical, social services, psychological, psychiatric, or legal resources when such referrals are indicated.
+
+"Supervision" means the ongoing process, performed by a supervisor, of monitoring the performance of the person supervised and providing regular, documented individual or group consultation, guidance, and instruction with respect to the clinical skills and competencies of the person supervised. Supervisors may only supervise activities within their scope and area of Board-defined competency. Supervision provided by nonlicensed supervisors shall not be a replacement for the direction of services and collaboration with the licensed mental health professional or licensed eligible mental health professional required to perform collaborative behavioral health services.
+
+§ 54.1-3505 . Specific powers and duties of the Board.
+
+In addition to the powers granted in § 54.1-2400 , the Board shall have the following specific powers and duties:
+
+1. To cooperate with and maintain a close liaison with other professional boards and the community to ensure that regulatory systems stay abreast of community and professional needs.
+
+2. To conduct inspections to ensure that licensees conduct their practices in a competent manner and in conformance with the relevant regulations.
+
+3. To designate specialties within the profession.
+
+4. To administer the certification of rehabilitation providers pursuant to Article 2 (§ 54.1-3510 et seq.) of this chapter, including prescribing fees for application processing, examinations, certification and certification renewal.
+
+5. [Expired.]
+
+6. To promulgate regulations for the qualifications, education, and experience for licensure of marriage and family therapists. The requirements for clinical membership in the American Association for Marriage and Family Therapy (AAMFT), and the professional examination service's national marriage and family therapy examination may be considered by the Board in the promulgation of these regulations. The educational credit hour, clinical experience hour, and clinical supervision hour requirements for marriage and family therapists shall not be less than the educational credit hour, clinical experience hour, and clinical supervision hour requirements for professional counselors.
+
+7. To promulgate, subject to the requirements of Article 1.1 (§ 54.1-3507 et seq.) of this chapter, regulations for the qualifications, education, and experience for licensure of licensed substance abuse treatment practitioners and certification of certified substance abuse counselors and certified substance abuse counseling assistants. The requirements for membership in NAADAC: the Association for Addiction Professionals and its national examination may be considered by the Board in the promulgation of these regulations. The Board also may provide for the consideration and use of the accreditation and examination services offered by the Substance Abuse Certification Alliance of Virginia. The educational credit hour, clinical experience hour, and clinical supervision hour requirements for licensed substance abuse treatment practitioners shall not be less than the educational credit hour, clinical experience hour, and clinical supervision hour requirements for licensed professional counselors. Such regulations also shall establish standards and protocols for the clinical supervision of certified substance abuse counselors and the supervision or direction of certified substance abuse counseling assistants, and reasonable access to the persons providing that supervision or direction in settings other than a licensed facility.
+
+8. To maintain a registry of persons who meet the requirements for supervision of residents. The Board shall make the registry of approved supervisors available to persons seeking residence status.
+
+9. To promulgate , subject to the requirements of Article 4 (§ 54.1-3518 et seq.), regulations for the registration of qualified mental health professionals, including qualifications, education, and experience necessary for such registration, and for the registration of persons receiving supervised training in order to qualify as a qualified mental health professional qualifications, training, supervision, and experience for the registration of behavioral health technicians, behavioral health technician assistants, qualified mental health professionals, and qualified mental health professional-trainees .
+
+10. To promulgate regulations for the registration of peer recovery specialists who meet the qualifications, education, and experience requirements established by regulations of the Board of Behavioral Health and Developmental Services pursuant to § 37.2-203 .
+
+11. To promulgate regulations for the issuance of temporary licenses to individuals engaged in a counseling residency so that they may acquire the supervised, postgraduate experience required for licensure.
+
+§ 54.1-3518 . Scope of practice, supervision, and qualifications of registered behavioral health technicians.
+
+A. A registered behavioral health technician shall be (i) qualified to perform, under Board-approved supervision, collaborative behavioral health services, training on prevention of mental health and substance use disorders, and mental health literacy and the supportive functions of screening, intake, orientation, care coordination, client education, and recordkeeping and (ii) after three years of practicing as a behavioral health technician in good standing and completion of the required behavioral health technician supervisor training set forth by the Board, qualified to supervise, as part of a collaborative team, behavioral health technicians and behavioral health technician assistants. A registered behavioral health technician shall not engage in independent or autonomous practice and shall only perform collaborative behavioral health services.
+
+B. Such registered behavioral health technician shall be supervised by a mental health professional licensed by the Department of Health Professions, a person under supervision that has been approved by the Board of Counseling, Board of Psychology, or Board of Social Work as a prerequisite for licensure who has completed the required supervisor training, or a registered qualified mental health professional who has practiced for three years and completed the required supervisor training.
+
+C. Pursuant to regulations adopted by the Board, an applicant for registration as a behavioral health technician shall submit evidence satisfactory to the Board that the applicant has (i) completed a specified number of hours of didactic education in a program or programs recognized or approved by the Board and (ii) received, at a minimum, an associate degree from an institution of higher education accredited by an accrediting agency recognized by the Board. A bachelor's degree shall not be a requirement for registration as a behavioral health technician.
+
+§ 54.1-3519 . Scope of practice, supervision, and qualifications of registered behavioral health technician assistants.
+
+A. A registered behavioral health technician assistant shall be qualified to perform, under Board-approved supervision, collaborative behavioral health services, training on prevention of mental health and substance use disorders, and mental health literacy and the supportive functions of screening, intake, orientation, care coordination, client education, and recordkeeping. A registered behavioral health technician assistant shall not engage in independent or autonomous practice and shall only provide collaborative behavioral health services.
+
+B. Such registered behavioral health technician assistants shall be supervised by either a mental health professional licensed by the Department of Health Professions who has completed the required supervisor training, a person under supervision that has been approved by the Board of Counseling, Board of Psychology, or Board of Social Work as a prerequisite for licensure who has completed the required supervisor training, a registered qualified mental health professional who has practiced for three years and completed the required supervisor training, or a registered behavioral health technician who has practiced for three years and completed the required supervisor training.
+
+C. Pursuant to regulations adopted by the Board, an applicant for registration as a behavioral health technician assistant shall submit evidence satisfactory to the Board that the applicant has (i) received, at a minimum, a high school diploma or its equivalent and (ii) completed a specified number of hours of didactic education in a program recognized or approved by the Board.
+
+§ 54.1-3520 . Scope of practice, supervision, and qualifications of qualified mental health professionals.
+
+A. A qualified mental health professional shall be qualified to perform, under Board-approved supervision, collaborative behavioral health services, including the supportive functions of (i) screening; (ii) intake; (iii) orientation; (iv) care coordination; (v) client education; (vi) referral activities; (vii) initiating crisis de-escalation; (viii) gathering histories of mental and physical health conditions, alcohol and drug use, past mental health treatment, and interactions with the criminal justice system; (ix) providing psychosocial skills development; (x) implementing interventions as assigned on individual plans of care and documenting the interventions for the purposes of recordkeeping; and (xi) prevention of mental health and substance use disorders. A registered qualified mental health professional shall not engage in independent or autonomous practice and shall only perform collaborative behavioral health services.
+
+B. Such registered qualified mental health professionals shall be supervised by either a mental health professional licensed by the Department of Health Professions who has completed the required supervisor training, a person under supervision that has been approved by the Board of Counseling, Board of Psychology, or Board of Social Work as a prerequisite for licensure who has completed the required supervisor training, or a registered qualified mental health professional who has practiced for three years and completed the required supervisor training. Registered qualified mental health professionals who have met the supervisor requirements may supervise activities within their scope. This supervision must occur under the broader required direction of and in collaboration with the licensed mental health professional or licensed eligible mental health professional.
+
+C. Pursuant to regulations adopted by the Board, an applicant for registration as a qualified mental health professional shall submit evidence satisfactory to the Board that the applicant has (i) completed a specified number of hours of didactic education in a program or programs recognized or approved by the Board; (ii) received, at a minimum, a bachelor's degree from an institution of higher education accredited by an accrediting agency recognized by the Board; and (iii) accumulated a specified number of hours of Board-approved supervised experience.
+
+§ 54.1-3521 . Scope of practice, supervision, and qualifications of qualified mental health professional-trainees.
+
+A. A qualified mental health professional-trainee shall be qualified to perform, under Board-approved supervision, collaborative behavioral health services, including the supportive functions of (i) screening; (ii) intake; (iii) orientation; (iv) care coordination; (v) client education; (vi) referral activities; (vii) initiating crisis de-escalation; (viii) gathering histories of mental and physical health conditions, alcohol and drug use, past mental health treatment, and interactions with the criminal justice system; (ix) providing psychosocial skills development; (x) implementing interventions as assigned on individual plans of care and documenting the interventions for the purposes of recordkeeping; and (xi) prevention of mental health and substance use disorders. A registered qualified mental health professional-trainee shall not engage in independent or autonomous practice and shall only perform collaborative behavioral health services.
+
+B. Such registered qualified mental health professional-trainees shall be supervised by a mental health professional licensed by the Department of Health Professions who has completed the required supervisor training, a person under supervision that has been approved by the Board of Counseling, Board of Psychology, or Board of Social Work as a prerequisite for licensure and who has completed the required supervisor training, or a registered qualified mental health professional who has practiced for three years and completed the required supervisor training.
+
+C. Pursuant to regulations adopted by the Board, an applicant for registration as a qualified mental health professional-trainee shall submit evidence satisfactory to the Board that the applicant has (i) completed a specified number of hours of didactic education in a program or programs recognized or approved by the Board and (ii) received, at a minimum, a bachelor's degree from an institution of higher education accredited by an accrediting agency recognized by the Board or is actively enrolled and in good standing in a bachelor's degree program from an institution of higher education accredited by an accrediting agency recognized by the Board.
+
+2. That the Board of Counseling's initial adoption of regulations necessary to implement the provisions of this act shall be exempt from the Administrative Process Act (§ 2.2-4000 et seq. of the Code of Virginia), except that the Board of Counseling shall provide an opportunity for public comment on the regulations prior to adoption of such regulations.
+
+3. That the Department of Behavioral Health and Developmental Services shall promulgate regulations that align with the regulations adopted by the Board of Counseling in accordance with this act. The Department of Medical Assistance Services shall promulgate any necessary regulations and submit any necessary State Plan amendments that align with changes made by the Department of Behavioral Health and Developmental Services and the Board of Counseling. The initial adoption of these regulations shall be exempt from the Administrative Process Act (§ 2.2-4000 et seq. of the Code of Virginia), except that the Department of Behavioral Health and Developmental Services and the Department of Medical Assistance Services shall provide an opportunity for public comment on the regulations prior to adoption of such regulations.
+
+4. That the Board of Counseling shall promulgate regulations in accordance with this act by November 1, 2024.
