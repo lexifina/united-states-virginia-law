@@ -1,0 +1,3 @@
+# SB 603 Incarcerated women who are pregnant, etc.; DCJS, et al., to make recommendations for treatment.
+
+1. § 1. That the Department of Criminal Justice Services, in collaboration with the Department of Behavioral Health and Developmental Services and the Department of Health, shall convene a work group of relevant stakeholders to study and make recommendations related to prioritizing treatment for incarcerated women who are pregnant and in need of substance abuse treatment. The work group shall report its findings and recommendations to the Chairmen of the House Committee on Health, Welfare and Institutions and the Senate Committee on Education and Health by November 1, 2024.
