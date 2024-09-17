@@ -1,0 +1,3 @@
+# APPENDIX D—EROSION AND STORMWATER MANAGEMENT
+
+Pursuant to Code of Virginia § 62.1-44.15:27, this ordinance is adopted as part of an initiative to integrate the City of Virginia Beach ("City") stormwater management requirements with the City erosion and sediment control into a consolidated erosion and stormwater management program. The erosion and stormwater management program is intended to facilitate the submission and approval of plans, issuance of permits, payment of fees, and coordination of inspection and enforcement activities for land-disturbing activities into a more convenient and efficient manner for both the City and those responsible for compliance with these programs. (Ord. No. 3784, 9-17-24)
