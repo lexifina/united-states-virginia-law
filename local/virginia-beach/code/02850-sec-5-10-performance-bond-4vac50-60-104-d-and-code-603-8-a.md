@@ -1,0 +1,8 @@
+# Sec. 5.10. Performance bond (4VAC50-60-104.D and Code § 603.8(A)).
+
+A. Prior to issuance of any permit, the applicant shall be required to submit a reasonable performance bond with surety, cash escrow, letter of credit, any combination thereof, or such other legal arrangement acceptable to the City Attorney, to ensure that measures could be taken by the City at the applicant’s expense should he fail, after proper notice, within the time specified to initiate or maintain appropriate actions which may be required of him by the permit conditions as a result of his land-disturbing activity. If the City takes such action upon such failure by the applicant, the City may collect from the applicant for the difference should the amount of the reasonable cost of such action exceed the amount of the security held, if any. Within sixty (60) days of the completion of the requirements of the permit conditions, such bond, cash escrow, letter of credit or other legal arrangement, or the unexpended or unobligated portion thereof, shall be refunded to the applicant or terminated.
+APPENDIX D—EROSION AND STORMWATER MANAGMENET
+
+B. Prior to the issuance of any certificate of occupancy as required in Chapter 8 of these Ordinances, or the final release of any permit authorizing a land-disturbing activity, all disturbed or denuded areas shall be stabilized in accordance with the Virginia Erosion and Stormwater Management Regulations by such methods as, but not limited to, temporary seeding, permanent seeding, sodding or soil stabilization blankets and matting. A temporary certificate of occupancy may be issued without the required soil stabilization if the failure to stabilize is due to circumstances beyond the control of the permit holder.
+
+(Ord. No. 3784, 9-17-24)
