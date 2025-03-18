@@ -1,0 +1,5 @@
+# Sec. 2-122. Board—Established.
+
+There is hereby created a deferred compensation board. The city council hereby appoints the director of finance, the director of human resources, the employee relations manager, and the payroll administrator to the board. The city council will appoint one (1) member from the sheriff’s office and three (3) members from schools, one of which shall be the schools chief financial officer and one of which shall be a school board member. The city manager may appoint up to three (3) additional board members from the deferred compensation plan participants. The board members appointed by the city manager shall serve terms of three (3) years from the date of appointment. Notwithstanding the previous sentence, all members of the deferred compensation board shall serve at the pleasure of the city council. The terms of the members of the deferred compensation board shall not be limited by the restrictions of City Code section 2-3.
+
+(Ord. No. 1156, § 2, 3-23-81; Ord. No. 2904, 12-13-05; Ord. No. 3209, § 1, 11-22-11; Ord. No. 3797, 3-18-25)
