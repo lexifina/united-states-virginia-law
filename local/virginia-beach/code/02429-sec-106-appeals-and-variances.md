@@ -1,0 +1,22 @@
+# Sec. 106. Appeals and variances.
+
+(a) The board of zoning appeals shall hear and decide appeals from any order, requirement, decision, or determination made by an administrative officer in the administration or enforcement of this ordinance. An appeal shall be filed with the zoning administrator, and include the grounds of appeal, within thirty (30) days of the date of the decision appealed, unless the notice of violation involves: (a) the storage or disposal of nonagricultural excavation material, waste, and debris, (b) temporary or seasonal commercial uses, (c) parking of commercial trucks in residential zoning districts, or (d) similar short-term recurring violations, in which case the appeal period is ten (10) days from the date of the notice of violation. All decisions not timely appealed shall be final and unappealable. In addition thereto, the board shall have such other powers and duties as are set forth in Code of Virginia, § 15.2-2309; provided, however, that
+$\S 106$
+
+the board shall have no authority to hear and decide applications for conditional use permits, and provided further, that written notice as prescribed in Code of Virginia, § 15.2-2204 shall be given at least fifteen (15) days prior to the hearing before the board. Notice shall be published twice in a newspaper having general circulation in the City. The first notice shall be published no more than twenty-eight (28) days before the meeting and the second notice appearing no less than seven (7) days before the date of the meeting. The cost of the public notices required by Section 15.2-2204 of the Code of Virginia shall be charged to the applicant.
+
+(b) The membership, organization and procedures of the board of zoning appeals shall be as set forth in Code of Virginia, §§ 15.2-2308 through 15.2-2314, as amended. In the event the board denies an application for a variance, substantially the same application shall not be considered by the board for a period of one (1) year from the date of denial.
+
+(c) Every application concerning a single-family residence, semi-detached residence or duplex to the board of zoning appeals shall be accompanied by a fee of four hundred dollars ( $400.00), and all other applications shall be accompanied by a fee of five hundred dollars ($ 500.00). Such fee shall include all costs of notification and advertising. Each lot upon which a variance is requested shall be the subject of a separate application and a separate fee; provided, however, that variances from the setback and landscaping provisions of section 201(e)(1), pertaining to fences and walls, may be the subject of a single application and fee where the following conditions are met:
+
+(1) The lots upon which the variance is requested are contiguous lots within a single subdivision block, as shown on the recorded plat of the subdivision in which the lots are located;
+
+(2) The fence or fences which are the subject of the variance are located wholly upon property owned by a bona fide homeowners' association created by legal instrument recorded in the office of the clerk of the circuit court, or upon which there is a recorded perpetual easement allowing such homeowners' association, or the members thereof, to construct and maintain a fence upon such property;
+
+(3) Such fence or fences are owned by the homeowners' association; and
+
+(4) The individual signing the application certifies to the zoning administrator, in writing, that he or she is vested with the authority to act on behalf of the homeowners' association in the matter and that such association has authorized, in the manner prescribed by its by-laws or other instrument, the filing of the application.
+
+(d) Any decision of the board shall be binding upon the owner of the property which is the subject of such appeal only if the owner of such property has been provided notice in accordance with section 103(l). Actual notice by the owner or active participation in the decision of the board shall waive the owner's right to challenge the validity of the board's decision because of the failure of the owner to receive notice.
+
+(Ord. No. 1929, 10-23-89; Ord. No. 1970, 6-11-90; Ord. No. 2063, 5-14-91; Ord. No. 2379, 3-26-96; Ord. No 2472, 2-24-98; Ord. No. 2605, 8-8-00; Ord. No. 2640, 5-15-01; Ord. No. 2672, 10-23-01; Ord. No. 2741, 4-22-03; Ord. No. 3183, 6-14-11, eff. 7-1-11; Ord. No. 3280, 5-14-13, eff. 7-1-13; Ord. No. 3553, 5-15-18, eff. 7-1-18; Ord. No. 3746, 7-11-23; Ord. No. 3781, 7-9-24; Ord. No. 3823, 8-12-25)
