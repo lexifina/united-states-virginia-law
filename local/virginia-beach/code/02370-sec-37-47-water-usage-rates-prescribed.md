@@ -1,0 +1,5 @@
+# Sec. 37-47. Water usage rates prescribed.
+
+In addition to the charges provided for in section 37-46, each consumer shall pay for water usage the rate of five dollars and twenty cents ($5.20) per one thousand (1,000) gallons, as of July 1, 2023; and five dollars and seventy-four cents ($5.74) per one thousand (1,000) gallons, as of July 1, 2024; and six dollars and twenty-three cents ($6.23) per one thousand (1,000) gallons, as of July 1, 2025; and six dollars and fifty-four cents ($6.54) per one thousand (1,000) gallons, as of July 1, 2026; and six dollars and eighty-seven cents ($6.87) per one thousand (1,000) gallons, as of July 1, 2027.
+
+(Code 1965, § 37-33; Ord. No. 952, 6-25-79; Ord. No. 1056, 6-23-80; Ord. No. 1140, 12-16-80; Ord. No. 1186, 6-1-81; Ord. No. 1381, 6-27-83; Ord. No. 1711, 7-6-87; Ord. No. 1740, 9-21-87; Ord. No. 1879, 6-5-89; Ord. No. 1998, 8-14-90; Ord. No. 2069, 6-4-91; Ord. No. 2241, 6-22-93; Ord. No. 2564, 11-2-99; Ord. No. 2872, 5-10-05; Ord. No. 3128, 5-11-10; Ord. No. 3589, 5-14-19, eff. 7-1-19; Ord. No. 3737, § 7, 5-9-23, eff. 7-1-23)
