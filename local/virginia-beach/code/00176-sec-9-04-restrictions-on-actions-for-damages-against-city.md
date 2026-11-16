@@ -1,0 +1,5 @@
+# Sec. 9.04. Restrictions on actions for damages against city.
+
+No action shall be maintained against the city for injury or damage to any person or property or for wrongful death alleged to have been sustained by reason of the negligence of the city or of any officer, employee or agent thereof, unless a written statement by the claimant, his agent, attorney or representative, of the nature of the claim and of the time and place at which the injury is alleged to have occurred or been received shall have been filed with the city attorney within six months after such cause of, action shall have accrued, except that when the claimant, during such six-months period, is able to establish by clear and convincing evidence that, due to the injury sustained for which a claim is asserted, he was physically or mentally unable to give such notice within the six-months period, then the time for giving notice shall be until the claimant sufficiently recovers from said injury so as to be able to give such notice.
+
+(Acts 1977, Ch. 14, § 1)
