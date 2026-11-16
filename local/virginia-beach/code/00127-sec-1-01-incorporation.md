@@ -1,0 +1,3 @@
+# Sec. 1.01. Incorporation.
+
+The inhabitants of the territory comprised within the limits of the City of Virginia Beach, as they are or hereafter may be established by law, shall continue to be a body politic and corporate under the name of the City of Virginia Beach and as such shall have perpetual succession, may sue and be sued, contract and be contracted with and may have a corporate seal which it may alter at its pleasure. The inhabitants of the territory comprised within the limits of Princess Anne County as it exists at the effective date of this Charter shall also be a part of such body politic and corporate.
