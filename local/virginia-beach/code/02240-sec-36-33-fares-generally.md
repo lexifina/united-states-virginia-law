@@ -1,0 +1,3 @@
+# Sec. 36-33. Fares generally.
+
+Fares to be charged by any person operating buses under this article shall be as set forth in a tariff filed with the city manager. A tariff shall be filed with the application provided for in section 36-47. The operator may change any fares by filing a new tariff with the city manager and the fares prescribed in such new tariff shall become effective at the expiration of sixty (60) days after such new tariff is filed, unless the city council, proceeding under section 36-34, proposes to consider changing the fares prescribed in the new tariff. (Code 1965, § 9-9)
