@@ -1,0 +1,3 @@
+# Sec. 33-88. Repair of existing pipes, wires, etc.
+
+Repair of existing pipes, wires, where the mains, repair of existing pipes, conduits, wires, equipment and utilities necessary to render adequate and proper service to the abutting property are already in the street at the time of receipt of the notice provided for in section 33-86, the recipients of such notice shall examine the same carefully and repair or replace the same wherever needed, at their own expense and cost, in a proper and satisfactory order and condition and install the house service for each lot abutting on such street. Such repairs and replacement and the installation of house service shall be made and completed within one hundred twenty (120) days after receipt of such notice. (Code 1965, § 32-52)
