@@ -1,0 +1,3 @@
+# Sec. 1000. Legislative intent.
+
+The purpose of the I-1 Light Industrial District is to permit light industrial uses, wholesaling, storage, packaging, distribution, and retailing restricted primarily to operations requiring bulk deliveries by truck or van in locations served by major transportation networks and in areas where employment centers close to residential concentrations will reduce traffic congestion and add to public convenience by moving places of work closer to places of residence. The purpose of the I-2 Heavy Industrial District is to permit industrial operations, wholesaling, warehousing and distribution in areas suitable for these functions.
