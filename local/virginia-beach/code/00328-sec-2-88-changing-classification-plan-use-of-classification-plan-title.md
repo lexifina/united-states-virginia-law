@@ -1,0 +1,4 @@
+# Sec. 2-88. Changing classification plan; use of classification plan titles required.
+
+Changes in the classification plan heretofore adopted may hereafter be recommended from time to time by the director of personnel and shall take effect when approved by the city manager. When the specifications of any job are changed or new positions are created, the personnel director shall recommend to the city manager the necessary changes in the classification plan. The class title set forth in the classification plan shall be used to designate such positions in all official records, documents, vouchers and communications, and no person shall be appointed to or employed in a position in the merit service under any class title which has not been recommended by the director of personnel and approved by the city manager as appropriate to the duties to be performed. (Code 1965, § 2-43.5)
+ADMINISTRATION
