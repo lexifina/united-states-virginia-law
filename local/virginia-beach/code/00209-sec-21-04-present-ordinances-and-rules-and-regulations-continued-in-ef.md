@@ -1,0 +1,3 @@
+# Sec. 21.04. Present ordinances and rules and regulations continued in effect.
+
+All ordinances, rules, regulations and orders legally made by the City of Virginia Beach and Princess Anne County in force at the effective date of this Charter, insofar as they or any portion thereof are not inconsistent herewith, or with the consolidation agreement between the City of Virginia Beach and Princess Anne County, shall remain in force and effect within the same area to which they were applicable at the effective date of this Charter, until amended or repealed in accordance with the provisions of this Charter or general law.
