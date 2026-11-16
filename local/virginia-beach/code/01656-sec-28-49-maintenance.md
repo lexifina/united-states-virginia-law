@@ -1,0 +1,3 @@
+# Sec. 28-49. Maintenance.
+
+It shall be unlawful for any person to fail, neglect or refuse to maintain or cause to be maintained any septic tank or other sewage disposal system, including associated drainage improvements, in the manner specified in the permit issued under this article and in a manner satisfactory to the director of public health. All duties and responsibilities of any person for whose property a permit is issued under this article shall be binding upon any and all subsequent owners of such property for as long as such septic tank or sewage disposal system remains in service. (Code 1965, § 17-39)
