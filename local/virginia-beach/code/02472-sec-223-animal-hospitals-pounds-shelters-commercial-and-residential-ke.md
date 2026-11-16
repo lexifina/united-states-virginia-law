@@ -1,0 +1,3 @@
+# Sec. 223. Animal hospitals, pounds, shelters, commercial and residential kennels.
+
+Except where animals are kept in soundproof, air-conditioned buildings, no structure or area occupied by such animals, whether in animal hospitals, pounds, shelters, commercial or residential kennels, shall be within one hundred (100) feet of the property line of any adjacent lot. At least one (1) off-street parking space per four hundred (400) square feet of floor area shall be provided. However, in residential kennels, this off-street parking requirement shall not apply but shall be as specified in the conditional use permit.
