@@ -1,0 +1,7 @@
+# Sec. 18-19. Effect of payment of tax on personal or professional services by corporation, partnership or employer.
+
+(a) In the case of personal services and professional services, when the business taxed is conducted by a corporation or partnership, the license tax shall be imposed upon the gross receipts of the corporation or partnership, and paid by it, and when so paid, and also when paid by an individual employing persons who otherwise would be liable to a license tax, it shall be deemed to discharge the license tax liability of all officers, partners or other persons who share as partners, or receive their entire compensation as officers or employees, from the gross receipts upon which the tax is based; provided, that the tax paid shall in no case be less than the aggregate of the minimum taxes which, except for this provision, would be due from such officers, partners or employees.
+
+(b) In case a person who otherwise would be liable to a license tax under personal services and professional services classifications is employed on a part-time basis by a person, firm or corporation who pays a license tax under personal services and professional services classifications based upon the entire gross receipts of the business, such person shall be liable, independently, to the license tax, but may, in computing the amount, deduct so much of his gross receipts as is included in the gross receipts upon which the tax has been paid by his employer.
+
+(Code 1965, § 20-27)
