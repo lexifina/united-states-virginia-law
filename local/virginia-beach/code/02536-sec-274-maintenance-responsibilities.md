@@ -1,0 +1,3 @@
+# Sec. 274. Maintenance responsibilities.
+
+The owner and tenant, if any, of any property where screening is required shall be jointly and severally responsible for the maintenance of all screening materials so as to present a healthy, neat and orderly appearance and be kept free from litter and debris. Shrubs or trees planted as a part of any required screening which subsequently dies shall be replaced in accordance with the minimum standards of this section. All screening and landscape areas shall be protected from encroachment by motor vehicles or pedestrians which could damage vegetation or reduce the effectiveness of the screening.
