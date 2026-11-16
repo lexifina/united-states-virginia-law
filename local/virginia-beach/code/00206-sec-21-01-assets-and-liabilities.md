@@ -1,0 +1,3 @@
+# Sec. 21.01. Assets and liabilities.
+
+Upon the effective date of this Charter, all property, real and personal, of the City of Virginia Beach and Princess Anne County, including sanitary districts therein, shall be vested in and owned by the city, and any and all debts due the city and the county, including any sanitary districts therein, shall become due to the city. The city shall assume the payment of all the then outstanding indebtedness, bonded or otherwise, including interest thereon, and all of the then existing contracts and any other obligations of the city and the county, including any sanitary districts therein, in the same manner and to the same extent as if they were originally issued, made, entered into or arose directly by or with the city.
