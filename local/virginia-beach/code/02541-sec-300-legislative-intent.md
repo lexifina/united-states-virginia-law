@@ -1,0 +1,3 @@
+# Sec. 300. Legislative intent.
+
+It is the intent of the City of Virginia Beach to protect its atmosphere, lands and waters from pollution, impairment or destruction for the benefit, enjoyment and general welfare of the public. Critical areas of special concern include parklands, wilderness areas, open spaces, greenbelts, beach reserves, scenic areas, wetlands, floodplains, floodways, watersheds and water supplies; and to conserve fish and wildlife. The boundaries of these areas of critical concern shall be identified and delineated in order to provide a means of protecting and preserving them.
