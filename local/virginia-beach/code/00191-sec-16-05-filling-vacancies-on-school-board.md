@@ -1,0 +1,3 @@
+# Sec. 16.05. Filling vacancies on school board.
+
+When a vacancy occurs in the office of an elected school board member, the vacancy shall be filled in the same manner in which general law provides for the filling of vacancies of city council members pursuant to §§ 24.2-226 and 24.2-228 with the interim appointment to be made by a majority vote of the remaining members of the board. If the vacancy is that of a school board member elected from a district, the vacancy shall be filled by a qualified voter residing in the same district. (Acts 1993, Ch. 594, § 1; Acts 1993, Ch. 612, § 1; Acts 1996, Ch. 147; Acts 2003, Ch. 869, § 1)
