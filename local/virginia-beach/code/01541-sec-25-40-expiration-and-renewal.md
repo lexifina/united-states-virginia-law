@@ -1,0 +1,3 @@
+# Sec. 25-40. Expiration and renewal.
+
+A permit required by this division shall be issued for the calendar year in which application is made and shall expire on December thirty-first of the year in which issued. Such permit shall be renewed within thirty (30) days following the expiration date. If not renewed, the use for which the permit was issued shall be discontinued within sixty (60) days after such permit has expired. The procedure provided by this division for obtaining permits shall apply to any person making application for the re-establishment of an automobile graveyard, junkyard or dump after such use has been so discontinued. (Code 1965, §§ 24-22, 24-23)
