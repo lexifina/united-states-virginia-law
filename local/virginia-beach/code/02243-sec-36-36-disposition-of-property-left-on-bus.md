@@ -1,0 +1,3 @@
+# Sec. 36-36. Disposition of property left on bus.
+
+The driver or other person in charge of any bus operated under this article shall carefully preserve any money or other property left in such bus by any passenger and the same shall be promptly deposited with the person owning or operating such bus and shall be kept by him at some convenient point where the same may be called for by the owner. When such money or property has been identified and ownership established, the same shall be promptly delivered to such owner. Any such money or other property which is not called for within three (3) months shall be disposed of according to law. (Code 1965, § 9-22)
