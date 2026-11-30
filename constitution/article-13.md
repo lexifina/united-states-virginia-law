@@ -1,0 +1,21 @@
+### Schedule
+
+###### Section 1. Effective date of revised Constitution.
+
+This revised Constitution shall, except as is otherwise provided herein, go into effect at noon on the first day of July, nineteen hundred and seventy-one.
+
+###### Section 2. Officers and elections.
+
+Unless otherwise provided herein or by law, nothing in this revised Constitution shall affect the oath, tenure, term, status, or compensation of any person holding any public office, position, or employment in the Commonwealth, nor affect the date of filling any State or local office, elective or appointive, which shall be filled on the date on which it would otherwise have been filled.
+
+###### Section 3. Laws, proceedings, and obligations unaffected.
+
+The common and statute law in force at the time this revised Constitution goes into effect, so far as not in conflict therewith, shall remain in force until they expire by their own limitation or are altered or repealed by the General Assembly. Unless otherwise provided herein or by law, the adoption of this revised Constitution shall have no effect on pending judicial proceedings or judgments, on any obligations owing to or by the Commonwealth or any of its officers, agencies, or political subdivisions, or on any private obligations or rights.
+
+###### Section 4. Qualifications of judges.
+
+The requirement of Article VI, Section 7, that justices of the Supreme Court and judges of courts of record shall, at least five years prior to their election or appointment, have been members of the bar of the Commonwealth, shall not preclude justices or judges who were elected or appointed prior to the effective date of this revised Constitution, and who are otherwise qualified, from completing the term for which they were elected or appointed and from being reelected for one additional term.
+
+###### Section 5. First session of General Assembly following adoption of revised Constitution.
+
+The General Assembly shall convene at the Capitol at noon on the first Wednesday in January, nineteen hundred and seventy-one. It shall enact such laws as may be deemed proper, including those necessary to implement this revised Constitution. The General Assembly shall reapportion the Commonwealth into electoral districts in accordance with Article II, Section 6, of this Constitution. The General Assembly shall be vested with all the powers, charged with all the duties, and subject to all the limitations prescribed by this Constitution except that this session shall continue as long as may be necessary; that the salary and allowances of members shall not be limited by Section 46 of the Constitution of 1902 as amended and that effective date limitation of Section 53 of the Constitution of 1902 as amended shall not be operative.
