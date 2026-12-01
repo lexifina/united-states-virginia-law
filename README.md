@@ -14,7 +14,7 @@ A first build of Virginia law as git: one file per provision, with the text publ
 | Folder | Law | Versions | History |
 | --- | --- | ---: | --- |
 | `constitution/` | Constitution of Virginia (1971, as amended) | 1 | Oldest version available (retrieved 2026-10-30) |
-| `title-18-2/` | Code of Virginia, Title 18.2 (Crimes and Offenses Generally) | 2 | Chapters 1 to 6 retrieved 2026-10-30; the whole title retrieved 2026-11-02 |
+| `code/title-18-2/` | Code of Virginia, Title 18.2 (Crimes and Offenses Generally) | 2 | Chapters 1 to 6 retrieved 2026-10-30; the whole title retrieved 2026-11-02 |
 | `title-*/` | Code of Virginia, every other title (Title 1 to Title 67), one folder per title | 1 | Oldest version available (retrieved 2026-11-02) |
 | `charter-*/` | 210 current city, town and county charters | 1 each | Oldest version available, dated from the cited charter or latest amendment and its commencement rule |
 
