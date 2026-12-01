@@ -23,7 +23,7 @@ Titles were added in parts on 2026-11-02 and 2026-11-03; `data/versions.json` li
 ## What it does not show
 
 - **Past versions.** The Legislative Information System publishes the current Code, Constitution and charter text. Earlier charter versions are not included. Code sections marked as taking effect after the retrieval day are left out. The Code and Constitution commits use the retrieval day; charter commits use dates from the source's charter and amendment citations, with the ordinary commencement rule in Va. Code § 1-214(A) or an expressly stated later date.
-- **Other law.** Nine charter records await a verified commencement day. Authorities, compacts, uncodified acts and the Administrative Code are not included.
+- **Other law.** Nine charter records await a verified commencement day. Since 2026-11-30 it also holds the Acts of Assembly (`session-laws/`), the Virginia Administrative Code (`administrative-code/`) and the Virginia Register (`register/`); see corpus.json for what is held.
 - **Dated changes.** Where a section is published in two forms ("Effective until ..." and "Effective ..."), the form in force on the retrieval day is kept.
 - **Notes.** Source notes, histories and annotations are not law text and are not in the files.
 
